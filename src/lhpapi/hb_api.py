@@ -4,7 +4,6 @@ from __future__ import annotations
 
 from .api_utils import (
     DynamicData,
-    LHPError,
     StaticData,
     calc_stage,
     convert_to_datetime,
@@ -86,17 +85,17 @@ def init_HB(ident: str) -> StaticData:  # pylint: disable=invalid-name
         # Parse data - Collect stage levels from Pegelstände Bremen
         if station_name is not None:
             stage_levels = get_stage_levels(pb_page, station_name)
-        else:
-            stage_levels = [None] * 4
-        return StaticData(
-            ident=ident,
-            name=name,
-            internal_url=internal_url,
-            url=url,
-            stage_levels=stage_levels,
-        )
-    except Exception as err:
-        raise LHPError(err, "hb_api.py: init_HB()") from err
+            return StaticData(
+                ident=ident,
+                name=name,
+                internal_url=internal_url,
+                url=url,
+                stage_levels=stage_levels,
+                init_done=True
+            )
+        return StaticData()
+    except Exception:
+        return StaticData(ident=ident)
 
 
 def update_HB(static_data: StaticData) -> DynamicData:  # pylint: disable=invalid-name
@@ -109,7 +108,7 @@ def update_HB(static_data: StaticData) -> DynamicData:  # pylint: disable=invali
             level = convert_to_float(data[-1]["value"])
             stage = calc_stage(level, static_data.stage_levels)
             last_update = convert_to_datetime(data[-1]["timestamp"], "iso")
-            return DynamicData(level=level, stage=stage, last_update=last_update)
+            return DynamicData(level=level, stage=stage, last_update=last_update, data_valid=True)
         return DynamicData()
-    except Exception as err:
-        raise LHPError(err, "hb_api.py: update_HB()") from err
+    except Exception:
+        return DynamicData()

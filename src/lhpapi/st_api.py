@@ -5,7 +5,6 @@ from __future__ import annotations
 from .api_utils import (
     DynamicData,
     FetchError,
-    LHPError,
     StaticData,
     calc_stage,
     convert_to_datetime,
@@ -81,18 +80,18 @@ def init_ST(ident: str) -> StaticData:  # pylint: disable=invalid-name
         name, internal_url, url, hint = get_basic_station_data(ident)
         if internal_url is not None:
             stage_levels = get_stage_levels(internal_url)
-        else:
-            stage_levels = [None] * 4
-        return StaticData(
-            ident=ident,
-            name=name,
-            internal_url=internal_url,
-            url=url,
-            hint=hint,
-            stage_levels=stage_levels,
-        )
-    except Exception as err:
-        raise LHPError(err, "st_api.py: init_ST()") from err
+            return StaticData(
+                ident=ident,
+                name=name,
+                internal_url=internal_url,
+                url=url,
+                hint=hint,
+                stage_levels=stage_levels,
+                init_done=True
+            )
+        return StaticData()
+    except Exception:
+        return StaticData(ident=ident)
 
 
 def update_ST(static_data: StaticData) -> DynamicData:  # pylint: disable=invalid-name
@@ -125,6 +124,8 @@ def update_ST(static_data: StaticData) -> DynamicData:  # pylint: disable=invali
             last_update = convert_to_datetime(last_update_str_w, "iso")
         elif flow is not None:
             last_update = convert_to_datetime(last_update_str_q, "iso")
-        return DynamicData(level=level, stage=stage, flow=flow, last_update=last_update)
-    except Exception as err:
-        raise LHPError(err, "st_api.py: update_ST()") from err
+        if last_update is not None:
+            return DynamicData(level=level, stage=stage, flow=flow, last_update=last_update, data_valid=True)
+        return DynamicData()
+    except Exception:
+        return DynamicData()

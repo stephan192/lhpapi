@@ -6,7 +6,6 @@ from html import unescape
 
 from .api_utils import (
     DynamicData,
-    LHPError,
     StaticData,
     convert_to_datetime,
     convert_to_float,
@@ -98,10 +97,10 @@ def init_BB(ident: str) -> StaticData:  # pylint: disable=invalid-name
                         + "&pkz="
                         + ident[3:]
                     )
-                    return StaticData(ident=ident, name=name, url=url)
+                    return StaticData(ident=ident, name=name, url=url, init_done=True)
+        return StaticData()
+    except Exception:
         return StaticData(ident=ident)
-    except Exception as err:
-        raise LHPError(err, "bb_api.py: init_BB()") from err
 
 
 def update_BB(static_data: StaticData) -> DynamicData:  # pylint: disable=invalid-name
@@ -144,9 +143,9 @@ def update_BB(static_data: StaticData) -> DynamicData:  # pylint: disable=invali
                 elif key == "qwert":
                     flow = convert_to_float(value, True)
                     return DynamicData(
-                        level=level, stage=stage, flow=flow, last_update=last_update
+                        level=level, stage=stage, flow=flow, last_update=last_update, data_valid=True
                     )
             prev_line = line
         return DynamicData()
-    except Exception as err:
-        raise LHPError(err, "bb_api.py: update_BB()") from err
+    except Exception:
+        return DynamicData()

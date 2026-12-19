@@ -6,7 +6,6 @@ from datetime import date, timedelta
 
 from .api_utils import (
     DynamicData,
-    LHPError,
     StaticData,
     convert_to_datetime,
     convert_to_float,
@@ -38,10 +37,10 @@ def init_BE(ident: str) -> StaticData:  # pylint: disable=invalid-name
                         + tds[0].find_next("a")["href"]
                     )
                     name = tds[1].getText().strip() + " / " + tds[4].getText().strip()
-                    return StaticData(ident=ident, name=name, url=url)
+                    return StaticData(ident=ident, name=name, url=url, init_done=True)
+        return StaticData()
+    except Exception:
         return StaticData(ident=ident)
-    except Exception as err:
-        raise LHPError(err, "be_api.py: init_BE()") from err
 
 
 def update_BE(static_data: StaticData) -> DynamicData:  # pylint: disable=invalid-name
@@ -59,6 +58,7 @@ def update_BE(static_data: StaticData) -> DynamicData:  # pylint: disable=invali
         lines.reverse()
         level = None
         last_update = None
+        data_valid = False
         for line in lines:
             if len(line) > 0:
                 values = line.split(";")
@@ -68,6 +68,7 @@ def update_BE(static_data: StaticData) -> DynamicData:  # pylint: disable=invali
                         values[0] = values[0].replace('"', "")
                         last_update = convert_to_datetime(values[0], "%d.%m.%Y %H:%M")
                     if (level is not None) and (last_update is not None):
+                        data_valid = True
                         break
         # Get data and parse flow data
         query = query.replace("thema=ows", "thema=odf")
@@ -89,7 +90,10 @@ def update_BE(static_data: StaticData) -> DynamicData:  # pylint: disable=invali
                         values[0] = values[0].replace('"', "")
                         last_update = convert_to_datetime(values[0], "%d.%m.%Y %H:%M")
                     if (flow is not None) and (last_update is not None):
+                        data_valid = True
                         break
-        return DynamicData(level=level, flow=flow, last_update=last_update)
-    except Exception as err:
-        raise LHPError(err, "be_api.py: update_BE()") from err
+        if data_valid:
+            return DynamicData(level=level, flow=flow, last_update=last_update, data_valid=True)
+        return DynamicData()
+    except Exception:
+        return DynamicData()

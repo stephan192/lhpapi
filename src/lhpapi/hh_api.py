@@ -4,7 +4,6 @@ from __future__ import annotations
 
 from .api_utils import (
     DynamicData,
-    LHPError,
     StaticData,
     convert_to_datetime,
     convert_to_float,
@@ -29,10 +28,10 @@ def init_HH(ident: str) -> StaticData:  # pylint: disable=invalid-name
                 pegel_name = span.text.strip()
                 name = pegel_name + " / " + river
                 url = "https://www.wabiha.de/grafik-" + ident[3:] + ".html"
-                return StaticData(ident=ident, name=name, url=url)
+                return StaticData(ident=ident, name=name, url=url, init_done=True)
+        return StaticData()
+    except Exception:
         return StaticData(ident=ident)
-    except Exception as err:
-        raise LHPError(err, "hh_api.py: init_HH()") from err
 
 
 def update_HH(static_data: StaticData) -> DynamicData:  # pylint: disable=invalid-name
@@ -64,7 +63,7 @@ def update_HH(static_data: StaticData) -> DynamicData:  # pylint: disable=invali
                 if stage == 2:
                     # Special case for Hamburg, see https://www.hochwasserzentralen.de/info
                     stage = 3
-                return DynamicData(level=level, stage=stage, last_update=last_update)
+                return DynamicData(level=level, stage=stage, last_update=last_update, data_valid=True)
         return DynamicData()
-    except Exception as err:
-        raise LHPError(err, "hh_api.py: update_HH()") from err
+    except Exception:
+        return DynamicData()

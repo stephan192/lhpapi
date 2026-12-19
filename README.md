@@ -11,21 +11,18 @@ pip install lhpapi
 ### Quickstart example
 Get values for the Isar in Munich
 ```
-from lhpapi import HochwasserPortalAPI, LHPError
+from lhpapi import HochwasserPortalAPI
 
-try:
-    api = HochwasserPortalAPI("BY_16005701")
-    
-    print(f"ident:\t\t{api.ident}")
-    print(f"name:\t\t{api.name}")
-    print(f"url:\t\t{api.url}")
-    print(f"hint:\t\t{api.hint}")
-    print(f"level:\t\t{api.level} cm")
-    print(f"stage:\t\t{api.stage}")
-    print(f"flow:\t\t{api.flow} m³/s")
-    print(f"last_update:\t{api.last_update}")
-except LHPError as err:
-    print("Something went wrong!")
+api = HochwasserPortalAPI("BY_16005701")
+
+print(f"ident:\t\t{api.ident}")
+print(f"name:\t\t{api.name}")
+print(f"url:\t\t{api.url}")
+print(f"hint:\t\t{api.hint}")
+print(f"level:\t\t{api.level} cm")
+print(f"stage:\t\t{api.stage}")
+print(f"flow:\t\t{api.flow} m³/s")
+print(f"last_update:\t{api.last_update}")
 ```
 
 Result
@@ -55,6 +52,9 @@ last_update:    2024-03-01 21:15:00+00:00
   Function should be called regularly, e.g. every 15minutes, to update the data stored in the class attributes.
 
 **Attributes (read only):**
+- **`init_done : bool`**
+  A boolean variable representing wether or not the initalization was successful or not
+  
 - **`ident : str`**  
   The identifier of the selected stream gauge
 
@@ -66,6 +66,9 @@ last_update:    2024-03-01 21:15:00+00:00
 
 - **`hint : str`**  
   A hint reported for the the selected stream gauge
+
+- **`data_valid : bool`**
+  A boolean variable representing wether or not the last data update was successful or not
 
 - **`level : float`**  
   The actual water level (in German *Pegelstand* or colloquially *Wasserstand*). A value in centimetres, starting from 0 cm = *Pegelnullpunktshöhe*.

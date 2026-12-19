@@ -4,7 +4,6 @@ from __future__ import annotations
 
 from .api_utils import (
     DynamicData,
-    LHPError,
     StaticData,
     calc_stage,
     convert_to_datetime,
@@ -23,7 +22,6 @@ def init_SL(ident: str) -> StaticData:  # pylint: disable=invalid-name
         )
         features = data["features"]
         # Parse data
-        print(ident)
         for feature in features:
             locationid = "SL_" + feature["properties"]["locationId"].split(".")[-1]
             if locationid == ident:
@@ -60,10 +58,11 @@ def init_SL(ident: str) -> StaticData:  # pylint: disable=invalid-name
                     internal_url=internal_url,
                     url=url,
                     stage_levels=stage_levels,
+                    init_done=True
                 )
+        return StaticData()
+    except Exception:
         return StaticData(ident=ident)
-    except Exception as err:
-        raise LHPError(err, "sl_api.py: init_SL()") from err
 
 
 def update_SL(static_data: StaticData) -> DynamicData:  # pylint: disable=invalid-name
@@ -82,8 +81,8 @@ def update_SL(static_data: StaticData) -> DynamicData:  # pylint: disable=invali
                             item["date"] + "T" + item["time"] + "Z", "iso"
                         )
                         return DynamicData(
-                            level=level, stage=stage, last_update=last_update
+                            level=level, stage=stage, last_update=last_update, data_valid=True
                         )
         return DynamicData()
-    except Exception as err:
-        raise LHPError(err, "sl_api.py: update_SL()") from err
+    except Exception:
+        return DynamicData()

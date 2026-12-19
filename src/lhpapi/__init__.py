@@ -6,7 +6,7 @@ from datetime import datetime
 from types import FunctionType
 from typing import Final
 
-from .api_utils import DynamicData, LHPError, StaticData, fetch_json
+from .api_utils import DynamicData, StaticData, fetch_json
 from .bb_api import init_BB, update_BB
 from .be_api import init_BE, update_BE
 from .bw_api import init_BW, update_BW
@@ -46,28 +46,20 @@ FUNCTION_DICT: Final[dict[str, dict[str, FunctionType]]] = {
 
 def init_lhp_data(ident: str) -> StaticData:
     """Init LHP API data."""
-    prefix = ident[:2]
-    if prefix in FUNCTION_DICT:
-        static_data = FUNCTION_DICT[prefix]["init"](ident)
-        if static_data.name is None:
-            raise LHPError(
-                "Invalid ident given (nothing found)!", "__init__.py: init_lhp_data()"
-            )
-        return static_data
-    raise LHPError(
-        "Invalid ident given (wrong first letters)!",
-        "__init__.py: init_lhp_data()",
-    )
+    if len(ident) > 3:
+        prefix = ident[:2]
+        if prefix in FUNCTION_DICT:
+            return FUNCTION_DICT[prefix]["init"](ident)
+    return StaticData()
 
 
 def update_lhp_data(static_data: StaticData) -> DynamicData:
     """Update data."""
-    prefix = static_data.ident[:2]
-    if prefix in FUNCTION_DICT:
-        return FUNCTION_DICT[prefix]["update"](static_data)
-    raise LHPError(
-        "Invalid ident given (wrong first letters)!", "__init__.py: update_lhp_data()"
-    )
+    if len(static_data.ident) > 3:
+        prefix = static_data.ident[:2]
+        if prefix in FUNCTION_DICT:
+            return FUNCTION_DICT[prefix]["update"](static_data)
+    return DynamicData()
 
 
 def get_all_stations() -> dict[str, str]:
@@ -82,19 +74,21 @@ class HochwasserPortalAPI:
 
     def __init__(self, ident: str) -> None:
         """Initialize the API."""
-        if len(ident) > 3:
+        if isinstance(ident, str):
             self.static_data = init_lhp_data(ident)
+        else:
+            self.static_data = StaticData()
+        if self.init_done:
             self.dynamic_data = update_lhp_data(self.static_data)
         else:
-            self.static_data = StaticData(ident=ident)
             self.dynamic_data = DynamicData()
-            raise LHPError(
-                "Invalid ident given (ident too short)!", "__init__py: __init__()"
-            )
 
     def update(self):
         """Update data."""
-        self.dynamic_data = update_lhp_data(self.static_data)
+        if not self.static_data.init_done and isinstance(self.static_data.ident, str):
+            self.static_data = init_lhp_data(self.static_data.ident)
+        if self.static_data.init_done:
+            self.dynamic_data = update_lhp_data(self.static_data)
 
     def __repr__(self) -> str:
         """Return representation."""
@@ -105,41 +99,51 @@ class HochwasserPortalAPI:
         return str(data_dict)
 
     @property
-    def ident(self) -> str:
+    def init_done(self) -> bool:
+        """Return init done flag."""
+        return self.static_data.init_done
+
+    @property
+    def ident(self) -> None | str:
         """Return ident."""
         return self.static_data.ident
 
     @property
-    def name(self) -> str:
+    def name(self) -> None | str:
         """Return name."""
         return self.static_data.name
 
     @property
-    def url(self) -> str:
+    def url(self) -> None | str:
         """Return url."""
         return self.static_data.url
 
     @property
-    def hint(self) -> str:
+    def hint(self) -> None | str:
         """Return hint."""
         return self.static_data.hint
 
     @property
-    def level(self) -> float:
+    def data_valid(self) -> bool:
+        """Return data valid flag."""
+        return self.dynamic_data.data_valid
+
+    @property
+    def level(self) -> None | float:
         """Return level."""
         return self.dynamic_data.level
 
     @property
-    def stage(self) -> int:
+    def stage(self) -> None | int:
         """Return stage."""
         return self.dynamic_data.stage
 
     @property
-    def flow(self) -> float:
+    def flow(self) -> None | float:
         """Return flow."""
         return self.dynamic_data.flow
 
     @property
-    def last_update(self) -> datetime:
+    def last_update(self) -> None | datetime:
         """Return last_update."""
         return self.dynamic_data.last_update
