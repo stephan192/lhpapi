@@ -3,63 +3,11 @@
 from __future__ import annotations
 
 from datetime import datetime
-from types import FunctionType
-from typing import Final
 
+from .api_providers import init_lhp_data, update_lhp_data
 from .api_utils import DynamicData, StaticData, fetch_json
-from .bb_api import init_BB, update_BB
-from .be_api import init_BE, update_BE
-from .bw_api import init_BW, update_BW
-from .by_api import init_BY, update_BY
-from .hb_api import init_HB, update_HB
-from .he_api import init_HE, update_HE
-from .hh_api import init_HH, update_HH
-from .mv_api import init_MV, update_MV
-from .ni_api import init_NI, update_NI
-from .nw_api import init_NW, update_NW
-from .rp_api import init_RP, update_RP
-from .sh_api import init_SH, update_SH
-from .sl_api import init_SL, update_SL
-from .sn_api import init_SN, update_SN
-from .st_api import init_ST, update_ST
-from .th_api import init_TH, update_TH
 
-FUNCTION_DICT: Final[dict[str, dict[str, FunctionType]]] = {
-    "BB": {"init": init_BB, "update": update_BB},
-    "BE": {"init": init_BE, "update": update_BE},
-    "BW": {"init": init_BW, "update": update_BW},
-    "BY": {"init": init_BY, "update": update_BY},
-    "HB": {"init": init_HB, "update": update_HB},
-    "HE": {"init": init_HE, "update": update_HE},
-    "HH": {"init": init_HH, "update": update_HH},
-    "MV": {"init": init_MV, "update": update_MV},
-    "NI": {"init": init_NI, "update": update_NI},
-    "NW": {"init": init_NW, "update": update_NW},
-    "RP": {"init": init_RP, "update": update_RP},
-    "SH": {"init": init_SH, "update": update_SH},
-    "SL": {"init": init_SL, "update": update_SL},
-    "SN": {"init": init_SN, "update": update_SN},
-    "ST": {"init": init_ST, "update": update_ST},
-    "TH": {"init": init_TH, "update": update_TH},
-}
-
-
-def init_lhp_data(ident: str) -> StaticData:
-    """Init LHP API data."""
-    if len(ident) > 3:
-        prefix = ident[:2]
-        if prefix in FUNCTION_DICT:
-            return FUNCTION_DICT[prefix]["init"](ident)
-    return StaticData()
-
-
-def update_lhp_data(static_data: StaticData) -> DynamicData:
-    """Update data."""
-    if len(static_data.ident) > 3:
-        prefix = static_data.ident[:2]
-        if prefix in FUNCTION_DICT:
-            return FUNCTION_DICT[prefix]["update"](static_data)
-    return DynamicData()
+__all__ = ["HochwasserPortalAPI", "get_all_stations"]
 
 
 def get_all_stations() -> dict[str, str]:
@@ -74,10 +22,7 @@ class HochwasserPortalAPI:
 
     def __init__(self, ident: str) -> None:
         """Initialize the API."""
-        if isinstance(ident, str):
-            self.static_data = init_lhp_data(ident)
-        else:
-            self.static_data = StaticData()
+        self.static_data = init_lhp_data(ident)
         if self.init_done:
             self.dynamic_data = update_lhp_data(self.static_data)
         else:
@@ -85,7 +30,7 @@ class HochwasserPortalAPI:
 
     def update(self):
         """Update data."""
-        if not self.static_data.init_done and isinstance(self.static_data.ident, str):
+        if not self.static_data.init_done:
             self.static_data = init_lhp_data(self.static_data.ident)
         if self.static_data.init_done:
             self.dynamic_data = update_lhp_data(self.static_data)
