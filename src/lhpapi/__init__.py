@@ -5,16 +5,20 @@ from __future__ import annotations
 from datetime import datetime
 
 from .api_providers import init_lhp_data, update_lhp_data
-from .api_utils import DynamicData, StaticData, fetch_json
+from .api_utils import DynamicData, FetchError, StaticData, fetch_json
 
 __all__ = ["HochwasserPortalAPI", "get_all_stations"]
 
 
-def get_all_stations() -> dict[str, str]:
-    """Return all available stations."""
-    return fetch_json(
-        "https://raw.githubusercontent.com/stephan192/lhpapi/refs/heads/master/docs/pegel.json"
-    )
+def get_all_stations() -> dict[str, str] | None:
+    """Return all available stations, or None if they cannot be fetched."""
+    try:
+        stations = fetch_json(
+            "https://raw.githubusercontent.com/stephan192/lhpapi/refs/heads/master/docs/pegel.json"
+        )
+    except FetchError:
+        return None
+    return stations if isinstance(stations, dict) else None
 
 
 class HochwasserPortalAPI:

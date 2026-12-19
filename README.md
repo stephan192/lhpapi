@@ -82,6 +82,20 @@ last_update:    2024-03-01 21:15:00+00:00
 - **`last_update : datetime`**  
   A datetime object representing the last update
 
+### All stations
+Use `get_all_stations()` to retrieve the available station identifiers and names:
+
+```python
+from lhpapi import get_all_stations
+
+stations = get_all_stations()
+if stations is not None:
+    print(stations)
+```
+
+The function returns `None` if the station list cannot be fetched or the received
+data is not a dictionary.
+
 
 ### List of supported values
 * :heavy_check_mark: Value mostly available. Check individual state portal because not all stream gauges report all values, values not avaiable are reported as `None`.
