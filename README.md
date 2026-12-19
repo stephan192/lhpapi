@@ -1,15 +1,19 @@
 # lhpapi
+
 Python client to retrieve data provided by the 16 German federal state flood information centers jointly known as [Länderübergreifendes Hochwasser Portal (LHP)](https://www.hochwasserzentralen.de)
 
 ## Install
-```
+
+```console
 pip install lhpapi
 ```
 
 ## Usage
 
 ### Quickstart example
+
 Get values for the Isar in Munich
+
 ```python
 from lhpapi import HochwasserPortalAPI
 
@@ -32,7 +36,8 @@ if api.data_valid:
 ```
 
 Result
-```
+
+```text
 init_done:      True
 data_valid:     True
 ident:          BY_16005701
@@ -46,13 +51,17 @@ last_update:    2024-03-01 21:15:00+00:00
 ```
 
 ### Detailed description
+
 **Methods:**
-- **`__init__(ident: str | None)`**
+
+- **`__init__(ident: str | None)`**  
   Creates a new LHP API instance and initializes the selected stream gauge.
   
   The `ident` must be one of the stream gauges (`Pegel`) listed in [pegel.md](https://github.com/stephan192/lhpapi/blob/master/docs/pegel.md). Some stream gauges are listed twice or more often in [pegel.md](https://github.com/stephan192/lhpapi/blob/master/docs/pegel.md), because they are listed on more than one state portal. Select the one of your choice.
   
   Initialization errors do not raise an exception. Use `init_done` to check whether initialization succeeded. If initialization succeeds, `update()` is called automatically.
+
+  An identifier that is too short, malformed, or belongs to an unsupported federal state is considered invalid. In this case, no further initialization attempts are made and `init_done` remains `False`. Identifiers can be checked and retried explicitly only for network or temporary fetch errors; `update()` will not retry permanently invalid identifiers.
 
 - **`update()`**  
   Updates the dynamic data by querying the relevant LHP server and parsing the result.
@@ -60,7 +69,8 @@ last_update:    2024-03-01 21:15:00+00:00
   If initialization has not succeeded and an identifier is available, `update()` retries initialization. Call `update()` regularly, for example every 15 minutes, to refresh the data stored in the class attributes.
 
 **Attributes (read only):**
-- **`init_done : bool`**
+
+- **`init_done : bool`**  
   Indicates whether initialization succeeded.
   
 - **`ident : str | None`**  
@@ -75,7 +85,7 @@ last_update:    2024-03-01 21:15:00+00:00
 - **`hint : str | None`**  
   A hint reported for the selected stream gauge
 
-- **`data_valid : bool`**
+- **`data_valid : bool`**  
   Indicates whether the last data update succeeded. It is `False` before a successful update.
 
 - **`level : float | None`**  
@@ -91,6 +101,7 @@ last_update:    2024-03-01 21:15:00+00:00
   A datetime object representing the last update
 
 ### All stations
+
 Use `get_all_stations()` to retrieve the available station identifiers and names:
 
 ```python
@@ -104,10 +115,10 @@ if stations is not None:
 The function returns `None` if the station list cannot be fetched or the received
 data is not a dictionary.
 
-
 ### List of supported values
-* :heavy_check_mark: Value mostly available. Check individual state portal because not all stream gauges report all values, values not avaiable are reported as `None`.
-* :x: Value generally yet not available.
+
+- :heavy_check_mark: Value mostly available. Check individual state portal because not all stream gauges report all values, values not avaiable are reported as `None`.
+- :x: Value generally yet not available.
 
 | Prefix | State                  | Level              | Stage              | Flow               | Portal |
 |--------|------------------------|--------------------|--------------------|--------------------|--------|
