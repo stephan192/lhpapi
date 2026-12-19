@@ -59,7 +59,7 @@ def init_SL(ident: str) -> StaticData:  # pylint: disable=invalid-name
                     internal_url=internal_url,
                     url=url,
                     stage_levels=stage_levels,
-                    init_done=True
+                    init_done=True,
                 )
         return StaticData()
     except FetchError:
@@ -84,7 +84,10 @@ def update_SL(static_data: StaticData) -> DynamicData:  # pylint: disable=invali
                             item["date"] + "T" + item["time"] + "Z", "iso"
                         )
                         return DynamicData(
-                            level=level, stage=stage, last_update=last_update, data_valid=True
+                            level=level,
+                            stage=stage,
+                            last_update=last_update,
+                            data_valid=True,
                         )
         return DynamicData()
     except Exception:

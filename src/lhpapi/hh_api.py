@@ -66,7 +66,9 @@ def update_HH(static_data: StaticData) -> DynamicData:  # pylint: disable=invali
                 if stage == 2:
                     # Special case for Hamburg, see https://www.hochwasserzentralen.de/info
                     stage = 3
-                return DynamicData(level=level, stage=stage, last_update=last_update, data_valid=True)
+                return DynamicData(
+                    level=level, stage=stage, last_update=last_update, data_valid=True
+                )
         return DynamicData()
     except Exception:
         return DynamicData()

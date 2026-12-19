@@ -100,7 +100,7 @@ def init_NW(ident: str) -> StaticData:  # pylint: disable=invalid-name
                 url=url,
                 hint=hint,
                 stage_levels=stage_levels,
-                init_done=True
+                init_done=True,
             )
         return StaticData()
     except FetchError:
@@ -123,7 +123,9 @@ def update_NW(static_data: StaticData) -> DynamicData:  # pylint: disable=invali
             level = convert_to_float(data[0]["data"][-1][1])
             stage = calc_stage(level, static_data.stage_levels)
             last_update = convert_to_datetime(data[0]["data"][-1][0], "iso")
-            return DynamicData(level=level, stage=stage, last_update=last_update, data_valid=True)
+            return DynamicData(
+                level=level, stage=stage, last_update=last_update, data_valid=True
+            )
         return DynamicData()
     except Exception:
         return DynamicData()

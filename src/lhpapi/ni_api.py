@@ -44,7 +44,7 @@ def init_NI(ident: str) -> StaticData:  # pylint: disable=invalid-name
                     internal_url=internal_url,
                     url=url,
                     hint=hint,
-                    init_done=True
+                    init_done=True,
                 )
         return StaticData()
     except FetchError:
@@ -103,7 +103,13 @@ def update_NI(static_data: StaticData) -> DynamicData:  # pylint: disable=invali
             except (IndexError, KeyError):
                 last_update = None
         if last_update is not None:
-            return DynamicData(level=level, stage=stage, flow=flow, last_update=last_update, data_valid=True)
+            return DynamicData(
+                level=level,
+                stage=stage,
+                flow=flow,
+                last_update=last_update,
+                data_valid=True,
+            )
         return DynamicData()
     except Exception:
         return DynamicData()

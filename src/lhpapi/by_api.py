@@ -20,7 +20,7 @@ def init_BY(ident: str) -> StaticData:  # pylint: disable=invalid-name
         soup = fetch_soup("https://www.hnd.bayern.de/pegel")
         img_id = "p" + ident[3:]
         imgs = soup.find_all("img", id=img_id)
-        if (len(imgs) > 0):
+        if len(imgs) > 0:
             data = imgs[0]
             # Parse data
             name = data.get("data-name")
@@ -28,7 +28,9 @@ def init_BY(ident: str) -> StaticData:  # pylint: disable=invalid-name
                 name += " / " + data.get("data-zeile2")
             url = data.parent.attrs["href"]
             hint = data.get("data-stoerung")
-            return StaticData(ident=ident, name=name, url=url, hint=hint, init_done=True)
+            return StaticData(
+                ident=ident, name=name, url=url, hint=hint, init_done=True
+            )
         return StaticData()
     except FetchError:
         return StaticData(ident=ident)
@@ -43,7 +45,7 @@ def update_BY(static_data: StaticData) -> DynamicData:  # pylint: disable=invali
         soup = fetch_soup("https://www.hnd.bayern.de/pegel")
         img_id = "p" + static_data.ident[3:]
         imgs = soup.find_all("img", id=img_id)
-        if (len(imgs) > 0):
+        if len(imgs) > 0:
             data = imgs[0]
             # Parse data
             if len(data.get("data-wert")) > 0:
@@ -59,10 +61,18 @@ def update_BY(static_data: StaticData) -> DynamicData:  # pylint: disable=invali
             else:
                 stage = None
             if len(data.get("data-datum")) > 0:
-                last_update = convert_to_datetime(data.get("data-datum"), "%d.%m.%Y, %H:%M")
+                last_update = convert_to_datetime(
+                    data.get("data-datum"), "%d.%m.%Y, %H:%M"
+                )
             else:
                 last_update = None
-            return DynamicData(level=level, stage=stage, flow=flow, last_update=last_update, data_valid=True)
+            return DynamicData(
+                level=level,
+                stage=stage,
+                flow=flow,
+                last_update=last_update,
+                data_valid=True,
+            )
         return DynamicData()
     except Exception:
         return DynamicData()

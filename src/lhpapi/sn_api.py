@@ -83,7 +83,13 @@ def update_SN(static_data: StaticData) -> DynamicData:  # pylint: disable=invali
                 last_update = convert_to_datetime(
                     data.getText().strip().split()[0], "%d.%m.%Y%H:%M"
                 )
-                return DynamicData(level=level, stage=stage, flow=flow, last_update=last_update, data_valid=True)
+                return DynamicData(
+                    level=level,
+                    stage=stage,
+                    flow=flow,
+                    last_update=last_update,
+                    data_valid=True,
+                )
         return DynamicData()
     except Exception:
         return DynamicData()

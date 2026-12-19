@@ -96,7 +96,9 @@ def update_BE(static_data: StaticData) -> DynamicData:  # pylint: disable=invali
                         data_valid = True
                         break
         if data_valid:
-            return DynamicData(level=level, flow=flow, last_update=last_update, data_valid=True)
+            return DynamicData(
+                level=level, flow=flow, last_update=last_update, data_valid=True
+            )
         return DynamicData()
     except Exception:
         return DynamicData()

@@ -97,7 +97,13 @@ def update_SH(static_data: StaticData) -> DynamicData:  # pylint: disable=invali
                     element_text = element.getText().split()
                     if len(element_text) >= 2 and element_text[1] == "m3/s":
                         flow = convert_to_float(element_text[0], True)
-            return DynamicData(level=level, stage=stage, flow=flow, last_update=last_update, data_valid=True)
+            return DynamicData(
+                level=level,
+                stage=stage,
+                flow=flow,
+                last_update=last_update,
+                data_valid=True,
+            )
         return DynamicData()
     except Exception:
         return DynamicData()

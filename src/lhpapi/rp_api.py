@@ -52,7 +52,11 @@ def init_RP(ident: str) -> StaticData:  # pylint: disable=invalid-name
                 except (IndexError, KeyError):
                     stage_levels = [None] * 4
                 return StaticData(
-                    ident=ident, name=name, url=url, stage_levels=stage_levels, init_done=True
+                    ident=ident,
+                    name=name,
+                    url=url,
+                    stage_levels=stage_levels,
+                    init_done=True,
                 )
         return StaticData()
     except FetchError:
@@ -88,7 +92,13 @@ def update_RP(static_data: StaticData) -> DynamicData:  # pylint: disable=invali
         else:
             last_update = None
         if last_update is not None:
-            return DynamicData(level=level, stage=stage, flow=flow, last_update=last_update, data_valid=True)
+            return DynamicData(
+                level=level,
+                stage=stage,
+                flow=flow,
+                last_update=last_update,
+                data_valid=True,
+            )
         return DynamicData()
     except Exception:
         return DynamicData()

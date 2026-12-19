@@ -73,7 +73,11 @@ def update_TH(static_data: StaticData) -> DynamicData:  # pylint: disable=invali
                 level = convert_to_float(tds[9].getText().strip(), True)
                 flow = convert_to_float(tds[11].getText().strip(), True)
                 return DynamicData(
-                    level=level, stage=stage, flow=flow, last_update=last_update, data_valid=True
+                    level=level,
+                    stage=stage,
+                    flow=flow,
+                    last_update=last_update,
+                    data_valid=True,
                 )
         return DynamicData()
     except Exception:

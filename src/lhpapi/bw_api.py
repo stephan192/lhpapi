@@ -50,7 +50,11 @@ def init_BW(ident: str) -> StaticData:  # pylint: disable=invalid-name
                 if (stage_level is not None) and (stage_level > 0.0):
                     stage_levels[3] = stage_level
                 return StaticData(
-                    ident=ident, name=name, url=url, stage_levels=stage_levels, init_done=True
+                    ident=ident,
+                    name=name,
+                    url=url,
+                    stage_levels=stage_levels,
+                    init_done=True,
                 )
         return StaticData()
     except FetchError:
@@ -95,7 +99,13 @@ def update_BW(static_data: StaticData) -> DynamicData:  # pylint: disable=invali
                     flow = convert_to_float(data[7])
                     if last_update is None:
                         last_update = calc_last_update(data[9])
-                return DynamicData(level=level, stage=stage, flow=flow, last_update=last_update, data_valid=True)
+                return DynamicData(
+                    level=level,
+                    stage=stage,
+                    flow=flow,
+                    last_update=last_update,
+                    data_valid=True,
+                )
         return DynamicData()
     except Exception:
         return DynamicData()

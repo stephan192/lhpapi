@@ -92,7 +92,7 @@ def init_HB(ident: str) -> StaticData:  # pylint: disable=invalid-name
                 internal_url=internal_url,
                 url=url,
                 stage_levels=stage_levels,
-                init_done=True
+                init_done=True,
             )
         return StaticData()
     except FetchError:
@@ -111,7 +111,9 @@ def update_HB(static_data: StaticData) -> DynamicData:  # pylint: disable=invali
             level = convert_to_float(data[-1]["value"])
             stage = calc_stage(level, static_data.stage_levels)
             last_update = convert_to_datetime(data[-1]["timestamp"], "iso")
-            return DynamicData(level=level, stage=stage, last_update=last_update, data_valid=True)
+            return DynamicData(
+                level=level, stage=stage, last_update=last_update, data_valid=True
+            )
         return DynamicData()
     except Exception:
         return DynamicData()

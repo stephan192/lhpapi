@@ -54,7 +54,9 @@ def update_MV(static_data: StaticData) -> DynamicData:  # pylint: disable=invali
             row = link.parent.parent
             tds = row.find_all("td")
             # Parse data
-            last_update = convert_to_datetime(tds[2].getText().strip(), "%d.%m.%Y %H:%M")
+            last_update = convert_to_datetime(
+                tds[2].getText().strip(), "%d.%m.%Y %H:%M"
+            )
             level = convert_to_float(tds[3].getText().strip())
             flow = convert_to_float(tds[4].getText().strip())
             img = tds[5].find("img")
@@ -69,7 +71,13 @@ def update_MV(static_data: StaticData) -> DynamicData:  # pylint: disable=invali
                     stage = None
             else:
                 stage = None
-            return DynamicData(level=level, stage=stage, flow=flow, last_update=last_update, data_valid=True)
+            return DynamicData(
+                level=level,
+                stage=stage,
+                flow=flow,
+                last_update=last_update,
+                data_valid=True,
+            )
         return DynamicData()
     except Exception:
         return DynamicData()

@@ -87,7 +87,7 @@ def init_ST(ident: str) -> StaticData:  # pylint: disable=invalid-name
                 url=url,
                 hint=hint,
                 stage_levels=stage_levels,
-                init_done=True
+                init_done=True,
             )
         return StaticData()
     except FetchError:
@@ -127,7 +127,13 @@ def update_ST(static_data: StaticData) -> DynamicData:  # pylint: disable=invali
         elif flow is not None:
             last_update = convert_to_datetime(last_update_str_q, "iso")
         if last_update is not None:
-            return DynamicData(level=level, stage=stage, flow=flow, last_update=last_update, data_valid=True)
+            return DynamicData(
+                level=level,
+                stage=stage,
+                flow=flow,
+                last_update=last_update,
+                data_valid=True,
+            )
         return DynamicData()
     except Exception:
         return DynamicData()

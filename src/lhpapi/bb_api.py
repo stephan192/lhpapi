@@ -146,7 +146,11 @@ def update_BB(static_data: StaticData) -> DynamicData:  # pylint: disable=invali
                 elif key == "qwert":
                     flow = convert_to_float(value, True)
                     return DynamicData(
-                        level=level, stage=stage, flow=flow, last_update=last_update, data_valid=True
+                        level=level,
+                        stage=stage,
+                        flow=flow,
+                        last_update=last_update,
+                        data_valid=True,
                     )
             prev_line = line
         return DynamicData()
