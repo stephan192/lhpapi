@@ -90,8 +90,10 @@ def init_ST(ident: str) -> StaticData:  # pylint: disable=invalid-name
                 init_done=True
             )
         return StaticData()
-    except Exception:
+    except FetchError:
         return StaticData(ident=ident)
+    except Exception:
+        return StaticData()
 
 
 def update_ST(static_data: StaticData) -> DynamicData:  # pylint: disable=invalid-name

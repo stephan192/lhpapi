@@ -7,6 +7,7 @@ from json import loads
 
 from .api_utils import (
     DynamicData,
+    FetchError,
     StaticData,
     calc_stage,
     convert_to_datetime,
@@ -52,8 +53,10 @@ def init_BW(ident: str) -> StaticData:  # pylint: disable=invalid-name
                     ident=ident, name=name, url=url, stage_levels=stage_levels, init_done=True
                 )
         return StaticData()
-    except Exception:
+    except FetchError:
         return StaticData(ident=ident)
+    except Exception:
+        return StaticData()
 
 
 def calc_last_update(time_str: str) -> datetime:

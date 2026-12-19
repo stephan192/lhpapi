@@ -6,6 +6,7 @@ from datetime import date, timedelta
 
 from .api_utils import (
     DynamicData,
+    FetchError,
     StaticData,
     convert_to_datetime,
     convert_to_float,
@@ -39,8 +40,10 @@ def init_BE(ident: str) -> StaticData:  # pylint: disable=invalid-name
                     name = tds[1].getText().strip() + " / " + tds[4].getText().strip()
                     return StaticData(ident=ident, name=name, url=url, init_done=True)
         return StaticData()
-    except Exception:
+    except FetchError:
         return StaticData(ident=ident)
+    except Exception:
+        return StaticData()
 
 
 def update_BE(static_data: StaticData) -> DynamicData:  # pylint: disable=invalid-name

@@ -4,6 +4,7 @@ from __future__ import annotations
 
 from .api_utils import (
     DynamicData,
+    FetchError,
     StaticData,
     calc_stage,
     convert_to_datetime,
@@ -54,8 +55,10 @@ def init_RP(ident: str) -> StaticData:  # pylint: disable=invalid-name
                     ident=ident, name=name, url=url, stage_levels=stage_levels, init_done=True
                 )
         return StaticData()
-    except Exception:
+    except FetchError:
         return StaticData(ident=ident)
+    except Exception:
+        return StaticData()
 
 
 def update_RP(static_data: StaticData) -> DynamicData:  # pylint: disable=invalid-name

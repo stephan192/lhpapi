@@ -4,6 +4,7 @@ from __future__ import annotations
 
 from .api_utils import (
     DynamicData,
+    FetchError,
     StaticData,
     calc_stage,
     convert_to_datetime,
@@ -61,8 +62,10 @@ def init_SL(ident: str) -> StaticData:  # pylint: disable=invalid-name
                     init_done=True
                 )
         return StaticData()
-    except Exception:
+    except FetchError:
         return StaticData(ident=ident)
+    except Exception:
+        return StaticData()
 
 
 def update_SL(static_data: StaticData) -> DynamicData:  # pylint: disable=invalid-name

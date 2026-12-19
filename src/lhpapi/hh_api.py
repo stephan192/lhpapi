@@ -4,6 +4,7 @@ from __future__ import annotations
 
 from .api_utils import (
     DynamicData,
+    FetchError,
     StaticData,
     convert_to_datetime,
     convert_to_float,
@@ -30,8 +31,10 @@ def init_HH(ident: str) -> StaticData:  # pylint: disable=invalid-name
                 url = "https://www.wabiha.de/grafik-" + ident[3:] + ".html"
                 return StaticData(ident=ident, name=name, url=url, init_done=True)
         return StaticData()
-    except Exception:
+    except FetchError:
         return StaticData(ident=ident)
+    except Exception:
+        return StaticData()
 
 
 def update_HH(static_data: StaticData) -> DynamicData:  # pylint: disable=invalid-name

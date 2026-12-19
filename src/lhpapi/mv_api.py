@@ -6,6 +6,7 @@ import re
 
 from .api_utils import (
     DynamicData,
+    FetchError,
     StaticData,
     convert_to_datetime,
     convert_to_float,
@@ -34,8 +35,10 @@ def init_MV(ident: str) -> StaticData:  # pylint: disable=invalid-name
                 url = link["href"]
             return StaticData(ident=ident, name=name, url=url, init_done=True)
         return StaticData()
-    except Exception:
+    except FetchError:
         return StaticData(ident=ident)
+    except Exception:
+        return StaticData()
 
 
 def update_MV(static_data: StaticData) -> DynamicData:  # pylint: disable=invalid-name

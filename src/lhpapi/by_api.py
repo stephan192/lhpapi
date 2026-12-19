@@ -4,6 +4,7 @@ from __future__ import annotations
 
 from .api_utils import (
     DynamicData,
+    FetchError,
     StaticData,
     convert_to_datetime,
     convert_to_float,
@@ -29,8 +30,10 @@ def init_BY(ident: str) -> StaticData:  # pylint: disable=invalid-name
             hint = data.get("data-stoerung")
             return StaticData(ident=ident, name=name, url=url, hint=hint, init_done=True)
         return StaticData()
-    except Exception:
+    except FetchError:
         return StaticData(ident=ident)
+    except Exception:
+        return StaticData()
 
 
 def update_BY(static_data: StaticData) -> DynamicData:  # pylint: disable=invalid-name
