@@ -32,6 +32,7 @@ Issues = "https://github.com/stephan192/lhpapi/issues"
 [tool.hatch.build]
 exclude = [
     "/.github",
+    "/.vscode",
     "/docs",
     "/tests",
 ]
