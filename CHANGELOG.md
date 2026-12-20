@@ -1,3 +1,21 @@
+## 2.0.0 (2026-12-20)
+### Added
+- Add `init_done` and `data_valid` state flags
+- Add snapshot-based tests for all provider portals
+- Add opt-in live portal tests
+- Add PyPI publishing workflow
+
+### Changed
+- Replace exceptions from `LHPError` with best-effort initialization and update states
+- Move provider registration and dispatch to `api_providers.py`
+- Return `None` for unavailable station lists and optional API values
+- Update the README usage examples and API documentation
+
+### Fixed
+- Improve provider error handling and retry behavior
+- Add Brandenburg encoding fixes for Unicode and control characters
+- Mark failed updates as invalid instead of retaining stale data
+
 ## 1.0.14 (2026-11-21)
 ### Fixed
 - Fix SL pegel again
