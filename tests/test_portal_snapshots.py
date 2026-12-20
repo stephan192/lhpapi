@@ -16,7 +16,10 @@ URL_FILES = {url: filename for filename, url in SNAPSHOT_URLS.items()}
 
 def snapshot_bytes(url: str) -> bytes:
     """Return the complete captured response bytes for a URL."""
-    return (SNAPSHOT_DIR / URL_FILES[url]).read_bytes()
+    content = (SNAPSHOT_DIR / URL_FILES[url]).read_bytes()
+    if url == SNAPSHOT_URLS["bw_stations.js"]:
+        content = content.replace(b"\r\n", b"\n").replace(b"\n", b"\r\n")
+    return content
 
 
 def install_snapshot_get(monkeypatch) -> None:
