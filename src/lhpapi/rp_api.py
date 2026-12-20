@@ -61,7 +61,7 @@ def init_RP(ident: str) -> StaticData:  # pylint: disable=invalid-name
         return StaticData()
     except FetchError:
         return StaticData(ident=ident)
-    except Exception:
+    except Exception:  # pylint: disable=broad-exception-caught
         return StaticData()
 
 
@@ -100,5 +100,5 @@ def update_RP(static_data: StaticData) -> DynamicData:  # pylint: disable=invali
                 data_valid=True,
             )
         return DynamicData()
-    except Exception:
+    except Exception:  # pylint: disable=broad-exception-caught
         return DynamicData()
