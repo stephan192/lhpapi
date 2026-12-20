@@ -5,7 +5,6 @@ from __future__ import annotations
 from .api_utils import (
     DynamicData,
     FetchError,
-    LHPError,
     StaticData,
     calc_stage,
     convert_to_datetime,
@@ -45,8 +44,8 @@ def get_basic_station_data(ident: str) -> tuple[str, str, str]:
 def get_stage_levels(internal_url: str) -> list[float]:
     """Get stage levels."""
     stage_levels = [None] * 4
-    nw_stages = fetch_json(internal_url + "/S/alarmlevel.json")
     try:
+        nw_stages = fetch_json(internal_url + "/S/alarmlevel.json")
         for station_data in nw_stages:
             # Unfortunately the source data seems quite incomplete.
             # So we check if the required keys are present in the station_data dictionary:
@@ -94,19 +93,20 @@ def init_NW(ident: str) -> StaticData:  # pylint: disable=invalid-name
         if internal_url is not None:
             stage_levels = get_stage_levels(internal_url)
             hint = get_hint(internal_url)
-        else:
-            stage_levels = [None] * 4
-            hint = None
-        return StaticData(
-            ident=ident,
-            name=name,
-            internal_url=internal_url,
-            url=url,
-            hint=hint,
-            stage_levels=stage_levels,
-        )
-    except Exception as err:
-        raise LHPError(err, "nw_api.py: init_NW()") from err
+            return StaticData(
+                ident=ident,
+                name=name,
+                internal_url=internal_url,
+                url=url,
+                hint=hint,
+                stage_levels=stage_levels,
+                init_done=True,
+            )
+        return StaticData()
+    except FetchError:
+        return StaticData(ident=ident)
+    except Exception:  # pylint: disable=broad-exception-caught
+        return StaticData()
 
 
 def update_NW(static_data: StaticData) -> DynamicData:  # pylint: disable=invalid-name
@@ -123,10 +123,9 @@ def update_NW(static_data: StaticData) -> DynamicData:  # pylint: disable=invali
             level = convert_to_float(data[0]["data"][-1][1])
             stage = calc_stage(level, static_data.stage_levels)
             last_update = convert_to_datetime(data[0]["data"][-1][0], "iso")
-        else:
-            level = None
-            stage = None
-            last_update = None
-        return DynamicData(level=level, stage=stage, last_update=last_update)
-    except Exception as err:
-        raise LHPError(err, "nw_api.py: update_NW()") from err
+            return DynamicData(
+                level=level, stage=stage, last_update=last_update, data_valid=True
+            )
+        return DynamicData()
+    except Exception:  # pylint: disable=broad-exception-caught
+        return DynamicData()

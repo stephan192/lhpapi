@@ -4,7 +4,7 @@ from __future__ import annotations
 
 from .api_utils import (
     DynamicData,
-    LHPError,
+    FetchError,
     StaticData,
     convert_to_datetime,
     convert_to_float,
@@ -29,10 +29,12 @@ def init_TH(ident: str) -> StaticData:  # pylint: disable=invalid-name
                 links = tds[1].find_all("a")
                 url = "https://hnz.thueringen.de" + links[0]["href"]
                 name = tds[2].getText().strip() + " / " + tds[3].getText().strip()
-                return StaticData(ident=ident, name=name, url=url)
+                return StaticData(ident=ident, name=name, url=url, init_done=True)
+        return StaticData()
+    except FetchError:
         return StaticData(ident=ident)
-    except Exception as err:
-        raise LHPError(err, "th_api.py: init_TH()") from err
+    except Exception:  # pylint: disable=broad-exception-caught
+        return StaticData()
 
 
 def update_TH(static_data: StaticData) -> DynamicData:  # pylint: disable=invalid-name
@@ -71,8 +73,12 @@ def update_TH(static_data: StaticData) -> DynamicData:  # pylint: disable=invali
                 level = convert_to_float(tds[9].getText().strip(), True)
                 flow = convert_to_float(tds[11].getText().strip(), True)
                 return DynamicData(
-                    level=level, stage=stage, flow=flow, last_update=last_update
+                    level=level,
+                    stage=stage,
+                    flow=flow,
+                    last_update=last_update,
+                    data_valid=True,
                 )
         return DynamicData()
-    except Exception as err:
-        raise LHPError(err, "th_api.py: update_TH()") from err
+    except Exception:  # pylint: disable=broad-exception-caught
+        return DynamicData()

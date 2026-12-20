@@ -1,0 +1,1476 @@
+<!DOCTYPE html>
+<html lang="de-DE">
+<!-- Template temp_head_generic.html -->
+<head>
+	<meta charset="utf-8">
+		<title>Pegel-Tabelle - Warndienst Binnenhochwasser Hamburg</title>
+	<meta name="keywords" content="Warndienst Binnenhochwasser Hamburg">
+	<meta name="description" content="Pegeldaten und Warnhinweise für Hamburg">
+	<meta http-equiv="refresh" content="900">
+    <meta name="viewport" content="width=device-width, initial-scale=1">	
+	<link rel="apple-touch-icon" sizes="57x57" href="/apple-touch-icon-57x57.png">
+	<link rel="apple-touch-icon" sizes="60x60" href="/apple-touch-icon-60x60.png">
+	<link rel="apple-touch-icon" sizes="72x72" href="/apple-touch-icon-72x72.png">
+	<link rel="apple-touch-icon" sizes="76x76" href="/apple-touch-icon-76x76.png">
+	<link rel="apple-touch-icon" sizes="114x114" href="/apple-touch-icon-114x114.png">
+	<link rel="apple-touch-icon" sizes="120x120" href="/apple-touch-icon-120x120.png">
+	<link rel="apple-touch-icon" sizes="144x144" href="/apple-touch-icon-144x144.png">
+	<link rel="apple-touch-icon" sizes="152x152" href="/apple-touch-icon-152x152.png">
+	<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon-180x180.png">
+	<link rel="icon" type="image/png" href="/favicon-32x32.png" sizes="32x32">
+	<link rel="icon" type="image/png" href="/android-chrome-192x192.png" sizes="192x192">
+	<link rel="icon" type="image/png" href="/favicon-96x96.png" sizes="96x96">
+	<link rel="icon" type="image/png" href="/favicon-16x16.png" sizes="16x16">
+	<link rel="manifest" href="/manifest.json">
+	<link rel="mask-icon" href="/safari-pinned-tab.svg" color="#5bbad5">
+	<meta name="msapplication-TileColor" content="#da532c">
+	<meta name="msapplication-TileImage" content="/mstile-144x144.png">
+	<meta name="theme-color" content="#ffffff">	
+	
+	<!-- Query-Bibliothek  und zugehörige Stylesheets immer einladen:jquery-3.6.4.min.js -->
+	<script src='js/jquery-1.7.2.min.js'></script>
+	<link href="css/style.css" rel="stylesheet">
+	<!-- https://github.com/js-cookie/js-cookie -->
+    <script src='js/js.cookie.min.js'></script>	
+	<script>   
+    var boolLogout = false;
+	</script>
+    
+	<!-- individuelle Skripte / Styles aus pagescript -->
+    
+	<!-- temp_head_script_template.html -->
+	<!-- table scripts -->
+
+	<script src="js/jquery.tablesorter.comb.2.31.3.min.js"></script>
+	<script src="js/jquery.stickytableheaders.min.js"></script>	
+	<script>
+		$(document).ready(function () {
+			// Tablesort  - http://mottie.github.io/tablesorter/docs/
+			$("#pegeltabelle").tablesorter({
+				sortList : [[0,0],[1,0]], // initial sort columns (1., 2.)	'stickyHeaders',
+                widgets: ['zebra',  'reflow2'],
+                    widgetOptions: {
+                    
+                      // extra class name added to the sticky header row
+                      stickyHeaders : '',
+                      // number or jquery selector targeting the position:fixed element
+                      stickyHeaders_offset : 0,
+                      // added to table ID, if it exists
+                      stickyHeaders_cloneId : '-sticky',
+                      // trigger "resize" event on headers
+                      stickyHeaders_addResizeEvent : true,
+                      // if false and a caption exist, it won't be included in the sticky header
+                      stickyHeaders_includeCaption : true,
+                      // The zIndex of the stickyHeaders, allows the user to adjust this to their needs
+                      stickyHeaders_zIndex : 2,
+                      // jQuery selector or object to attach sticky header to
+                      stickyHeaders_attachTo : null,
+                      // jQuery selector or object to monitor horizontal scroll position (defaults: xScroll > attachTo > window)
+                      stickyHeaders_xScroll : null,
+                      // jQuery selector or object to monitor vertical scroll position (defaults: yScroll > attachTo > window)
+                      stickyHeaders_yScroll : null,
+
+                      // scroll table top into view after filtering
+                      stickyHeaders_filteredToTop: true, 
+                      
+                      // class name added to make it responsive (class name within media query)
+                      reflow2_className    : 'ui-table-reflow',
+                      // ignore header cell content with this class name
+                      reflow2_classIgnore  : 'ui-table-reflow-ignore',
+                      // header attribute containing modified header name
+                      reflow2_headerAttrib : 'data-name',
+                      // class name applied to thead labels
+                      reflow2_labelClass   : 'ui-table-cell-label',
+                      // class name applied to first row thead label
+                      reflow2_labelTop     : 'ui-table-cell-label-top'	
+                    }	            
+			});
+
+            // stickytableheaders -  https://github.com/jmosbech/StickyTableHeaders
+            // ist kleiner als das Widget von tablesort
+            //$('#pegeltabelle').stickyTableHeaders();
+	    	    
+
+		}); //	Ende ready function
+	</script>
+    <link href="css/theme.default.min.css" rel="stylesheet" >
+    <link rel="stylesheet" href="css/apm-styles.css">  
+	<style>
+	 .pi_0_0_0 {background:linear-gradient(to top, #2ac319  0,  #2ac319  32%, #3D3D3D 32%, #3D3D3D 35%,  #2ac319 35%, #2ac319 66%, #3D3D3D 66%, #3D3D3D  69%, #2ac319  69%, #2ac319  100%);}  
+
+	</style>
+    
+<!-- /temp_head_script_template.html -->
+    
+	
+	
+</head>
+<body class="page_table  www no-js"> 
+<div class="wrapper">
+    <!-- skip link -->
+	<nav aria-label="Sprungmarken zur Navigation und Inhalt" class="navigation--skip">
+	<a href="#themennavi-skip-target" class="text-assistive display-at-top-on-focus">Springe zur Navigation</a>
+	<a href="#main-skip-target" class="text-assistive display-at-top-on-focus">Springe zum Inhalt</a>
+	</nav>
+    
+     
+    <header class="pheader">
+	<!-- <img class="bg" src="header-map.jpg" /> -->
+    <div class="figwrapper">
+ 	<p class="warndienst">Warndienst Binnenhochwasser Hamburg</p>    
+    <figure>
+        <figcaption class="sr-only">Logo der Stadt Hamburg und Link zur Seite hamburg.de</figcaption>
+ 
+		<a href="https://www.hamburg.de/" class="header__logo-desktop hidden-sm-down" title="die Seite hamburg.de in einem neuen Fenster öffnen" target="_blank"> 
+		<!-- <svg viewBox="0 0 185 52" width="185" height="51.812"> -->
+		<svg role="img" aria-labelledby="hhlogo" class="header__logo-img" width="100%" height="100%" viewBox="0 0 182 52">
+		<title id="hhlogo">Logo der Stadt Hamburg</title>
+  <path class="hhde0" d="M-0.061 11.399h3.17v6.157a3.542 3.542 0 0 1 3.139 -1.646 3.975 3.975 0 0 1 3.17 1.463c0.396 0.549 0.701 1.524 0.701 2.956v6.583h-3.17v-6.461c0 -0.61 0 -2.377 -1.798 -2.377 -0.914 0 -2.042 0.518 -2.042 2.225l0.03 6.644h-3.2V11.399zm19.597 15.513c-0.061 -0.488 -0.122 -0.975 -0.091 -1.463 -1.219 1.737 -2.652 1.737 -3.261 1.737 -1.585 0 -2.286 -0.457 -2.713 -0.853a3.443 3.443 0 0 1 -0.945 -2.377c0 -0.853 0.305 -2.438 2.316 -3.383 1.341 -0.61 3.261 -0.61 4.297 -0.61 0.03 -0.488 -0.03 -0.975 -0.152 -1.432 -0.274 -0.792 -1.128 -0.914 -1.432 -0.914 -0.488 0 -0.945 0.213 -1.219 0.61 -0.183 0.305 -0.274 0.64 -0.244 0.975h-3.108a3.107 3.107 0 0 1 1.219 -2.56c0.975 -0.701 2.255 -0.884 3.292 -0.884 0.914 0 2.804 0.152 3.871 1.402 0.731 0.884 0.762 2.164 0.762 2.682l0.03 4.358c0 0.914 0.091 1.829 0.244 2.743l-2.865 -0.03zm-3.932 -3.353c-0.03 0.823 0.61 1.524 1.432 1.554h0.091c0.518 0 1.006 -0.213 1.341 -0.61 0.549 -0.701 0.61 -1.524 0.61 -2.682 -2.012 -0.183 -3.474 0.457 -3.474 1.737zm9.418 -5.456c0 -0.701 -0.03 -1.371 -0.091 -2.042h3.078l0.091 1.402c0.335 -0.457 1.189 -1.646 3.353 -1.646 2.499 0 3.2 1.524 3.414 2.042 0.914 -1.737 2.377 -2.012 3.474 -2.012 2.194 0 3.078 1.311 3.322 1.737 0.579 0.945 0.549 2.255 0.549 3.2v6.126h-3.2v-6.4c0 -1.158 -0.183 -2.438 -1.829 -2.438 -1.92 0 -1.951 1.798 -1.951 3.383v5.425h-3.2v-6.4c0 -0.853 -0.03 -2.377 -1.798 -2.377 -2.012 0 -2.012 1.707 -2.012 2.438v6.4h-3.2v-8.839zm20.146 -6.675h3.17v5.944c0.731 -0.975 1.859 -1.524 3.078 -1.463 2.652 0 4.724 2.072 4.724 5.73 0 4.054 -2.377 5.486 -4.541 5.486 -0.549 0 -2.286 -0.03 -3.261 -1.737 -0.03 0.335 -0.03 0.853 -0.122 1.524h-3.078l0.03 -15.483zm5.395 6.614c-2.347 0 -2.347 2.652 -2.347 3.353 0 2.469 1.067 3.657 2.499 3.657 2.194 0 2.194 -2.743 2.194 -3.292 0 -0.853 -0.03 -3.718 -2.347 -3.718zm10.972 -1.981v6.493c0 0.945 0 2.377 1.707 2.377 2.042 0 2.042 -1.524 2.042 -3.383v-5.486h3.261v7.162c0.03 2.347 0.061 2.621 0.061 2.895s0.03 0.488 0.091 0.792h-3.078l-0.122 -1.432a3.527 3.527 0 0 1 -3.2 1.737 4.155 4.155 0 0 1 -3.261 -1.463c-0.701 -0.884 -0.701 -2.377 -0.701 -2.926v-6.765h3.2zm10.027 2.682c0 -0.518 -0.091 -2.072 -0.152 -2.713h2.987l0.061 2.072c0.396 -0.914 1.128 -2.225 3.688 -2.103v2.865c-3.231 -0.305 -3.414 1.341 -3.414 2.713v5.334h-3.2v-8.167h0.03zm18.134 -2.621a26.492 26.492 0 0 0 -0.152 2.682v8.016c0 3.993 -3.322 4.389 -5.425 4.389 -1.554 0 -4.572 -0.183 -4.785 -3.474h3.048c0.03 0.335 0.183 1.493 1.89 1.493 0.945 0 1.768 -0.457 1.981 -1.432 0.122 -0.549 0.122 -0.914 0.152 -2.591a3.428 3.428 0 0 1 -2.926 1.493c-3.109 0 -4.572 -2.713 -4.572 -5.334 0 -2.743 1.524 -5.364 4.633 -5.364 1.981 0 2.713 1.067 3.048 1.554l0.122 -1.432h2.987zm-5.456 8.412c2.225 0 2.225 -2.621 2.225 -3.109 0 -1.219 -0.244 -3.322 -2.164 -3.322 -1.219 0 -2.194 0.914 -2.194 3.261 0 0.549 0 3.17 2.133 3.17zm8.625 -0.183h2.377v2.56h-2.377v-2.56zm13.624 -12.923h2.012v13.776c0 0.244 0.03 1.158 0.091 1.707h-2.012l-0.03 -1.707a2.697 2.697 0 0 1 -0.975 1.128 4.854 4.854 0 0 1 -2.682 0.792c-1.432 0 -4.633 -0.762 -4.633 -5.486 0 -4.114 2.347 -5.882 4.876 -5.882 2.316 0 3.109 1.371 3.353 1.829v-6.156zm-0.762 6.949c-0.579 -0.701 -1.463 -1.128 -2.377 -1.097 -2.956 0 -2.956 3.596 -2.956 4.328 0 1.92 0.488 4.145 2.956 4.145 3.2 0 3.2 -3.505 3.2 -4.328 0 -1.615 -0.366 -2.469 -0.823 -3.048zm7.65 3.537c-0.03 2.225 0.884 3.901 3.109 3.901 1.311 0 2.377 -0.701 2.53 -2.225h2.012a3.626 3.626 0 0 1 -0.914 2.255c-0.457 0.549 -1.554 1.432 -3.718 1.432 -3.383 0 -4.998 -2.103 -4.998 -5.516 0 -2.133 0.427 -3.901 2.133 -5.059 1.036 -0.731 2.316 -0.792 2.956 -0.792 4.846 0 4.724 4.267 4.694 6.035l-7.802 -0.03zm5.699 -1.432c0.03 -1.036 -0.183 -3.17 -2.682 -3.17 -1.311 0 -2.895 0.792 -2.956 3.17h5.638z"></path>
+  <g id="sign_de">
+    <path d="m184.787 44.955 0.244 -0.061v2.591c-21.822 6.065 -37.549 4.389 -59.34 0.061 -18.805 -3.749 -33.099 -6.461 -51.934 -0.03v-2.652c18.866 -6.278 33.617 -3.535 52.422 0.213 21.273 4.236 36.909 6.004 58.609 -0.122z" fill="#005ca9"></path>
+    <path class="hhde2" d="m153.12 45.717 -0.091 -8.199c0 -2.469 -1.981 -4.45 -4.45 -4.45s-4.45 1.981 -4.45 4.45l-0.091 7.437c-4.815 -0.579 -9.448 -1.371 -14.05 -2.194 1.981 -5.425 2.956 -9.783 3.383 -15.97h30.417c0.427 6.431 1.89 12.496 4.054 18.53 -4.876 0.488 -9.814 0.61 -14.721 0.396zM139.558 8.686h-1.615l-0.792 1.402 -0.823 -1.402h-1.616l0.823 -1.402 -0.823 -1.402h1.615l0.823 -1.402 0.792 1.402h1.615l-0.792 1.402zm22.919 0h-1.615l-0.823 1.402 -0.792 -1.402h-1.615l0.792 -1.402 -0.792 -1.402h1.615l0.792 -1.402 0.823 1.402h1.615l-0.823 1.402z"></path>
+    <path class="hhde2" d="M144.434 9.265v-0.122a4.141 4.141 0 0 1 3.2 -4.023V3.322h-1.493V1.646h1.493V-0.061h1.92v1.707h1.493v1.676h-1.493V5.09c1.951 0.427 3.109 2.164 3.2 4.175h1.615v2.133h-1.798v11.429h3.901V11.399h7.194v11.429h2.255v2.194h-34.653v-2.194h2.255V11.399h7.193v11.429h3.901V11.399h-1.798V9.266h1.615z"></path>
+  </g>
+	</svg>
+	</a>
+  
+    </figure>
+	</div>
+	<div class="header__river"> 
+		<div class="header__bow">
+		<!--
+		<svg class="" aria-label="Schiffsbug-Symbol" viewBox="0 0 406 116">
+			<path d="M405.992 0H0v116h303.192c15.1 0 21.876-5.341 24.7-7.6 6.5-5.2 78.1-108.4 78.1-108.4z" fill="#e10019"></path>
+			<title>Schiffsbug-Symbol</title>
+		</svg>
+		-->
+		<svg role="img" class="hhbow" aria-labelledby="hhbug" viewBox="0 0 73.5 21" width="73.5" height="21">
+            <title id="hhbug">Schiffsbug-Symbol</title>
+			<path d="M73.499 0H0v21h54.888c2.734 0 3.96 -0.967 4.472 -1.376 1.177 -0.941 14.139 -19.624 14.139 -19.624z" fill="#e10019"></path>
+        </svg>
+			
+		</div> 
+	</div>
+	
+    <nav class="navhead" aria-label="Hauptnavigation" id="themennavi-skip-target">  
+		
+		
+<!--  temp_head_nav.html -->
+<ul class="main-navigation">
+    <li role="presentation" class="main-nav main-nav--home">
+    <a  title="zur Seite Start" href="beschreibung.html">Beschreibung</a>
+    </li>
+    <li role="presentation" class="main-nav main-nav--karte">
+    <a  title="zur Seite Pegel-Karte" href="karte.html">Pegel-Karte</a>
+    </li>
+    <li role="presentation" class="main-nav main-nav--liste">
+    <a  title="zur Seite Pegel-Tabelle" href="pegel.html">Pegel-Tabelle</a>
+    </li>
+    <li role="presentation" class="main-nav main-nav--lage">
+    <a  title="zur Seite Lagebericht" href="lagebericht.html">Lagebericht</a>
+    </li>
+    <li role="presentation" class="main-nav main-nav--info">
+    <a  title="zur Seite Betriebsinformationen" href="betriebsinfos.html">Betriebsinformationen</a>
+    </li>
+    <li role="presentation" class="main-nav main-nav--admin">
+    <a id="login" role="menuitem" title="zum interner Bereich" href="wbh_adm_start.php">Anmelden</a>
+    </li>
+</ul>
+<!--  /temp_head_nav.html -->
+		
+		<!--
+		<ul class="main-navigation">		
+			<li class="main-nav main-nav--home">
+			<a title="zur Seite Start" href="http://dev.wabiha.de/beschreibung.html">Beschreibung</a>
+			</li>
+			<li class="main-nav main-nav--karte">
+			<a title="zur Seite Pegel-Karte" href="http://dev.wabiha.de/karte.html">Pegel-Karte</a>
+			</li>
+			<li class="main-nav main-nav--liste">
+			<a title="zur Seite Pegel-Tabelle" href="http://dev.wabiha.de/pegel.html">Pegel-Tabelle</a>
+			</li>
+			<li class="main-nav main-nav--lage">
+			<a title="zur Seite Lagebericht" href="http://dev.wabiha.de/lagebericht.html">Lagebericht</a>
+			</li>
+			<li class="main-nav main-nav--info">
+			<a title="zur Seite Betriebsinformationen" href="http://dev.wabiha.de/betriebsinfos.html">Betriebsinformationen</a>
+			</li>
+			<li class="main-nav main-nav--admin">
+			<a id="login" title="zum interner Bereich" href="http://dev.wabiha.de/wbh_adm_start.php">Anmelden</a>
+			</li>
+		</ul>
+		-->
+    </nav>
+    
+	</header><!-- .header-->
+
+	<main class="content logout" id="main-skip-target">
+        <h1 id='tab-label'>Pegel- und Warnstufentabelle</h1>     
+		<div class="content--text">	
+
+
+<!-- /temp_head_generic.html -->
+	   <aside class="legende legende--table legende--top" aria-label="Legende">
+	   	<h2>Warnstufe</h2>
+		<dl>
+		 <dt><span role='img' aria-label='Status grün' class='cssicon cssicon--circle pi_0' title='Status grün' ></span></dt><dd>Keine Warnstufe</dd>
+		 <dt><span role='img' aria-label='Status gelb' class='cssicon cssicon--circle pi_1' title='Status gelb' ></span></dt><dd>Mittlere Warnstufe</dd>
+		 <dt><span role='img'  aria-label='Status rot' class='cssicon cssicon--circle pi_2' title='Status rot' ></span></dt><dd>Hohe Warnstufe</dd>
+		 <dt><span role='img' aria-label='Status lila' class='cssicon cssicon--circle pi_3' title='Status lila' ></span></dt><dd>Sehr hohe Warnstufe (Niederschlag)</dd>		 
+		 <dt><span role='img'  aria-label='Status grau' class='cssicon cssicon--circle pi_-1' title='Status grau' ></span></dt><dd>Keine aktuellen Daten</dd>
+		</dl>
+		</aside><div class='nhh' meta-data='99003 - Brügkamp'><h2>Niederschlagsvorhersage Großraum Hamburg:</h2> <span class='heading'>Menge:</span>13.9 mm / 20 Std.<span class='heading'>Datum:</span>20.12.26 11:00<span class='heading'>Status:</span><span role='img' aria-label='Grün: keine Warnstufe' title='Grün: keine Warnstufe' class='cssicon cssicon--circle pi_0'></span></div>
+
+    <table class='tablesorter pegeltabelle table--pegel  ui-table-reflow' id='pegeltabelle' aria-labelledby='tab-label'>
+    <caption class='sr-only'>Tabelle mit Wasserstands- und Niederschlagsdaten der Pegel</caption>
+    <thead><tr>
+    <th data-name='Gewässer' scope='col' rowspan="2">Gewässer</th>
+    <th data-name='Pegel' scope='col' rowspan="2">Pegel</th>
+	
+    <th data-name='Wasserstandswerte' class='sorter-false colhead' scope='col' colspan="4">Wasserstand</th>
+    <th data-name='Gemessener Gebietsniederschlag' class='sorter-false colhead' scope='col' colspan="3">Gemessener Gebietsniederschlag</th>
+    </tr>
+    <tr class="last">
+    <th data-name='W&nbsp;[NHN&nbsp;&plusmn;&nbsp;cm]' class='sorter-false noumbruch' scope='col'>W&nbsp;[NHN&nbsp;&plusmn;&nbsp;cm]</th>
+    <th data-name='Datum&nbsp;/&nbsp;Uhrzeit' class='noumbruch' scope='col'>Datum&nbsp;/&nbsp;Uhrzeit</th>
+    <th data-name='Trend' class='sorter-false' scope='col'>Trend</th>
+    <th data-name='Warnstufe' scope='col'>Warnstufe</th>
+    <th data-name='Menge&nbsp;[mm]&nbsp;/&nbsp;Zeitraum' class='sorter-false noumbruch' scope='col'>Menge&nbsp;[mm]&nbsp;/&nbsp;Zeitraum</th>
+    <th data-name='Datum&nbsp;/&nbsp;Uhrzeit' class='noumbruch' scope='col'>Datum&nbsp;/&nbsp;Uhrzeit</th>
+    <th data-name='Warnstufe' class='' scope='col'>Warnstufe</th>
+    </tr></thead>
+    <tbody><tr><td itemscope><b class='remove-me ui-table-cell-label'>Gewässer</b><span itemprop='name'>Ammersbek</span></td><td class='ganglinie popups icon imgicon left'><b class='remove-me ui-table-cell-label'>Pegel</b>
+       <button class='pegelbuttonlink p99003' 
+        data-modal='grafik-99003.html' 
+        data-modalTitle='Details zum Pegel Brügkamp - 99003' 
+        id='modal_99003_lnk' 
+
+        aria-controls='modal_99003' 
+        aria-label='Öffnet ein modales Fenster mit dem Pegelverlauf' 
+        aria-describedby='tooltip-target-99003' 
+        tabindex='0' 
+        z-index='99' style='transform: scale(1);'>
+            <span class=''
+            id='tooltip-target-99003' 
+            aria-label='Pegel 99003 - keine Warnung' 
+            title='Pegel 99003 - keine Warnung - Klick für Details'>Brügkamp
+            </span>
+    </button><td itemscope itemtype='http://schema.org/QuantitativeValue'><b class='remove-me ui-table-cell-label ui-table-cell-label-top'>Wasserstand-Werte</b><b class='remove-me ui-table-cell-label'>Wasserstand W&nbsp;[NHN&nbsp;&plusmn;&nbsp;cm]</b><span itemprop='value'>2.131</span></td><td class='noumbruch' ><b class='remove-me ui-table-cell-label'>Datum / Uhrzeit</b>20.12.26 06:00</td><td class='trend-0 icon imgicon'><b class='remove-me ui-table-cell-label'>Trend</b>gleich</td><td class='warn-0 '  data-text='0'><b class='remove-me ui-table-cell-label'>Warnstufe</b><span role='img' alt='' class='cssicon cssicon--circle pi_0'></span>keine</td><td class='noumbruch'><b class='remove-me ui-table-cell-label ui-table-cell-label-top'>Gemessener Gebietsniederschlag</b><b class='remove-me ui-table-cell-label'>Menge&nbsp;[mm]&nbsp;/&nbsp;Zeitraum</b>1.5 mm / 24 Std.</td><td><b class='remove-me ui-table-cell-label'>Datum&nbsp;/&nbsp;Uhrzeit</b>20.12.26 11:05</td><td class='backnieder warn-0 icon'  data-text='0'><b class='remove-me ui-table-cell-label'>Warnstufe</b><span role='img' alt='' class='cssicon cssicon--circle pi_0'></span>keine</td></tr>
+<tr><td itemscope><b class='remove-me ui-table-cell-label'>Gewässer</b><span itemprop='name'>Lottbek</span></td><td class='ganglinie popups icon imgicon left'><b class='remove-me ui-table-cell-label'>Pegel</b>
+       <button class='pegelbuttonlink p99004' 
+        data-modal='grafik-99004.html' 
+        data-modalTitle='Details zum Pegel Lottbektal - 99004' 
+        id='modal_99004_lnk' 
+
+        aria-controls='modal_99004' 
+        aria-label='Öffnet ein modales Fenster mit dem Pegelverlauf' 
+        aria-describedby='tooltip-target-99004' 
+        tabindex='0' 
+        z-index='99' style='transform: scale(1);'>
+            <span class=''
+            id='tooltip-target-99004' 
+            aria-label='Pegel 99004 - keine Warnung' 
+            title='Pegel 99004 - keine Warnung - Klick für Details'>Lottbektal
+            </span>
+    </button><td itemscope itemtype='http://schema.org/QuantitativeValue'><b class='remove-me ui-table-cell-label ui-table-cell-label-top'>Wasserstand-Werte</b><b class='remove-me ui-table-cell-label'>Wasserstand W&nbsp;[NHN&nbsp;&plusmn;&nbsp;cm]</b><span itemprop='value'>2.400</span></td><td class='noumbruch' ><b class='remove-me ui-table-cell-label'>Datum / Uhrzeit</b>20.12.26 06:00</td><td class='trend-0 icon imgicon'><b class='remove-me ui-table-cell-label'>Trend</b>gleich</td><td class='warn-0 '  data-text='0'><b class='remove-me ui-table-cell-label'>Warnstufe</b><span role='img' alt='' class='cssicon cssicon--circle pi_0'></span>keine</td><td class='noumbruch'><b class='remove-me ui-table-cell-label ui-table-cell-label-top'>Gemessener Gebietsniederschlag</b><b class='remove-me ui-table-cell-label'>Menge&nbsp;[mm]&nbsp;/&nbsp;Zeitraum</b>1.9 mm / 24 Std.</td><td><b class='remove-me ui-table-cell-label'>Datum&nbsp;/&nbsp;Uhrzeit</b>20.12.26 11:05</td><td class='backnieder warn-0 icon'  data-text='0'><b class='remove-me ui-table-cell-label'>Warnstufe</b><span role='img' alt='' class='cssicon cssicon--circle pi_0'></span>keine</td></tr>
+<tr><td itemscope><b class='remove-me ui-table-cell-label'>Gewässer</b><span itemprop='name'>Ammersbek</span></td><td class='ganglinie popups icon imgicon left'><b class='remove-me ui-table-cell-label'>Pegel</b>
+       <button class='pegelbuttonlink p99006' 
+        data-modal='grafik-99006.html' 
+        data-modalTitle='Details zum Pegel Herrenhausallee - 99006' 
+        id='modal_99006_lnk' 
+
+        aria-controls='modal_99006' 
+        aria-label='Öffnet ein modales Fenster mit dem Pegelverlauf' 
+        aria-describedby='tooltip-target-99006' 
+        tabindex='0' 
+        z-index='99' style='transform: scale(1);'>
+            <span class=''
+            id='tooltip-target-99006' 
+            aria-label='Pegel 99006 - keine Warnung' 
+            title='Pegel 99006 - keine Warnung - Klick für Details'>Herrenhausallee
+            </span>
+    </button><td itemscope itemtype='http://schema.org/QuantitativeValue'><b class='remove-me ui-table-cell-label ui-table-cell-label-top'>Wasserstand-Werte</b><b class='remove-me ui-table-cell-label'>Wasserstand W&nbsp;[NHN&nbsp;&plusmn;&nbsp;cm]</b><span itemprop='value'>2.036</span></td><td class='noumbruch' ><b class='remove-me ui-table-cell-label'>Datum / Uhrzeit</b>20.12.26 07:00</td><td class='trend-0 icon imgicon'><b class='remove-me ui-table-cell-label'>Trend</b>gleich</td><td class='warn-0 '  data-text='0'><b class='remove-me ui-table-cell-label'>Warnstufe</b><span role='img' alt='' class='cssicon cssicon--circle pi_0'></span>keine</td><td class='noumbruch'><b class='remove-me ui-table-cell-label ui-table-cell-label-top'>Gemessener Gebietsniederschlag</b><b class='remove-me ui-table-cell-label'>Menge&nbsp;[mm]&nbsp;/&nbsp;Zeitraum</b>1.7 mm / 24 Std.</td><td><b class='remove-me ui-table-cell-label'>Datum&nbsp;/&nbsp;Uhrzeit</b>20.12.26 11:05</td><td class='backnieder warn-0 icon'  data-text='0'><b class='remove-me ui-table-cell-label'>Warnstufe</b><span role='img' alt='' class='cssicon cssicon--circle pi_0'></span>keine</td></tr>
+<tr><td itemscope><b class='remove-me ui-table-cell-label'>Gewässer</b><span itemprop='name'>Kollau</span></td><td class='ganglinie popups icon imgicon left'><b class='remove-me ui-table-cell-label'>Pegel</b>
+       <button class='pegelbuttonlink p99007' 
+        data-modal='grafik-99007.html' 
+        data-modalTitle='Details zum Pegel Vogt-Kölln-Straße - 99007' 
+        id='modal_99007_lnk' 
+
+        aria-controls='modal_99007' 
+        aria-label='Öffnet ein modales Fenster mit dem Pegelverlauf' 
+        aria-describedby='tooltip-target-99007' 
+        tabindex='0' 
+        z-index='99' style='transform: scale(1);'>
+            <span class=''
+            id='tooltip-target-99007' 
+            aria-label='Pegel 99007 - keine Warnung' 
+            title='Pegel 99007 - keine Warnung - Klick für Details'>Vogt-Kölln-Straße
+            </span>
+    </button><td itemscope itemtype='http://schema.org/QuantitativeValue'><b class='remove-me ui-table-cell-label ui-table-cell-label-top'>Wasserstand-Werte</b><b class='remove-me ui-table-cell-label'>Wasserstand W&nbsp;[NHN&nbsp;&plusmn;&nbsp;cm]</b><span itemprop='value'>810</span></td><td class='noumbruch' ><b class='remove-me ui-table-cell-label'>Datum / Uhrzeit</b>20.12.26 09:00</td><td class='trend-0 icon imgicon'><b class='remove-me ui-table-cell-label'>Trend</b>gleich</td><td class='warn-0 '  data-text='0'><b class='remove-me ui-table-cell-label'>Warnstufe</b><span role='img' alt='' class='cssicon cssicon--circle pi_0'></span>keine</td><td class='noumbruch'><b class='remove-me ui-table-cell-label ui-table-cell-label-top'>Gemessener Gebietsniederschlag</b><b class='remove-me ui-table-cell-label'>Menge&nbsp;[mm]&nbsp;/&nbsp;Zeitraum</b>1.6 mm / 24 Std.</td><td><b class='remove-me ui-table-cell-label'>Datum&nbsp;/&nbsp;Uhrzeit</b>20.12.26 11:05</td><td class='backnieder warn-0 icon'  data-text='0'><b class='remove-me ui-table-cell-label'>Warnstufe</b><span role='img' alt='' class='cssicon cssicon--circle pi_0'></span>keine</td></tr>
+<tr><td itemscope><b class='remove-me ui-table-cell-label'>Gewässer</b><span itemprop='name'>Bredenbek</span></td><td class='ganglinie popups icon imgicon left'><b class='remove-me ui-table-cell-label'>Pegel</b>
+       <button class='pegelbuttonlink p99014' 
+        data-modal='grafik-99014.html' 
+        data-modalTitle='Details zum Pegel Wohldorfer Damm - 99014' 
+        id='modal_99014_lnk' 
+
+        aria-controls='modal_99014' 
+        aria-label='Öffnet ein modales Fenster mit dem Pegelverlauf' 
+        aria-describedby='tooltip-target-99014' 
+        tabindex='0' 
+        z-index='99' style='transform: scale(1);'>
+            <span class=''
+            id='tooltip-target-99014' 
+            aria-label='Pegel 99014 - keine Warnung' 
+            title='Pegel 99014 - keine Warnung - Klick für Details'>Wohldorfer Damm
+            </span>
+    </button><td itemscope itemtype='http://schema.org/QuantitativeValue'><b class='remove-me ui-table-cell-label ui-table-cell-label-top'>Wasserstand-Werte</b><b class='remove-me ui-table-cell-label'>Wasserstand W&nbsp;[NHN&nbsp;&plusmn;&nbsp;cm]</b><span itemprop='value'>1.757</span></td><td class='noumbruch' ><b class='remove-me ui-table-cell-label'>Datum / Uhrzeit</b>20.12.26 11:00</td><td class='trend-0 icon imgicon'><b class='remove-me ui-table-cell-label'>Trend</b>gleich</td><td class='warn-0 '  data-text='0'><b class='remove-me ui-table-cell-label'>Warnstufe</b><span role='img' alt='' class='cssicon cssicon--circle pi_0'></span>keine</td><td class='noumbruch'><b class='remove-me ui-table-cell-label ui-table-cell-label-top'>Gemessener Gebietsniederschlag</b><b class='remove-me ui-table-cell-label'>Menge&nbsp;[mm]&nbsp;/&nbsp;Zeitraum</b>1.8 mm / 24 Std.</td><td><b class='remove-me ui-table-cell-label'>Datum&nbsp;/&nbsp;Uhrzeit</b>20.12.26 11:05</td><td class='backnieder warn-0 icon'  data-text='0'><b class='remove-me ui-table-cell-label'>Warnstufe</b><span role='img' alt='' class='cssicon cssicon--circle pi_0'></span>keine</td></tr>
+<tr><td itemscope><b class='remove-me ui-table-cell-label'>Gewässer</b><span itemprop='name'>RHB Bredenbek/Hörndiek</span></td><td class='ganglinie popups icon imgicon left'><b class='remove-me ui-table-cell-label'>Pegel</b>
+       <button class='pegelbuttonlink p99015' 
+        data-modal='grafik-99015.html' 
+        data-modalTitle='Details zum Pegel RHB Wohldorfer Damm - 99015' 
+        id='modal_99015_lnk' 
+
+        aria-controls='modal_99015' 
+        aria-label='Öffnet ein modales Fenster mit dem Pegelverlauf' 
+        aria-describedby='tooltip-target-99015' 
+        tabindex='0' 
+        z-index='99' style='transform: scale(1);'>
+            <span class=''
+            id='tooltip-target-99015' 
+            aria-label='Pegel 99015 - keine Warnung' 
+            title='Pegel 99015 - keine Warnung - Klick für Details'>RHB Wohldorfer Damm
+            </span>
+    </button><td itemscope itemtype='http://schema.org/QuantitativeValue'><b class='remove-me ui-table-cell-label ui-table-cell-label-top'>Wasserstand-Werte</b><b class='remove-me ui-table-cell-label'>Wasserstand W&nbsp;[NHN&nbsp;&plusmn;&nbsp;cm]</b><span itemprop='value'>1.968</span></td><td class='noumbruch' ><b class='remove-me ui-table-cell-label'>Datum / Uhrzeit</b>20.12.26 11:00</td><td class='trend-0 icon imgicon'><b class='remove-me ui-table-cell-label'>Trend</b>gleich</td><td class='warn-0 '  data-text='0'><b class='remove-me ui-table-cell-label'>Warnstufe</b><span role='img' alt='' class='cssicon cssicon--circle pi_0'></span>keine</td><td class='noumbruch'><b class='remove-me ui-table-cell-label ui-table-cell-label-top'>Gemessener Gebietsniederschlag</b><b class='remove-me ui-table-cell-label'>Menge&nbsp;[mm]&nbsp;/&nbsp;Zeitraum</b>1.8 mm / 24 Std.</td><td><b class='remove-me ui-table-cell-label'>Datum&nbsp;/&nbsp;Uhrzeit</b>20.12.26 11:05</td><td class='backnieder warn-0 icon'  data-text='0'><b class='remove-me ui-table-cell-label'>Warnstufe</b><span role='img' alt='' class='cssicon cssicon--circle pi_0'></span>keine</td></tr>
+<tr><td itemscope><b class='remove-me ui-table-cell-label'>Gewässer</b><span itemprop='name'>Mellingbek</span></td><td class='ganglinie popups icon imgicon left'><b class='remove-me ui-table-cell-label'>Pegel</b>
+       <button class='pegelbuttonlink p99019' 
+        data-modal='grafik-99019.html' 
+        data-modalTitle='Details zum Pegel Poppenbüttler Hauptstraße - 99019' 
+        id='modal_99019_lnk' 
+
+        aria-controls='modal_99019' 
+        aria-label='Öffnet ein modales Fenster mit dem Pegelverlauf' 
+        aria-describedby='tooltip-target-99019' 
+        tabindex='0' 
+        z-index='99' style='transform: scale(1);'>
+            <span class=''
+            id='tooltip-target-99019' 
+            aria-label='Pegel 99019 - keine Warnung' 
+            title='Pegel 99019 - keine Warnung - Klick für Details'>Poppenbüttler Hauptstraße
+            </span>
+    </button><td itemscope itemtype='http://schema.org/QuantitativeValue'><b class='remove-me ui-table-cell-label ui-table-cell-label-top'>Wasserstand-Werte</b><b class='remove-me ui-table-cell-label'>Wasserstand W&nbsp;[NHN&nbsp;&plusmn;&nbsp;cm]</b><span itemprop='value'>1.416</span></td><td class='noumbruch' ><b class='remove-me ui-table-cell-label'>Datum / Uhrzeit</b>20.12.26 06:00</td><td class='trend-0 icon imgicon'><b class='remove-me ui-table-cell-label'>Trend</b>gleich</td><td class='warn-0 '  data-text='0'><b class='remove-me ui-table-cell-label'>Warnstufe</b><span role='img' alt='' class='cssicon cssicon--circle pi_0'></span>keine</td><td class='noumbruch'><b class='remove-me ui-table-cell-label ui-table-cell-label-top'>Gemessener Gebietsniederschlag</b><b class='remove-me ui-table-cell-label'>Menge&nbsp;[mm]&nbsp;/&nbsp;Zeitraum</b>1.6 mm / 24 Std.</td><td><b class='remove-me ui-table-cell-label'>Datum&nbsp;/&nbsp;Uhrzeit</b>20.12.26 11:05</td><td class='backnieder warn-0 icon'  data-text='0'><b class='remove-me ui-table-cell-label'>Warnstufe</b><span role='img' alt='' class='cssicon cssicon--circle pi_0'></span>keine</td></tr>
+<tr><td itemscope><b class='remove-me ui-table-cell-label'>Gewässer</b><span itemprop='name'>Saselbek</span></td><td class='ganglinie popups icon imgicon left'><b class='remove-me ui-table-cell-label'>Pegel</b>
+       <button class='pegelbuttonlink p99020' 
+        data-modal='grafik-99020.html' 
+        data-modalTitle='Details zum Pegel Bergstedter Chaussee - 99020' 
+        id='modal_99020_lnk' 
+
+        aria-controls='modal_99020' 
+        aria-label='Öffnet ein modales Fenster mit dem Pegelverlauf' 
+        aria-describedby='tooltip-target-99020' 
+        tabindex='0' 
+        z-index='99' style='transform: scale(1);'>
+            <span class=''
+            id='tooltip-target-99020' 
+            aria-label='Pegel 99020 - keine Warnung' 
+            title='Pegel 99020 - keine Warnung - Klick für Details'>Bergstedter Chaussee
+            </span>
+    </button><td itemscope itemtype='http://schema.org/QuantitativeValue'><b class='remove-me ui-table-cell-label ui-table-cell-label-top'>Wasserstand-Werte</b><b class='remove-me ui-table-cell-label'>Wasserstand W&nbsp;[NHN&nbsp;&plusmn;&nbsp;cm]</b><span itemprop='value'>2.161</span></td><td class='noumbruch' ><b class='remove-me ui-table-cell-label'>Datum / Uhrzeit</b>20.12.26 11:00</td><td class='trend-0 icon imgicon'><b class='remove-me ui-table-cell-label'>Trend</b>gleich</td><td class='warn-0 '  data-text='0'><b class='remove-me ui-table-cell-label'>Warnstufe</b><span role='img' alt='' class='cssicon cssicon--circle pi_0'></span>keine</td><td class='noumbruch'><b class='remove-me ui-table-cell-label ui-table-cell-label-top'>Gemessener Gebietsniederschlag</b><b class='remove-me ui-table-cell-label'>Menge&nbsp;[mm]&nbsp;/&nbsp;Zeitraum</b>1.8 mm / 24 Std.</td><td><b class='remove-me ui-table-cell-label'>Datum&nbsp;/&nbsp;Uhrzeit</b>20.12.26 11:05</td><td class='backnieder warn-0 icon'  data-text='0'><b class='remove-me ui-table-cell-label'>Warnstufe</b><span role='img' alt='' class='cssicon cssicon--circle pi_0'></span>keine</td></tr>
+<tr><td itemscope><b class='remove-me ui-table-cell-label'>Gewässer</b><span itemprop='name'>Alster</span></td><td class='ganglinie popups icon imgicon left'><b class='remove-me ui-table-cell-label'>Pegel</b>
+       <button class='pegelbuttonlink p99021' 
+        data-modal='grafik-99021.html' 
+        data-modalTitle='Details zum Pegel Schleuse Poppenbüttel - 99021' 
+        id='modal_99021_lnk' 
+
+        aria-controls='modal_99021' 
+        aria-label='Öffnet ein modales Fenster mit dem Pegelverlauf' 
+        aria-describedby='tooltip-target-99021' 
+        tabindex='0' 
+        z-index='99' style='transform: scale(1);'>
+            <span class=''
+            id='tooltip-target-99021' 
+            aria-label='Pegel 99021 - keine Warnung' 
+            title='Pegel 99021 - keine Warnung - Klick für Details'>Schleuse Poppenbüttel
+            </span>
+    </button><td itemscope itemtype='http://schema.org/QuantitativeValue'><b class='remove-me ui-table-cell-label ui-table-cell-label-top'>Wasserstand-Werte</b><b class='remove-me ui-table-cell-label'>Wasserstand W&nbsp;[NHN&nbsp;&plusmn;&nbsp;cm]</b><span itemprop='value'>1.022</span></td><td class='noumbruch' ><b class='remove-me ui-table-cell-label'>Datum / Uhrzeit</b>20.12.26 06:00</td><td class='trend-0 icon imgicon'><b class='remove-me ui-table-cell-label'>Trend</b>gleich</td><td class='warn-0 '  data-text='0'><b class='remove-me ui-table-cell-label'>Warnstufe</b><span role='img' alt='' class='cssicon cssicon--circle pi_0'></span>keine</td><td class='noumbruch'><b class='remove-me ui-table-cell-label ui-table-cell-label-top'>Gemessener Gebietsniederschlag</b><b class='remove-me ui-table-cell-label'>Menge&nbsp;[mm]&nbsp;/&nbsp;Zeitraum</b>1.8 mm / 24 Std.</td><td><b class='remove-me ui-table-cell-label'>Datum&nbsp;/&nbsp;Uhrzeit</b>20.12.26 11:05</td><td class='backnieder warn-0 icon'  data-text='0'><b class='remove-me ui-table-cell-label'>Warnstufe</b><span role='img' alt='' class='cssicon cssicon--circle pi_0'></span>keine</td></tr>
+<tr><td itemscope><b class='remove-me ui-table-cell-label'>Gewässer</b><span itemprop='name'>Susebek</span></td><td class='ganglinie popups icon imgicon left'><b class='remove-me ui-table-cell-label'>Pegel</b>
+       <button class='pegelbuttonlink p99023' 
+        data-modal='grafik-99023.html' 
+        data-modalTitle='Details zum Pegel Teetzparkweg - 99023' 
+        id='modal_99023_lnk' 
+
+        aria-controls='modal_99023' 
+        aria-label='Öffnet ein modales Fenster mit dem Pegelverlauf' 
+        aria-describedby='tooltip-target-99023' 
+        tabindex='0' 
+        z-index='99' style='transform: scale(1);'>
+            <span class=''
+            id='tooltip-target-99023' 
+            aria-label='Pegel 99023 - keine Warnung' 
+            title='Pegel 99023 - keine Warnung - Klick für Details'>Teetzparkweg
+            </span>
+    </button><td itemscope itemtype='http://schema.org/QuantitativeValue'><b class='remove-me ui-table-cell-label ui-table-cell-label-top'>Wasserstand-Werte</b><b class='remove-me ui-table-cell-label'>Wasserstand W&nbsp;[NHN&nbsp;&plusmn;&nbsp;cm]</b><span itemprop='value'>730</span></td><td class='noumbruch' ><b class='remove-me ui-table-cell-label'>Datum / Uhrzeit</b>20.12.26 11:00</td><td class='trend-0 icon imgicon'><b class='remove-me ui-table-cell-label'>Trend</b>gleich</td><td class='warn-0 '  data-text='0'><b class='remove-me ui-table-cell-label'>Warnstufe</b><span role='img' alt='' class='cssicon cssicon--circle pi_0'></span>keine</td><td class='noumbruch'><b class='remove-me ui-table-cell-label ui-table-cell-label-top'>Gemessener Gebietsniederschlag</b><b class='remove-me ui-table-cell-label'>Menge&nbsp;[mm]&nbsp;/&nbsp;Zeitraum</b>1.8 mm / 24 Std.</td><td><b class='remove-me ui-table-cell-label'>Datum&nbsp;/&nbsp;Uhrzeit</b>20.12.26 11:05</td><td class='backnieder warn-0 icon'  data-text='0'><b class='remove-me ui-table-cell-label'>Warnstufe</b><span role='img' alt='' class='cssicon cssicon--circle pi_0'></span>keine</td></tr>
+<tr><td itemscope><b class='remove-me ui-table-cell-label'>Gewässer</b><span itemprop='name'>Schleusengraben</span></td><td class='ganglinie popups icon imgicon left'><b class='remove-me ui-table-cell-label'>Pegel</b>
+       <button class='pegelbuttonlink p99024' 
+        data-modal='grafik-99024.html' 
+        data-modalTitle='Details zum Pegel Hafen Bergedorf - 99024' 
+        id='modal_99024_lnk' 
+
+        aria-controls='modal_99024' 
+        aria-label='Öffnet ein modales Fenster mit dem Pegelverlauf' 
+        aria-describedby='tooltip-target-99024' 
+        tabindex='0' 
+        z-index='99' style='transform: scale(1);'>
+            <span class=''
+            id='tooltip-target-99024' 
+            aria-label='Pegel 99024 - keine Warnung' 
+            title='Pegel 99024 - keine Warnung - Klick für Details'>Hafen Bergedorf
+            </span>
+    </button><td itemscope itemtype='http://schema.org/QuantitativeValue'><b class='remove-me ui-table-cell-label ui-table-cell-label-top'>Wasserstand-Werte</b><b class='remove-me ui-table-cell-label'>Wasserstand W&nbsp;[NHN&nbsp;&plusmn;&nbsp;cm]</b><span itemprop='value'>138</span></td><td class='noumbruch' ><b class='remove-me ui-table-cell-label'>Datum / Uhrzeit</b>20.12.26 11:00</td><td class='trend-0 icon imgicon'><b class='remove-me ui-table-cell-label'>Trend</b>gleich</td><td class='warn-0 '  data-text='0'><b class='remove-me ui-table-cell-label'>Warnstufe</b><span role='img' alt='' class='cssicon cssicon--circle pi_0'></span>keine</td><td class='noumbruch'><b class='remove-me ui-table-cell-label ui-table-cell-label-top'>Gemessener Gebietsniederschlag</b><b class='remove-me ui-table-cell-label'>Menge&nbsp;[mm]&nbsp;/&nbsp;Zeitraum</b>2.3 mm / 24 Std.</td><td><b class='remove-me ui-table-cell-label'>Datum&nbsp;/&nbsp;Uhrzeit</b>20.12.26 11:05</td><td class='backnieder warn-0 icon'  data-text='0'><b class='remove-me ui-table-cell-label'>Warnstufe</b><span role='img' alt='' class='cssicon cssicon--circle pi_0'></span>keine</td></tr>
+<tr><td itemscope><b class='remove-me ui-table-cell-label'>Gewässer</b><span itemprop='name'>Wedeler Au</span></td><td class='ganglinie popups icon imgicon left'><b class='remove-me ui-table-cell-label'>Pegel</b>
+       <button class='pegelbuttonlink p99045' 
+        data-modal='grafik-99045.html' 
+        data-modalTitle='Details zum Pegel Klövensteenweg - 99045' 
+        id='modal_99045_lnk' 
+
+        aria-controls='modal_99045' 
+        aria-label='Öffnet ein modales Fenster mit dem Pegelverlauf' 
+        aria-describedby='tooltip-target-99045' 
+        tabindex='0' 
+        z-index='99' style='transform: scale(1);'>
+            <span class=''
+            id='tooltip-target-99045' 
+            aria-label='Pegel 99045 - keine Warnung' 
+            title='Pegel 99045 - keine Warnung - Klick für Details'>Klövensteenweg
+            </span>
+    </button><td itemscope itemtype='http://schema.org/QuantitativeValue'><b class='remove-me ui-table-cell-label ui-table-cell-label-top'>Wasserstand-Werte</b><b class='remove-me ui-table-cell-label'>Wasserstand W&nbsp;[NHN&nbsp;&plusmn;&nbsp;cm]</b><span itemprop='value'>898</span></td><td class='noumbruch' ><b class='remove-me ui-table-cell-label'>Datum / Uhrzeit</b>20.12.26 09:00</td><td class='trend-0 icon imgicon'><b class='remove-me ui-table-cell-label'>Trend</b>gleich</td><td class='warn-0 '  data-text='0'><b class='remove-me ui-table-cell-label'>Warnstufe</b><span role='img' alt='' class='cssicon cssicon--circle pi_0'></span>keine</td><td class='noumbruch'><b class='remove-me ui-table-cell-label ui-table-cell-label-top'>Gemessener Gebietsniederschlag</b><b class='remove-me ui-table-cell-label'>Menge&nbsp;[mm]&nbsp;/&nbsp;Zeitraum</b>1.7 mm / 24 Std.</td><td><b class='remove-me ui-table-cell-label'>Datum&nbsp;/&nbsp;Uhrzeit</b>20.12.26 11:05</td><td class='backnieder warn-0 icon'  data-text='0'><b class='remove-me ui-table-cell-label'>Warnstufe</b><span role='img' alt='' class='cssicon cssicon--circle pi_0'></span>keine</td></tr>
+<tr><td itemscope><b class='remove-me ui-table-cell-label'>Gewässer</b><span itemprop='name'>Wandse</span></td><td class='ganglinie popups icon imgicon left'><b class='remove-me ui-table-cell-label'>Pegel</b>
+       <button class='pegelbuttonlink p99070' 
+        data-modal='grafik-99070.html' 
+        data-modalTitle='Details zum Pegel Grotmannskroog - 99070' 
+        id='modal_99070_lnk' 
+
+        aria-controls='modal_99070' 
+        aria-label='Öffnet ein modales Fenster mit dem Pegelverlauf' 
+        aria-describedby='tooltip-target-99070' 
+        tabindex='0' 
+        z-index='99' style='transform: scale(1);'>
+            <span class=''
+            id='tooltip-target-99070' 
+            aria-label='Pegel 99070 - keine Warnung' 
+            title='Pegel 99070 - keine Warnung - Klick für Details'>Grotmannskroog
+            </span>
+    </button><td itemscope itemtype='http://schema.org/QuantitativeValue'><b class='remove-me ui-table-cell-label ui-table-cell-label-top'>Wasserstand-Werte</b><b class='remove-me ui-table-cell-label'>Wasserstand W&nbsp;[NHN&nbsp;&plusmn;&nbsp;cm]</b><span itemprop='value'>3.257</span></td><td class='noumbruch' ><b class='remove-me ui-table-cell-label'>Datum / Uhrzeit</b>20.12.26 11:00</td><td class='trend-0 icon imgicon'><b class='remove-me ui-table-cell-label'>Trend</b>gleich</td><td class='warn-0 '  data-text='0'><b class='remove-me ui-table-cell-label'>Warnstufe</b><span role='img' alt='' class='cssicon cssicon--circle pi_0'></span>keine</td><td class='noumbruch'><b class='remove-me ui-table-cell-label ui-table-cell-label-top'>Gemessener Gebietsniederschlag</b><b class='remove-me ui-table-cell-label'>Menge&nbsp;[mm]&nbsp;/&nbsp;Zeitraum</b>2.1 mm / 24 Std.</td><td><b class='remove-me ui-table-cell-label'>Datum&nbsp;/&nbsp;Uhrzeit</b>20.12.26 11:05</td><td class='backnieder warn-0 icon'  data-text='0'><b class='remove-me ui-table-cell-label'>Warnstufe</b><span role='img' alt='' class='cssicon cssicon--circle pi_0'></span>keine</td></tr>
+<tr><td itemscope><b class='remove-me ui-table-cell-label'>Gewässer</b><span itemprop='name'>Wandse</span></td><td class='ganglinie popups icon imgicon left'><b class='remove-me ui-table-cell-label'>Pegel</b>
+       <button class='pegelbuttonlink p99072' 
+        data-modal='grafik-99072.html' 
+        data-modalTitle='Details zum Pegel Delingsdorfer Weg - 99072' 
+        id='modal_99072_lnk' 
+
+        aria-controls='modal_99072' 
+        aria-label='Öffnet ein modales Fenster mit dem Pegelverlauf' 
+        aria-describedby='tooltip-target-99072' 
+        tabindex='0' 
+        z-index='99' style='transform: scale(1);'>
+            <span class=''
+            id='tooltip-target-99072' 
+            aria-label='Pegel 99072 - keine Warnung' 
+            title='Pegel 99072 - keine Warnung - Klick für Details'>Delingsdorfer Weg
+            </span>
+    </button><td itemscope itemtype='http://schema.org/QuantitativeValue'><b class='remove-me ui-table-cell-label ui-table-cell-label-top'>Wasserstand-Werte</b><b class='remove-me ui-table-cell-label'>Wasserstand W&nbsp;[NHN&nbsp;&plusmn;&nbsp;cm]</b><span itemprop='value'>2.710</span></td><td class='noumbruch' ><b class='remove-me ui-table-cell-label'>Datum / Uhrzeit</b>20.12.26 06:00</td><td class='trend-0 icon imgicon'><b class='remove-me ui-table-cell-label'>Trend</b>gleich</td><td class='warn-0 '  data-text='0'><b class='remove-me ui-table-cell-label'>Warnstufe</b><span role='img' alt='' class='cssicon cssicon--circle pi_0'></span>keine</td><td class='noumbruch'><b class='remove-me ui-table-cell-label ui-table-cell-label-top'>Gemessener Gebietsniederschlag</b><b class='remove-me ui-table-cell-label'>Menge&nbsp;[mm]&nbsp;/&nbsp;Zeitraum</b>2.1 mm / 24 Std.</td><td><b class='remove-me ui-table-cell-label'>Datum&nbsp;/&nbsp;Uhrzeit</b>20.12.26 11:05</td><td class='backnieder warn-0 icon'  data-text='0'><b class='remove-me ui-table-cell-label'>Warnstufe</b><span role='img' alt='' class='cssicon cssicon--circle pi_0'></span>keine</td></tr>
+<tr><td itemscope><b class='remove-me ui-table-cell-label'>Gewässer</b><span itemprop='name'>Stellau</span></td><td class='ganglinie popups icon imgicon left'><b class='remove-me ui-table-cell-label'>Pegel</b>
+       <button class='pegelbuttonlink p99077' 
+        data-modal='grafik-99077.html' 
+        data-modalTitle='Details zum Pegel Rahlstedter Straße - 99077' 
+        id='modal_99077_lnk' 
+
+        aria-controls='modal_99077' 
+        aria-label='Öffnet ein modales Fenster mit dem Pegelverlauf' 
+        aria-describedby='tooltip-target-99077' 
+        tabindex='0' 
+        z-index='99' style='transform: scale(1);'>
+            <span class=''
+            id='tooltip-target-99077' 
+            aria-label='Pegel 99077 - keine Warnung' 
+            title='Pegel 99077 - keine Warnung - Klick für Details'>Rahlstedter Straße
+            </span>
+    </button><td itemscope itemtype='http://schema.org/QuantitativeValue'><b class='remove-me ui-table-cell-label ui-table-cell-label-top'>Wasserstand-Werte</b><b class='remove-me ui-table-cell-label'>Wasserstand W&nbsp;[NHN&nbsp;&plusmn;&nbsp;cm]</b><span itemprop='value'>2.127</span></td><td class='noumbruch' ><b class='remove-me ui-table-cell-label'>Datum / Uhrzeit</b>20.12.26 11:00</td><td class='trend-0 icon imgicon'><b class='remove-me ui-table-cell-label'>Trend</b>gleich</td><td class='warn-0 '  data-text='0'><b class='remove-me ui-table-cell-label'>Warnstufe</b><span role='img' alt='' class='cssicon cssicon--circle pi_0'></span>keine</td><td class='noumbruch'><b class='remove-me ui-table-cell-label ui-table-cell-label-top'>Gemessener Gebietsniederschlag</b><b class='remove-me ui-table-cell-label'>Menge&nbsp;[mm]&nbsp;/&nbsp;Zeitraum</b>2.2 mm / 24 Std.</td><td><b class='remove-me ui-table-cell-label'>Datum&nbsp;/&nbsp;Uhrzeit</b>20.12.26 11:05</td><td class='backnieder warn-0 icon'  data-text='0'><b class='remove-me ui-table-cell-label'>Warnstufe</b><span role='img' alt='' class='cssicon cssicon--circle pi_0'></span>keine</td></tr>
+<tr><td itemscope><b class='remove-me ui-table-cell-label'>Gewässer</b><span itemprop='name'>Wandse</span></td><td class='ganglinie popups icon imgicon left'><b class='remove-me ui-table-cell-label'>Pegel</b>
+       <button class='pegelbuttonlink p99079' 
+        data-modal='grafik-99079.html' 
+        data-modalTitle='Details zum Pegel Wilhelm-Grimm-Straße - 99079' 
+        id='modal_99079_lnk' 
+
+        aria-controls='modal_99079' 
+        aria-label='Öffnet ein modales Fenster mit dem Pegelverlauf' 
+        aria-describedby='tooltip-target-99079' 
+        tabindex='0' 
+        z-index='99' style='transform: scale(1);'>
+            <span class=''
+            id='tooltip-target-99079' 
+            aria-label='Pegel 99079 - keine Warnung' 
+            title='Pegel 99079 - keine Warnung - Klick für Details'>Wilhelm-Grimm-Straße
+            </span>
+    </button><td itemscope itemtype='http://schema.org/QuantitativeValue'><b class='remove-me ui-table-cell-label ui-table-cell-label-top'>Wasserstand-Werte</b><b class='remove-me ui-table-cell-label'>Wasserstand W&nbsp;[NHN&nbsp;&plusmn;&nbsp;cm]</b><span itemprop='value'>2.101</span></td><td class='noumbruch' ><b class='remove-me ui-table-cell-label'>Datum / Uhrzeit</b>20.12.26 06:00</td><td class='trend-0 icon imgicon'><b class='remove-me ui-table-cell-label'>Trend</b>gleich</td><td class='warn-0 '  data-text='0'><b class='remove-me ui-table-cell-label'>Warnstufe</b><span role='img' alt='' class='cssicon cssicon--circle pi_0'></span>keine</td><td class='noumbruch'><b class='remove-me ui-table-cell-label ui-table-cell-label-top'>Gemessener Gebietsniederschlag</b><b class='remove-me ui-table-cell-label'>Menge&nbsp;[mm]&nbsp;/&nbsp;Zeitraum</b>2.0 mm / 24 Std.</td><td><b class='remove-me ui-table-cell-label'>Datum&nbsp;/&nbsp;Uhrzeit</b>20.12.26 11:05</td><td class='backnieder warn-0 icon'  data-text='0'><b class='remove-me ui-table-cell-label'>Warnstufe</b><span role='img' alt='' class='cssicon cssicon--circle pi_0'></span>keine</td></tr>
+<tr><td itemscope><b class='remove-me ui-table-cell-label'>Gewässer</b><span itemprop='name'>Dove-Elbe</span></td><td class='ganglinie popups icon imgicon left'><b class='remove-me ui-table-cell-label'>Pegel</b>
+       <button class='pegelbuttonlink p99080' 
+        data-modal='grafik-99080.html' 
+        data-modalTitle='Details zum Pegel Dove-Elbe Schleuse - 99080' 
+        id='modal_99080_lnk' 
+
+        aria-controls='modal_99080' 
+        aria-label='Öffnet ein modales Fenster mit dem Pegelverlauf' 
+        aria-describedby='tooltip-target-99080' 
+        tabindex='0' 
+        z-index='99' style='transform: scale(1);'>
+            <span class=''
+            id='tooltip-target-99080' 
+            aria-label='Pegel 99080 - keine Warnung' 
+            title='Pegel 99080 - keine Warnung - Klick für Details'>Dove-Elbe Schleuse
+            </span>
+    </button><td itemscope itemtype='http://schema.org/QuantitativeValue'><b class='remove-me ui-table-cell-label ui-table-cell-label-top'>Wasserstand-Werte</b><b class='remove-me ui-table-cell-label'>Wasserstand W&nbsp;[NHN&nbsp;&plusmn;&nbsp;cm]</b><span itemprop='value'>85</span></td><td class='noumbruch' ><b class='remove-me ui-table-cell-label'>Datum / Uhrzeit</b>20.12.26 08:40</td><td class='trend-0 icon imgicon'><b class='remove-me ui-table-cell-label'>Trend</b>gleich</td><td class='warn-0 '  data-text='0'><b class='remove-me ui-table-cell-label'>Warnstufe</b><span role='img' alt='' class='cssicon cssicon--circle pi_0'></span>keine</td><td class='noumbruch'><b class='remove-me ui-table-cell-label ui-table-cell-label-top'>Gemessener Gebietsniederschlag</b><b class='remove-me ui-table-cell-label'>Menge&nbsp;[mm]&nbsp;/&nbsp;Zeitraum</b>2.1 mm / 24 Std.</td><td><b class='remove-me ui-table-cell-label'>Datum&nbsp;/&nbsp;Uhrzeit</b>20.12.26 11:05</td><td class='backnieder warn-0 icon'  data-text='0'><b class='remove-me ui-table-cell-label'>Warnstufe</b><span role='img' alt='' class='cssicon cssicon--circle pi_0'></span>keine</td></tr>
+<tr><td itemscope><b class='remove-me ui-table-cell-label'>Gewässer</b><span itemprop='name'>Dove-Elbe</span></td><td class='ganglinie popups icon imgicon left'><b class='remove-me ui-table-cell-label'>Pegel</b>
+       <button class='pegelbuttonlink p99081' 
+        data-modal='grafik-99081.html' 
+        data-modalTitle='Details zum Pegel Bei der blauen Brücke - 99081' 
+        id='modal_99081_lnk' 
+
+        aria-controls='modal_99081' 
+        aria-label='Öffnet ein modales Fenster mit dem Pegelverlauf' 
+        aria-describedby='tooltip-target-99081' 
+        tabindex='0' 
+        z-index='99' style='transform: scale(1);'>
+            <span class=''
+            id='tooltip-target-99081' 
+            aria-label='Pegel 99081 - keine Warnung' 
+            title='Pegel 99081 - keine Warnung - Klick für Details'>Bei der blauen Brücke
+            </span>
+    </button><td itemscope itemtype='http://schema.org/QuantitativeValue'><b class='remove-me ui-table-cell-label ui-table-cell-label-top'>Wasserstand-Werte</b><b class='remove-me ui-table-cell-label'>Wasserstand W&nbsp;[NHN&nbsp;&plusmn;&nbsp;cm]</b><span itemprop='value'>85</span></td><td class='noumbruch' ><b class='remove-me ui-table-cell-label'>Datum / Uhrzeit</b>20.12.26 11:00</td><td class='trend-0 icon imgicon'><b class='remove-me ui-table-cell-label'>Trend</b>gleich</td><td class='warn-0 '  data-text='0'><b class='remove-me ui-table-cell-label'>Warnstufe</b><span role='img' alt='' class='cssicon cssicon--circle pi_0'></span>keine</td><td class='noumbruch'><b class='remove-me ui-table-cell-label ui-table-cell-label-top'>Gemessener Gebietsniederschlag</b><b class='remove-me ui-table-cell-label'>Menge&nbsp;[mm]&nbsp;/&nbsp;Zeitraum</b>1.9 mm / 24 Std.</td><td><b class='remove-me ui-table-cell-label'>Datum&nbsp;/&nbsp;Uhrzeit</b>20.12.26 11:05</td><td class='backnieder warn-0 icon'  data-text='0'><b class='remove-me ui-table-cell-label'>Warnstufe</b><span role='img' alt='' class='cssicon cssicon--circle pi_0'></span>keine</td></tr>
+<tr><td itemscope><b class='remove-me ui-table-cell-label'>Gewässer</b><span itemprop='name'>Gose-Elbe</span></td><td class='ganglinie popups icon imgicon left'><b class='remove-me ui-table-cell-label'>Pegel</b>
+       <button class='pegelbuttonlink p99082' 
+        data-modal='grafik-99082.html' 
+        data-modalTitle='Details zum Pegel Wulffsbrücke - 99082' 
+        id='modal_99082_lnk' 
+
+        aria-controls='modal_99082' 
+        aria-label='Öffnet ein modales Fenster mit dem Pegelverlauf' 
+        aria-describedby='tooltip-target-99082' 
+        tabindex='0' 
+        z-index='99' style='transform: scale(1);'>
+            <span class=''
+            id='tooltip-target-99082' 
+            aria-label='Pegel 99082 - keine Warnung' 
+            title='Pegel 99082 - keine Warnung - Klick für Details'>Wulffsbrücke
+            </span>
+    </button><td itemscope itemtype='http://schema.org/QuantitativeValue'><b class='remove-me ui-table-cell-label ui-table-cell-label-top'>Wasserstand-Werte</b><b class='remove-me ui-table-cell-label'>Wasserstand W&nbsp;[NHN&nbsp;&plusmn;&nbsp;cm]</b><span itemprop='value'>87</span></td><td class='noumbruch' ><b class='remove-me ui-table-cell-label'>Datum / Uhrzeit</b>20.12.26 09:00</td><td class='trend-0 icon imgicon'><b class='remove-me ui-table-cell-label'>Trend</b>gleich</td><td class='warn-0 '  data-text='0'><b class='remove-me ui-table-cell-label'>Warnstufe</b><span role='img' alt='' class='cssicon cssicon--circle pi_0'></span>keine</td><td class='noumbruch'><b class='remove-me ui-table-cell-label ui-table-cell-label-top'>Gemessener Gebietsniederschlag</b><b class='remove-me ui-table-cell-label'>Menge&nbsp;[mm]&nbsp;/&nbsp;Zeitraum</b>1.9 mm / 24 Std.</td><td><b class='remove-me ui-table-cell-label'>Datum&nbsp;/&nbsp;Uhrzeit</b>20.12.26 11:05</td><td class='backnieder warn-0 icon'  data-text='0'><b class='remove-me ui-table-cell-label'>Warnstufe</b><span role='img' alt='' class='cssicon cssicon--circle pi_0'></span>keine</td></tr>
+<tr><td itemscope><b class='remove-me ui-table-cell-label'>Gewässer</b><span itemprop='name'>Alster</span></td><td class='ganglinie popups icon imgicon left'><b class='remove-me ui-table-cell-label'>Pegel</b>
+       <button class='pegelbuttonlink p99083' 
+        data-modal='grafik-99083.html' 
+        data-modalTitle='Details zum Pegel Krugkoppelbrücke - 99083' 
+        id='modal_99083_lnk' 
+
+        aria-controls='modal_99083' 
+        aria-label='Öffnet ein modales Fenster mit dem Pegelverlauf' 
+        aria-describedby='tooltip-target-99083' 
+        tabindex='0' 
+        z-index='99' style='transform: scale(1);'>
+            <span class=''
+            id='tooltip-target-99083' 
+            aria-label='Pegel 99083 - keine Warnung' 
+            title='Pegel 99083 - keine Warnung - Klick für Details'>Krugkoppelbrücke
+            </span>
+    </button><td itemscope itemtype='http://schema.org/QuantitativeValue'><b class='remove-me ui-table-cell-label ui-table-cell-label-top'>Wasserstand-Werte</b><b class='remove-me ui-table-cell-label'>Wasserstand W&nbsp;[NHN&nbsp;&plusmn;&nbsp;cm]</b><span itemprop='value'>288</span></td><td class='noumbruch' ><b class='remove-me ui-table-cell-label'>Datum / Uhrzeit</b>20.12.26 06:00</td><td class='trend-1 icon imgicon'><b class='remove-me ui-table-cell-label'>Trend</b>f&auml;llt</td><td class='warn-0 '  data-text='0'><b class='remove-me ui-table-cell-label'>Warnstufe</b><span role='img' alt='' class='cssicon cssicon--circle pi_0'></span>keine</td><td class='noumbruch'><b class='remove-me ui-table-cell-label ui-table-cell-label-top'>Gemessener Gebietsniederschlag</b><b class='remove-me ui-table-cell-label'>Menge&nbsp;[mm]&nbsp;/&nbsp;Zeitraum</b>2.1 mm / 24 Std.</td><td><b class='remove-me ui-table-cell-label'>Datum&nbsp;/&nbsp;Uhrzeit</b>20.12.26 11:05</td><td class='backnieder warn-0 icon'  data-text='0'><b class='remove-me ui-table-cell-label'>Warnstufe</b><span role='img' alt='' class='cssicon cssicon--circle pi_0'></span>keine</td></tr>
+<tr><td itemscope><b class='remove-me ui-table-cell-label'>Gewässer</b><span itemprop='name'>Gose-Elbe</span></td><td class='ganglinie popups icon imgicon left'><b class='remove-me ui-table-cell-label'>Pegel</b>
+       <button class='pegelbuttonlink p99084' 
+        data-modal='grafik-99084.html' 
+        data-modalTitle='Details zum Pegel Heinrich-Stubbe-Brücke - 99084' 
+        id='modal_99084_lnk' 
+
+        aria-controls='modal_99084' 
+        aria-label='Öffnet ein modales Fenster mit dem Pegelverlauf' 
+        aria-describedby='tooltip-target-99084' 
+        tabindex='0' 
+        z-index='99' style='transform: scale(1);'>
+            <span class=''
+            id='tooltip-target-99084' 
+            aria-label='Pegel 99084 - keine Warnung' 
+            title='Pegel 99084 - keine Warnung - Klick für Details'>Heinrich-Stubbe-Brücke
+            </span>
+    </button><td itemscope itemtype='http://schema.org/QuantitativeValue'><b class='remove-me ui-table-cell-label ui-table-cell-label-top'>Wasserstand-Werte</b><b class='remove-me ui-table-cell-label'>Wasserstand W&nbsp;[NHN&nbsp;&plusmn;&nbsp;cm]</b><span itemprop='value'>89</span></td><td class='noumbruch' ><b class='remove-me ui-table-cell-label'>Datum / Uhrzeit</b>20.12.26 11:00</td><td class='trend-0 icon imgicon'><b class='remove-me ui-table-cell-label'>Trend</b>gleich</td><td class='warn-0 '  data-text='0'><b class='remove-me ui-table-cell-label'>Warnstufe</b><span role='img' alt='' class='cssicon cssicon--circle pi_0'></span>keine</td><td class='noumbruch'><b class='remove-me ui-table-cell-label ui-table-cell-label-top'>Gemessener Gebietsniederschlag</b><b class='remove-me ui-table-cell-label'>Menge&nbsp;[mm]&nbsp;/&nbsp;Zeitraum</b>1.7 mm / 24 Std.</td><td><b class='remove-me ui-table-cell-label'>Datum&nbsp;/&nbsp;Uhrzeit</b>20.12.26 11:05</td><td class='backnieder warn-0 icon'  data-text='0'><b class='remove-me ui-table-cell-label'>Warnstufe</b><span role='img' alt='' class='cssicon cssicon--circle pi_0'></span>keine</td></tr>
+<tr><td itemscope><b class='remove-me ui-table-cell-label'>Gewässer</b><span itemprop='name'>Bille</span></td><td class='ganglinie popups icon imgicon left'><b class='remove-me ui-table-cell-label'>Pegel</b>
+       <button class='pegelbuttonlink p99091' 
+        data-modal='grafik-99091.html' 
+        data-modalTitle='Details zum Pegel Mantiusstraße - 99091' 
+        id='modal_99091_lnk' 
+
+        aria-controls='modal_99091' 
+        aria-label='Öffnet ein modales Fenster mit dem Pegelverlauf' 
+        aria-describedby='tooltip-target-99091' 
+        tabindex='0' 
+        z-index='99' style='transform: scale(1);'>
+            <span class=''
+            id='tooltip-target-99091' 
+            aria-label='Pegel 99091 - keine Warnung' 
+            title='Pegel 99091 - keine Warnung - Klick für Details'>Mantiusstraße
+            </span>
+    </button><td itemscope itemtype='http://schema.org/QuantitativeValue'><b class='remove-me ui-table-cell-label ui-table-cell-label-top'>Wasserstand-Werte</b><b class='remove-me ui-table-cell-label'>Wasserstand W&nbsp;[NHN&nbsp;&plusmn;&nbsp;cm]</b><span itemprop='value'>312</span></td><td class='noumbruch' ><b class='remove-me ui-table-cell-label'>Datum / Uhrzeit</b>20.12.26 11:00</td><td class='trend-0 icon imgicon'><b class='remove-me ui-table-cell-label'>Trend</b>gleich</td><td class='warn-0 '  data-text='0'><b class='remove-me ui-table-cell-label'>Warnstufe</b><span role='img' alt='' class='cssicon cssicon--circle pi_0'></span>keine</td><td class='noumbruch'><b class='remove-me ui-table-cell-label ui-table-cell-label-top'>Gemessener Gebietsniederschlag</b><b class='remove-me ui-table-cell-label'>Menge&nbsp;[mm]&nbsp;/&nbsp;Zeitraum</b>2.3 mm / 24 Std.</td><td><b class='remove-me ui-table-cell-label'>Datum&nbsp;/&nbsp;Uhrzeit</b>20.12.26 11:05</td><td class='backnieder warn-0 icon'  data-text='0'><b class='remove-me ui-table-cell-label'>Warnstufe</b><span role='img' alt='' class='cssicon cssicon--circle pi_0'></span>keine</td></tr>
+<tr><td itemscope><b class='remove-me ui-table-cell-label'>Gewässer</b><span itemprop='name'>Neuländer Wettern, Brack</span></td><td class='ganglinie popups icon imgicon left'><b class='remove-me ui-table-cell-label'>Pegel</b>
+       <button class='pegelbuttonlink p99102' 
+        data-modal='grafik-99102.html' 
+        data-modalTitle='Details zum Pegel Neuländer Elbdeich - 99102' 
+        id='modal_99102_lnk' 
+
+        aria-controls='modal_99102' 
+        aria-label='Öffnet ein modales Fenster mit dem Pegelverlauf' 
+        aria-describedby='tooltip-target-99102' 
+        tabindex='0' 
+        z-index='99' style='transform: scale(1);'>
+            <span class=''
+            id='tooltip-target-99102' 
+            aria-label='Pegel 99102 - keine Warnung' 
+            title='Pegel 99102 - keine Warnung - Klick für Details'>Neuländer Elbdeich
+            </span>
+    </button><td itemscope itemtype='http://schema.org/QuantitativeValue'><b class='remove-me ui-table-cell-label ui-table-cell-label-top'>Wasserstand-Werte</b><b class='remove-me ui-table-cell-label'>Wasserstand W&nbsp;[NHN&nbsp;&plusmn;&nbsp;cm]</b><span itemprop='value'>-33</span></td><td class='noumbruch' ><b class='remove-me ui-table-cell-label'>Datum / Uhrzeit</b>20.12.26 11:00</td><td class='trend-0 icon imgicon'><b class='remove-me ui-table-cell-label'>Trend</b>gleich</td><td class='warn-0 '  data-text='0'><b class='remove-me ui-table-cell-label'>Warnstufe</b><span role='img' alt='' class='cssicon cssicon--circle pi_0'></span>keine</td><td class='noumbruch'><b class='remove-me ui-table-cell-label ui-table-cell-label-top'>Gemessener Gebietsniederschlag</b><b class='remove-me ui-table-cell-label'>Menge&nbsp;[mm]&nbsp;/&nbsp;Zeitraum</b>1.9 mm / 24 Std.</td><td><b class='remove-me ui-table-cell-label'>Datum&nbsp;/&nbsp;Uhrzeit</b>20.12.26 11:05</td><td class='backnieder warn-0 icon'  data-text='0'><b class='remove-me ui-table-cell-label'>Warnstufe</b><span role='img' alt='' class='cssicon cssicon--circle pi_0'></span>keine</td></tr>
+<tr><td itemscope><b class='remove-me ui-table-cell-label'>Gewässer</b><span itemprop='name'>Osterbek</span></td><td class='ganglinie popups icon imgicon left'><b class='remove-me ui-table-cell-label'>Pegel</b>
+       <button class='pegelbuttonlink p99109' 
+        data-modal='grafik-99109.html' 
+        data-modalTitle='Details zum Pegel Nordschleswiger Straße - 99109' 
+        id='modal_99109_lnk' 
+
+        aria-controls='modal_99109' 
+        aria-label='Öffnet ein modales Fenster mit dem Pegelverlauf' 
+        aria-describedby='tooltip-target-99109' 
+        tabindex='0' 
+        z-index='99' style='transform: scale(1);'>
+            <span class=''
+            id='tooltip-target-99109' 
+            aria-label='Pegel 99109 - keine Warnung' 
+            title='Pegel 99109 - keine Warnung - Klick für Details'>Nordschleswiger Straße
+            </span>
+    </button><td itemscope itemtype='http://schema.org/QuantitativeValue'><b class='remove-me ui-table-cell-label ui-table-cell-label-top'>Wasserstand-Werte</b><b class='remove-me ui-table-cell-label'>Wasserstand W&nbsp;[NHN&nbsp;&plusmn;&nbsp;cm]</b><span itemprop='value'>620</span></td><td class='noumbruch' ><b class='remove-me ui-table-cell-label'>Datum / Uhrzeit</b>20.12.26 11:00</td><td class='trend-0 icon imgicon'><b class='remove-me ui-table-cell-label'>Trend</b>gleich</td><td class='warn-0 '  data-text='0'><b class='remove-me ui-table-cell-label'>Warnstufe</b><span role='img' alt='' class='cssicon cssicon--circle pi_0'></span>keine</td><td class='noumbruch'><b class='remove-me ui-table-cell-label ui-table-cell-label-top'>Gemessener Gebietsniederschlag</b><b class='remove-me ui-table-cell-label'>Menge&nbsp;[mm]&nbsp;/&nbsp;Zeitraum</b>1.8 mm / 24 Std.</td><td><b class='remove-me ui-table-cell-label'>Datum&nbsp;/&nbsp;Uhrzeit</b>20.12.26 11:05</td><td class='backnieder warn-0 icon'  data-text='0'><b class='remove-me ui-table-cell-label'>Warnstufe</b><span role='img' alt='' class='cssicon cssicon--circle pi_0'></span>keine</td></tr>
+<tr><td itemscope><b class='remove-me ui-table-cell-label'>Gewässer</b><span itemprop='name'>Außenmühlenteich</span></td><td class='ganglinie popups icon imgicon left'><b class='remove-me ui-table-cell-label'>Pegel</b>
+       <button class='pegelbuttonlink p99116' 
+        data-modal='grafik-99116.html' 
+        data-modalTitle='Details zum Pegel Gotthelfweg - 99116' 
+        id='modal_99116_lnk' 
+
+        aria-controls='modal_99116' 
+        aria-label='Öffnet ein modales Fenster mit dem Pegelverlauf' 
+        aria-describedby='tooltip-target-99116' 
+        tabindex='0' 
+        z-index='99' style='transform: scale(1);'>
+            <span class=''
+            id='tooltip-target-99116' 
+            aria-label='Pegel 99116 - keine Warnung' 
+            title='Pegel 99116 - keine Warnung - Klick für Details'>Gotthelfweg
+            </span>
+    </button><td itemscope itemtype='http://schema.org/QuantitativeValue'><b class='remove-me ui-table-cell-label ui-table-cell-label-top'>Wasserstand-Werte</b><b class='remove-me ui-table-cell-label'>Wasserstand W&nbsp;[NHN&nbsp;&plusmn;&nbsp;cm]</b><span itemprop='value'>948</span></td><td class='noumbruch' ><b class='remove-me ui-table-cell-label'>Datum / Uhrzeit</b>20.12.26 09:00</td><td class='trend-0 icon imgicon'><b class='remove-me ui-table-cell-label'>Trend</b>gleich</td><td class='warn-0 '  data-text='0'><b class='remove-me ui-table-cell-label'>Warnstufe</b><span role='img' alt='' class='cssicon cssicon--circle pi_0'></span>keine</td><td class='noumbruch'><b class='remove-me ui-table-cell-label ui-table-cell-label-top'>Gemessener Gebietsniederschlag</b><b class='remove-me ui-table-cell-label'>Menge&nbsp;[mm]&nbsp;/&nbsp;Zeitraum</b>1.9 mm / 24 Std.</td><td><b class='remove-me ui-table-cell-label'>Datum&nbsp;/&nbsp;Uhrzeit</b>20.12.26 11:05</td><td class='backnieder warn-0 icon'  data-text='0'><b class='remove-me ui-table-cell-label'>Warnstufe</b><span role='img' alt='' class='cssicon cssicon--circle pi_0'></span>keine</td></tr>
+<tr><td itemscope><b class='remove-me ui-table-cell-label'>Gewässer</b><span itemprop='name'>Fünfhausener Landwegwettern</span></td><td class='ganglinie popups icon imgicon left'><b class='remove-me ui-table-cell-label'>Pegel</b>
+       <button class='pegelbuttonlink p99121' 
+        data-modal='grafik-99121.html' 
+        data-modalTitle='Details zum Pegel Fünfhausener Landweg - 99121' 
+        id='modal_99121_lnk' 
+
+        aria-controls='modal_99121' 
+        aria-label='Öffnet ein modales Fenster mit dem Pegelverlauf' 
+        aria-describedby='tooltip-target-99121' 
+        tabindex='0' 
+        z-index='99' style='transform: scale(1);'>
+            <span class=''
+            id='tooltip-target-99121' 
+            aria-label='Pegel 99121 - keine Warnung' 
+            title='Pegel 99121 - keine Warnung - Klick für Details'>Fünfhausener Landweg
+            </span>
+    </button><td itemscope itemtype='http://schema.org/QuantitativeValue'><b class='remove-me ui-table-cell-label ui-table-cell-label-top'>Wasserstand-Werte</b><b class='remove-me ui-table-cell-label'>Wasserstand W&nbsp;[NHN&nbsp;&plusmn;&nbsp;cm]</b><span itemprop='value'>21</span></td><td class='noumbruch' ><b class='remove-me ui-table-cell-label'>Datum / Uhrzeit</b>20.12.26 11:00</td><td class='trend-0 icon imgicon'><b class='remove-me ui-table-cell-label'>Trend</b>gleich</td><td class='warn-0 '  data-text='0'><b class='remove-me ui-table-cell-label'>Warnstufe</b><span role='img' alt='' class='cssicon cssicon--circle pi_0'></span>keine</td><td class='noumbruch'><b class='remove-me ui-table-cell-label ui-table-cell-label-top'>Gemessener Gebietsniederschlag</b><b class='remove-me ui-table-cell-label'>Menge&nbsp;[mm]&nbsp;/&nbsp;Zeitraum</b>1.9 mm / 24 Std.</td><td><b class='remove-me ui-table-cell-label'>Datum&nbsp;/&nbsp;Uhrzeit</b>20.12.26 11:05</td><td class='backnieder warn-0 icon'  data-text='0'><b class='remove-me ui-table-cell-label'>Warnstufe</b><span role='img' alt='' class='cssicon cssicon--circle pi_0'></span>keine</td></tr>
+<tr><td itemscope><b class='remove-me ui-table-cell-label'>Gewässer</b><span itemprop='name'>Mühlenau</span></td><td class='ganglinie popups icon imgicon left'><b class='remove-me ui-table-cell-label'>Pegel</b>
+       <button class='pegelbuttonlink p99136' 
+        data-modal='grafik-99136.html' 
+        data-modalTitle='Details zum Pegel Olloweg - 99136' 
+        id='modal_99136_lnk' 
+
+        aria-controls='modal_99136' 
+        aria-label='Öffnet ein modales Fenster mit dem Pegelverlauf' 
+        aria-describedby='tooltip-target-99136' 
+        tabindex='0' 
+        z-index='99' style='transform: scale(1);'>
+            <span class=''
+            id='tooltip-target-99136' 
+            aria-label='Pegel 99136 - keine Warnung' 
+            title='Pegel 99136 - keine Warnung - Klick für Details'>Olloweg
+            </span>
+    </button><td itemscope itemtype='http://schema.org/QuantitativeValue'><b class='remove-me ui-table-cell-label ui-table-cell-label-top'>Wasserstand-Werte</b><b class='remove-me ui-table-cell-label'>Wasserstand W&nbsp;[NHN&nbsp;&plusmn;&nbsp;cm]</b><span itemprop='value'>953</span></td><td class='noumbruch' ><b class='remove-me ui-table-cell-label'>Datum / Uhrzeit</b>20.12.26 11:00</td><td class='trend-0 icon imgicon'><b class='remove-me ui-table-cell-label'>Trend</b>gleich</td><td class='warn-0 '  data-text='0'><b class='remove-me ui-table-cell-label'>Warnstufe</b><span role='img' alt='' class='cssicon cssicon--circle pi_0'></span>keine</td><td class='noumbruch'><b class='remove-me ui-table-cell-label ui-table-cell-label-top'>Gemessener Gebietsniederschlag</b><b class='remove-me ui-table-cell-label'>Menge&nbsp;[mm]&nbsp;/&nbsp;Zeitraum</b>1.7 mm / 24 Std.</td><td><b class='remove-me ui-table-cell-label'>Datum&nbsp;/&nbsp;Uhrzeit</b>20.12.26 11:05</td><td class='backnieder warn-0 icon'  data-text='0'><b class='remove-me ui-table-cell-label'>Warnstufe</b><span role='img' alt='' class='cssicon cssicon--circle pi_0'></span>keine</td></tr>
+<tr><td itemscope><b class='remove-me ui-table-cell-label'>Gewässer</b><span itemprop='name'>Schleemer Bach</span></td><td class='ganglinie popups icon imgicon left'><b class='remove-me ui-table-cell-label'>Pegel</b>
+       <button class='pegelbuttonlink p99137' 
+        data-modal='grafik-99137.html' 
+        data-modalTitle='Details zum Pegel Billstedter Hauptsraße - 99137' 
+        id='modal_99137_lnk' 
+
+        aria-controls='modal_99137' 
+        aria-label='Öffnet ein modales Fenster mit dem Pegelverlauf' 
+        aria-describedby='tooltip-target-99137' 
+        tabindex='0' 
+        z-index='99' style='transform: scale(1);'>
+            <span class=''
+            id='tooltip-target-99137' 
+            aria-label='Pegel 99137 - keine Warnung' 
+            title='Pegel 99137 - keine Warnung - Klick für Details'>Billstedter Hauptsraße
+            </span>
+    </button><td itemscope itemtype='http://schema.org/QuantitativeValue'><b class='remove-me ui-table-cell-label ui-table-cell-label-top'>Wasserstand-Werte</b><b class='remove-me ui-table-cell-label'>Wasserstand W&nbsp;[NHN&nbsp;&plusmn;&nbsp;cm]</b><span itemprop='value'>71</span></td><td class='noumbruch' ><b class='remove-me ui-table-cell-label'>Datum / Uhrzeit</b>20.12.26 11:00</td><td class='trend-0 icon imgicon'><b class='remove-me ui-table-cell-label'>Trend</b>gleich</td><td class='warn-0 '  data-text='0'><b class='remove-me ui-table-cell-label'>Warnstufe</b><span role='img' alt='' class='cssicon cssicon--circle pi_0'></span>keine</td><td class='noumbruch'><b class='remove-me ui-table-cell-label ui-table-cell-label-top'>Gemessener Gebietsniederschlag</b><b class='remove-me ui-table-cell-label'>Menge&nbsp;[mm]&nbsp;/&nbsp;Zeitraum</b>2.1 mm / 24 Std.</td><td><b class='remove-me ui-table-cell-label'>Datum&nbsp;/&nbsp;Uhrzeit</b>20.12.26 11:05</td><td class='backnieder warn-0 icon'  data-text='0'><b class='remove-me ui-table-cell-label'>Warnstufe</b><span role='img' alt='' class='cssicon cssicon--circle pi_0'></span>keine</td></tr>
+<tr><td itemscope><b class='remove-me ui-table-cell-label'>Gewässer</b><span itemprop='name'>Tarpenbek</span></td><td class='ganglinie popups icon imgicon left'><b class='remove-me ui-table-cell-label'>Pegel</b>
+       <button class='pegelbuttonlink p99154' 
+        data-modal='grafik-99154.html' 
+        data-modalTitle='Details zum Pegel Niendorfer Weg - 99154' 
+        id='modal_99154_lnk' 
+
+        aria-controls='modal_99154' 
+        aria-label='Öffnet ein modales Fenster mit dem Pegelverlauf' 
+        aria-describedby='tooltip-target-99154' 
+        tabindex='0' 
+        z-index='99' style='transform: scale(1);'>
+            <span class=''
+            id='tooltip-target-99154' 
+            aria-label='Pegel 99154 - keine Warnung' 
+            title='Pegel 99154 - keine Warnung - Klick für Details'>Niendorfer Weg
+            </span>
+    </button><td itemscope itemtype='http://schema.org/QuantitativeValue'><b class='remove-me ui-table-cell-label ui-table-cell-label-top'>Wasserstand-Werte</b><b class='remove-me ui-table-cell-label'>Wasserstand W&nbsp;[NHN&nbsp;&plusmn;&nbsp;cm]</b><span itemprop='value'>413</span></td><td class='noumbruch' ><b class='remove-me ui-table-cell-label'>Datum / Uhrzeit</b>20.12.26 11:00</td><td class='trend-0 icon imgicon'><b class='remove-me ui-table-cell-label'>Trend</b>gleich</td><td class='warn-0 '  data-text='0'><b class='remove-me ui-table-cell-label'>Warnstufe</b><span role='img' alt='' class='cssicon cssicon--circle pi_0'></span>keine</td><td class='noumbruch'><b class='remove-me ui-table-cell-label ui-table-cell-label-top'>Gemessener Gebietsniederschlag</b><b class='remove-me ui-table-cell-label'>Menge&nbsp;[mm]&nbsp;/&nbsp;Zeitraum</b>1.8 mm / 24 Std.</td><td><b class='remove-me ui-table-cell-label'>Datum&nbsp;/&nbsp;Uhrzeit</b>20.12.26 11:05</td><td class='backnieder warn-0 icon'  data-text='0'><b class='remove-me ui-table-cell-label'>Warnstufe</b><span role='img' alt='' class='cssicon cssicon--circle pi_0'></span>keine</td></tr>
+<tr><td itemscope><b class='remove-me ui-table-cell-label'>Gewässer</b><span itemprop='name'>Finkenwerder Landscheide</span></td><td class='ganglinie popups icon imgicon left'><b class='remove-me ui-table-cell-label'>Pegel</b>
+       <button class='pegelbuttonlink p99176' 
+        data-modal='grafik-99176.html' 
+        data-modalTitle='Details zum Pegel Finkenwerder Landscheideweg - 99176' 
+        id='modal_99176_lnk' 
+
+        aria-controls='modal_99176' 
+        aria-label='Öffnet ein modales Fenster mit dem Pegelverlauf' 
+        aria-describedby='tooltip-target-99176' 
+        tabindex='0' 
+        z-index='99' style='transform: scale(1);'>
+            <span class=''
+            id='tooltip-target-99176' 
+            aria-label='Pegel 99176 - keine Warnung' 
+            title='Pegel 99176 - keine Warnung - Klick für Details'>Finkenwerder Landscheideweg
+            </span>
+    </button><td itemscope itemtype='http://schema.org/QuantitativeValue'><b class='remove-me ui-table-cell-label ui-table-cell-label-top'>Wasserstand-Werte</b><b class='remove-me ui-table-cell-label'>Wasserstand W&nbsp;[NHN&nbsp;&plusmn;&nbsp;cm]</b><span itemprop='value'>57</span></td><td class='noumbruch' ><b class='remove-me ui-table-cell-label'>Datum / Uhrzeit</b>20.12.26 11:00</td><td class='trend-0 icon imgicon'><b class='remove-me ui-table-cell-label'>Trend</b>gleich</td><td class='warn-0 '  data-text='0'><b class='remove-me ui-table-cell-label'>Warnstufe</b><span role='img' alt='' class='cssicon cssicon--circle pi_0'></span>keine</td><td class='noumbruch'><b class='remove-me ui-table-cell-label ui-table-cell-label-top'>Gemessener Gebietsniederschlag</b><b class='remove-me ui-table-cell-label'>Menge&nbsp;[mm]&nbsp;/&nbsp;Zeitraum</b>1.9 mm / 24 Std.</td><td><b class='remove-me ui-table-cell-label'>Datum&nbsp;/&nbsp;Uhrzeit</b>20.12.26 11:05</td><td class='backnieder warn-0 icon'  data-text='0'><b class='remove-me ui-table-cell-label'>Warnstufe</b><span role='img' alt='' class='cssicon cssicon--circle pi_0'></span>keine</td></tr>
+<tr><td itemscope><b class='remove-me ui-table-cell-label'>Gewässer</b><span itemprop='name'>Alte Brookwetterung</span></td><td class='ganglinie popups icon imgicon left'><b class='remove-me ui-table-cell-label'>Pegel</b>
+       <button class='pegelbuttonlink p99182' 
+        data-modal='grafik-99182.html' 
+        data-modalTitle='Details zum Pegel Pollhof - 99182' 
+        id='modal_99182_lnk' 
+
+        aria-controls='modal_99182' 
+        aria-label='Öffnet ein modales Fenster mit dem Pegelverlauf' 
+        aria-describedby='tooltip-target-99182' 
+        tabindex='0' 
+        z-index='99' style='transform: scale(1);'>
+            <span class=''
+            id='tooltip-target-99182' 
+            aria-label='Pegel 99182 - keine Warnung' 
+            title='Pegel 99182 - keine Warnung - Klick für Details'>Pollhof
+            </span>
+    </button><td itemscope itemtype='http://schema.org/QuantitativeValue'><b class='remove-me ui-table-cell-label ui-table-cell-label-top'>Wasserstand-Werte</b><b class='remove-me ui-table-cell-label'>Wasserstand W&nbsp;[NHN&nbsp;&plusmn;&nbsp;cm]</b><span itemprop='value'>233</span></td><td class='noumbruch' ><b class='remove-me ui-table-cell-label'>Datum / Uhrzeit</b>20.12.26 11:00</td><td class='trend-0 icon imgicon'><b class='remove-me ui-table-cell-label'>Trend</b>gleich</td><td class='warn-0 '  data-text='0'><b class='remove-me ui-table-cell-label'>Warnstufe</b><span role='img' alt='' class='cssicon cssicon--circle pi_0'></span>keine</td><td class='noumbruch'><b class='remove-me ui-table-cell-label ui-table-cell-label-top'>Gemessener Gebietsniederschlag</b><b class='remove-me ui-table-cell-label'>Menge&nbsp;[mm]&nbsp;/&nbsp;Zeitraum</b>2.2 mm / 24 Std.</td><td><b class='remove-me ui-table-cell-label'>Datum&nbsp;/&nbsp;Uhrzeit</b>20.12.26 11:05</td><td class='backnieder warn-0 icon'  data-text='0'><b class='remove-me ui-table-cell-label'>Warnstufe</b><span role='img' alt='' class='cssicon cssicon--circle pi_0'></span>keine</td></tr>
+<tr><td itemscope><b class='remove-me ui-table-cell-label'>Gewässer</b><span itemprop='name'>Seebek</span></td><td class='ganglinie popups icon imgicon left'><b class='remove-me ui-table-cell-label'>Pegel</b>
+       <button class='pegelbuttonlink p99210' 
+        data-modal='grafik-99210.html' 
+        data-modalTitle='Details zum Pegel Bramfelder Straße - 99210' 
+        id='modal_99210_lnk' 
+
+        aria-controls='modal_99210' 
+        aria-label='Öffnet ein modales Fenster mit dem Pegelverlauf' 
+        aria-describedby='tooltip-target-99210' 
+        tabindex='0' 
+        z-index='99' style='transform: scale(1);'>
+            <span class=''
+            id='tooltip-target-99210' 
+            aria-label='Pegel 99210 - keine Warnung' 
+            title='Pegel 99210 - keine Warnung - Klick für Details'>Bramfelder Straße
+            </span>
+    </button><td itemscope itemtype='http://schema.org/QuantitativeValue'><b class='remove-me ui-table-cell-label ui-table-cell-label-top'>Wasserstand-Werte</b><b class='remove-me ui-table-cell-label'>Wasserstand W&nbsp;[NHN&nbsp;&plusmn;&nbsp;cm]</b><span itemprop='value'>917</span></td><td class='noumbruch' ><b class='remove-me ui-table-cell-label'>Datum / Uhrzeit</b>20.12.26 11:00</td><td class='trend-0 icon imgicon'><b class='remove-me ui-table-cell-label'>Trend</b>gleich</td><td class='warn-0 '  data-text='0'><b class='remove-me ui-table-cell-label'>Warnstufe</b><span role='img' alt='' class='cssicon cssicon--circle pi_0'></span>keine</td><td class='noumbruch'><b class='remove-me ui-table-cell-label ui-table-cell-label-top'>Gemessener Gebietsniederschlag</b><b class='remove-me ui-table-cell-label'>Menge&nbsp;[mm]&nbsp;/&nbsp;Zeitraum</b>1.9 mm / 24 Std.</td><td><b class='remove-me ui-table-cell-label'>Datum&nbsp;/&nbsp;Uhrzeit</b>20.12.26 11:05</td><td class='backnieder warn-0 icon'  data-text='0'><b class='remove-me ui-table-cell-label'>Warnstufe</b><span role='img' alt='' class='cssicon cssicon--circle pi_0'></span>keine</td></tr>
+<tr><td itemscope><b class='remove-me ui-table-cell-label'>Gewässer</b><span itemprop='name'>Tarpenbek</span></td><td class='ganglinie popups icon imgicon left'><b class='remove-me ui-table-cell-label'>Pegel</b>
+       <button class='pegelbuttonlink p99256' 
+        data-modal='grafik-99256.html' 
+        data-modalTitle='Details zum Pegel Rahmoor - 99256' 
+        id='modal_99256_lnk' 
+
+        aria-controls='modal_99256' 
+        aria-label='Öffnet ein modales Fenster mit dem Pegelverlauf' 
+        aria-describedby='tooltip-target-99256' 
+        tabindex='0' 
+        z-index='99' style='transform: scale(1);'>
+            <span class=''
+            id='tooltip-target-99256' 
+            aria-label='Pegel 99256 - keine Warnung' 
+            title='Pegel 99256 - keine Warnung - Klick für Details'>Rahmoor
+            </span>
+    </button><td itemscope itemtype='http://schema.org/QuantitativeValue'><b class='remove-me ui-table-cell-label ui-table-cell-label-top'>Wasserstand-Werte</b><b class='remove-me ui-table-cell-label'>Wasserstand W&nbsp;[NHN&nbsp;&plusmn;&nbsp;cm]</b><span itemprop='value'>958</span></td><td class='noumbruch' ><b class='remove-me ui-table-cell-label'>Datum / Uhrzeit</b>20.12.26 11:00</td><td class='trend-0 icon imgicon'><b class='remove-me ui-table-cell-label'>Trend</b>gleich</td><td class='warn-0 '  data-text='0'><b class='remove-me ui-table-cell-label'>Warnstufe</b><span role='img' alt='' class='cssicon cssicon--circle pi_0'></span>keine</td><td class='noumbruch'><b class='remove-me ui-table-cell-label ui-table-cell-label-top'>Gemessener Gebietsniederschlag</b><b class='remove-me ui-table-cell-label'>Menge&nbsp;[mm]&nbsp;/&nbsp;Zeitraum</b>1.7 mm / 24 Std.</td><td><b class='remove-me ui-table-cell-label'>Datum&nbsp;/&nbsp;Uhrzeit</b>20.12.26 11:05</td><td class='backnieder warn-0 icon'  data-text='0'><b class='remove-me ui-table-cell-label'>Warnstufe</b><span role='img' alt='' class='cssicon cssicon--circle pi_0'></span>keine</td></tr>
+<tr><td itemscope><b class='remove-me ui-table-cell-label'>Gewässer</b><span itemprop='name'>Nordmeergraben</span></td><td class='ganglinie popups icon imgicon left'><b class='remove-me ui-table-cell-label'>Pegel</b>
+       <button class='pegelbuttonlink p99294' 
+        data-modal='grafik-99294.html' 
+        data-modalTitle='Details zum Pegel Nordmeerstraße - 99294' 
+        id='modal_99294_lnk' 
+
+        aria-controls='modal_99294' 
+        aria-label='Öffnet ein modales Fenster mit dem Pegelverlauf' 
+        aria-describedby='tooltip-target-99294' 
+        tabindex='0' 
+        z-index='99' style='transform: scale(1);'>
+            <span class=''
+            id='tooltip-target-99294' 
+            aria-label='Pegel 99294 - keine Warnung' 
+            title='Pegel 99294 - keine Warnung - Klick für Details'>Nordmeerstraße
+            </span>
+    </button><td itemscope itemtype='http://schema.org/QuantitativeValue'><b class='remove-me ui-table-cell-label ui-table-cell-label-top'>Wasserstand-Werte</b><b class='remove-me ui-table-cell-label'>Wasserstand W&nbsp;[NHN&nbsp;&plusmn;&nbsp;cm]</b><span itemprop='value'>52</span></td><td class='noumbruch' ><b class='remove-me ui-table-cell-label'>Datum / Uhrzeit</b>20.12.26 11:00</td><td class='trend-0 icon imgicon'><b class='remove-me ui-table-cell-label'>Trend</b>gleich</td><td class='warn-0 '  data-text='0'><b class='remove-me ui-table-cell-label'>Warnstufe</b><span role='img' alt='' class='cssicon cssicon--circle pi_0'></span>keine</td><td class='noumbruch'><b class='remove-me ui-table-cell-label ui-table-cell-label-top'>Gemessener Gebietsniederschlag</b><b class='remove-me ui-table-cell-label'>Menge&nbsp;[mm]&nbsp;/&nbsp;Zeitraum</b>1.9 mm / 24 Std.</td><td><b class='remove-me ui-table-cell-label'>Datum&nbsp;/&nbsp;Uhrzeit</b>20.12.26 11:05</td><td class='backnieder warn-0 icon'  data-text='0'><b class='remove-me ui-table-cell-label'>Warnstufe</b><span role='img' alt='' class='cssicon cssicon--circle pi_0'></span>keine</td></tr>
+<tr><td itemscope><b class='remove-me ui-table-cell-label'>Gewässer</b><span itemprop='name'>Tarpenbek</span></td><td class='ganglinie popups icon imgicon left'><b class='remove-me ui-table-cell-label'>Pegel</b>
+       <button class='pegelbuttonlink p99304' 
+        data-modal='grafik-99304.html' 
+        data-modalTitle='Details zum Pegel Krohnstieg (RHB) - 99304' 
+        id='modal_99304_lnk' 
+
+        aria-controls='modal_99304' 
+        aria-label='Öffnet ein modales Fenster mit dem Pegelverlauf' 
+        aria-describedby='tooltip-target-99304' 
+        tabindex='0' 
+        z-index='99' style='transform: scale(1);'>
+            <span class=''
+            id='tooltip-target-99304' 
+            aria-label='Pegel 99304 - keine Warnung' 
+            title='Pegel 99304 - keine Warnung - Klick für Details'>Krohnstieg (RHB)
+            </span>
+    </button><td itemscope itemtype='http://schema.org/QuantitativeValue'><b class='remove-me ui-table-cell-label ui-table-cell-label-top'>Wasserstand-Werte</b><b class='remove-me ui-table-cell-label'>Wasserstand W&nbsp;[NHN&nbsp;&plusmn;&nbsp;cm]</b><span itemprop='value'>1.285</span></td><td class='noumbruch' ><b class='remove-me ui-table-cell-label'>Datum / Uhrzeit</b>20.12.26 11:00</td><td class='trend-2 icon imgicon'><b class='remove-me ui-table-cell-label'>Trend</b>steigt</td><td class='warn-0 '  data-text='0'><b class='remove-me ui-table-cell-label'>Warnstufe</b><span role='img' alt='' class='cssicon cssicon--circle pi_0'></span>keine</td><td class='noumbruch'><b class='remove-me ui-table-cell-label ui-table-cell-label-top'>Gemessener Gebietsniederschlag</b><b class='remove-me ui-table-cell-label'>Menge&nbsp;[mm]&nbsp;/&nbsp;Zeitraum</b>1.6 mm / 24 Std.</td><td><b class='remove-me ui-table-cell-label'>Datum&nbsp;/&nbsp;Uhrzeit</b>20.12.26 11:05</td><td class='backnieder warn-0 icon'  data-text='0'><b class='remove-me ui-table-cell-label'>Warnstufe</b><span role='img' alt='' class='cssicon cssicon--circle pi_0'></span>keine</td></tr>
+<tr><td itemscope><b class='remove-me ui-table-cell-label'>Gewässer</b><span itemprop='name'>Glinder Au</span></td><td class='ganglinie popups icon imgicon left'><b class='remove-me ui-table-cell-label'>Pegel</b>
+       <button class='pegelbuttonlink p99306' 
+        data-modal='grafik-99306.html' 
+        data-modalTitle='Details zum Pegel An der Steinbek - 99306' 
+        id='modal_99306_lnk' 
+
+        aria-controls='modal_99306' 
+        aria-label='Öffnet ein modales Fenster mit dem Pegelverlauf' 
+        aria-describedby='tooltip-target-99306' 
+        tabindex='0' 
+        z-index='99' style='transform: scale(1);'>
+            <span class=''
+            id='tooltip-target-99306' 
+            aria-label='Pegel 99306 - keine Warnung' 
+            title='Pegel 99306 - keine Warnung - Klick für Details'>An der Steinbek
+            </span>
+    </button><td itemscope itemtype='http://schema.org/QuantitativeValue'><b class='remove-me ui-table-cell-label ui-table-cell-label-top'>Wasserstand-Werte</b><b class='remove-me ui-table-cell-label'>Wasserstand W&nbsp;[NHN&nbsp;&plusmn;&nbsp;cm]</b><span itemprop='value'>64</span></td><td class='noumbruch' ><b class='remove-me ui-table-cell-label'>Datum / Uhrzeit</b>20.12.26 11:00</td><td class='trend-2 icon imgicon'><b class='remove-me ui-table-cell-label'>Trend</b>steigt</td><td class='warn-0 '  data-text='0'><b class='remove-me ui-table-cell-label'>Warnstufe</b><span role='img' alt='' class='cssicon cssicon--circle pi_0'></span>keine</td><td class='noumbruch'><b class='remove-me ui-table-cell-label ui-table-cell-label-top'>Gemessener Gebietsniederschlag</b><b class='remove-me ui-table-cell-label'>Menge&nbsp;[mm]&nbsp;/&nbsp;Zeitraum</b>2.3 mm / 24 Std.</td><td><b class='remove-me ui-table-cell-label'>Datum&nbsp;/&nbsp;Uhrzeit</b>20.12.26 11:05</td><td class='backnieder warn-0 icon'  data-text='0'><b class='remove-me ui-table-cell-label'>Warnstufe</b><span role='img' alt='' class='cssicon cssicon--circle pi_0'></span>keine</td></tr>
+<tr><td itemscope><b class='remove-me ui-table-cell-label'>Gewässer</b><span itemprop='name'>Liedenkummer Wettern</span></td><td class='ganglinie popups icon imgicon left'><b class='remove-me ui-table-cell-label'>Pegel</b>
+       <button class='pegelbuttonlink p99313' 
+        data-modal='grafik-99313.html' 
+        data-modalTitle='Details zum Pegel Neuenfelder Fährdeich - 99313' 
+        id='modal_99313_lnk' 
+
+        aria-controls='modal_99313' 
+        aria-label='Öffnet ein modales Fenster mit dem Pegelverlauf' 
+        aria-describedby='tooltip-target-99313' 
+        tabindex='0' 
+        z-index='99' style='transform: scale(1);'>
+            <span class=''
+            id='tooltip-target-99313' 
+            aria-label='Pegel 99313 - keine Warnung' 
+            title='Pegel 99313 - keine Warnung - Klick für Details'>Neuenfelder Fährdeich
+            </span>
+    </button><td itemscope itemtype='http://schema.org/QuantitativeValue'><b class='remove-me ui-table-cell-label ui-table-cell-label-top'>Wasserstand-Werte</b><b class='remove-me ui-table-cell-label'>Wasserstand W&nbsp;[NHN&nbsp;&plusmn;&nbsp;cm]</b><span itemprop='value'>-72</span></td><td class='noumbruch' ><b class='remove-me ui-table-cell-label'>Datum / Uhrzeit</b>20.12.26 11:00</td><td class='trend-0 icon imgicon'><b class='remove-me ui-table-cell-label'>Trend</b>gleich</td><td class='warn-0 '  data-text='0'><b class='remove-me ui-table-cell-label'>Warnstufe</b><span role='img' alt='' class='cssicon cssicon--circle pi_0'></span>keine</td><td class='noumbruch'><b class='remove-me ui-table-cell-label ui-table-cell-label-top'>Gemessener Gebietsniederschlag</b><b class='remove-me ui-table-cell-label'>Menge&nbsp;[mm]&nbsp;/&nbsp;Zeitraum</b>1.9 mm / 24 Std.</td><td><b class='remove-me ui-table-cell-label'>Datum&nbsp;/&nbsp;Uhrzeit</b>20.12.26 11:05</td><td class='backnieder warn-0 icon'  data-text='0'><b class='remove-me ui-table-cell-label'>Warnstufe</b><span role='img' alt='' class='cssicon cssicon--circle pi_0'></span>keine</td></tr>
+<tr><td itemscope><b class='remove-me ui-table-cell-label'>Gewässer</b><span itemprop='name'>Ammersbek</span></td><td class='ganglinie popups icon imgicon left'><b class='remove-me ui-table-cell-label'>Pegel</b>
+       <button class='pegelbuttonlink p99328' 
+        data-modal='grafik-99328.html' 
+        data-modalTitle='Details zum Pegel Torfhuder Stieg - 99328' 
+        id='modal_99328_lnk' 
+
+        aria-controls='modal_99328' 
+        aria-label='Öffnet ein modales Fenster mit dem Pegelverlauf' 
+        aria-describedby='tooltip-target-99328' 
+        tabindex='0' 
+        z-index='99' style='transform: scale(1);'>
+            <span class=''
+            id='tooltip-target-99328' 
+            aria-label='Pegel 99328 - keine Warnung' 
+            title='Pegel 99328 - keine Warnung - Klick für Details'>Torfhuder Stieg
+            </span>
+    </button><td itemscope itemtype='http://schema.org/QuantitativeValue'><b class='remove-me ui-table-cell-label ui-table-cell-label-top'>Wasserstand-Werte</b><b class='remove-me ui-table-cell-label'>Wasserstand W&nbsp;[NHN&nbsp;&plusmn;&nbsp;cm]</b><span itemprop='value'>1.427</span></td><td class='noumbruch' ><b class='remove-me ui-table-cell-label'>Datum / Uhrzeit</b>20.12.26 11:00</td><td class='trend-0 icon imgicon'><b class='remove-me ui-table-cell-label'>Trend</b>gleich</td><td class='warn-0 '  data-text='0'><b class='remove-me ui-table-cell-label'>Warnstufe</b><span role='img' alt='' class='cssicon cssicon--circle pi_0'></span>keine</td><td class='noumbruch'><b class='remove-me ui-table-cell-label ui-table-cell-label-top'>Gemessener Gebietsniederschlag</b><b class='remove-me ui-table-cell-label'>Menge&nbsp;[mm]&nbsp;/&nbsp;Zeitraum</b>1.7 mm / 24 Std.</td><td><b class='remove-me ui-table-cell-label'>Datum&nbsp;/&nbsp;Uhrzeit</b>20.12.26 11:05</td><td class='backnieder warn-0 icon'  data-text='0'><b class='remove-me ui-table-cell-label'>Warnstufe</b><span role='img' alt='' class='cssicon cssicon--circle pi_0'></span>keine</td></tr>
+<tr><td itemscope><b class='remove-me ui-table-cell-label'>Gewässer</b><span itemprop='name'>Berner Au</span></td><td class='ganglinie popups icon imgicon left'><b class='remove-me ui-table-cell-label'>Pegel</b>
+       <button class='pegelbuttonlink p99329' 
+        data-modal='grafik-99329.html' 
+        data-modalTitle='Details zum Pegel Berner Heerweg - 99329' 
+        id='modal_99329_lnk' 
+
+        aria-controls='modal_99329' 
+        aria-label='Öffnet ein modales Fenster mit dem Pegelverlauf' 
+        aria-describedby='tooltip-target-99329' 
+        tabindex='0' 
+        z-index='99' style='transform: scale(1);'>
+            <span class=''
+            id='tooltip-target-99329' 
+            aria-label='Pegel 99329 - keine Warnung' 
+            title='Pegel 99329 - keine Warnung - Klick für Details'>Berner Heerweg
+            </span>
+    </button><td itemscope itemtype='http://schema.org/QuantitativeValue'><b class='remove-me ui-table-cell-label ui-table-cell-label-top'>Wasserstand-Werte</b><b class='remove-me ui-table-cell-label'>Wasserstand W&nbsp;[NHN&nbsp;&plusmn;&nbsp;cm]</b><span itemprop='value'>1.712</span></td><td class='noumbruch' ><b class='remove-me ui-table-cell-label'>Datum / Uhrzeit</b>20.12.26 11:00</td><td class='trend-0 icon imgicon'><b class='remove-me ui-table-cell-label'>Trend</b>gleich</td><td class='warn-0 '  data-text='0'><b class='remove-me ui-table-cell-label'>Warnstufe</b><span role='img' alt='' class='cssicon cssicon--circle pi_0'></span>keine</td><td class='noumbruch'><b class='remove-me ui-table-cell-label ui-table-cell-label-top'>Gemessener Gebietsniederschlag</b><b class='remove-me ui-table-cell-label'>Menge&nbsp;[mm]&nbsp;/&nbsp;Zeitraum</b>1.9 mm / 24 Std.</td><td><b class='remove-me ui-table-cell-label'>Datum&nbsp;/&nbsp;Uhrzeit</b>20.12.26 11:05</td><td class='backnieder warn-0 icon'  data-text='0'><b class='remove-me ui-table-cell-label'>Warnstufe</b><span role='img' alt='' class='cssicon cssicon--circle pi_0'></span>keine</td></tr>
+<tr><td itemscope><b class='remove-me ui-table-cell-label'>Gewässer</b><span itemprop='name'>Wandse</span></td><td class='ganglinie popups icon imgicon left'><b class='remove-me ui-table-cell-label'>Pegel</b>
+       <button class='pegelbuttonlink p99341' 
+        data-modal='grafik-99341.html' 
+        data-modalTitle='Details zum Pegel Wandsbeker Allee - 99341' 
+        id='modal_99341_lnk' 
+
+        aria-controls='modal_99341' 
+        aria-label='Öffnet ein modales Fenster mit dem Pegelverlauf' 
+        aria-describedby='tooltip-target-99341' 
+        tabindex='0' 
+        z-index='99' style='transform: scale(1);'>
+            <span class=''
+            id='tooltip-target-99341' 
+            aria-label='Pegel 99341 - keine Warnung' 
+            title='Pegel 99341 - keine Warnung - Klick für Details'>Wandsbeker Allee
+            </span>
+    </button><td itemscope itemtype='http://schema.org/QuantitativeValue'><b class='remove-me ui-table-cell-label ui-table-cell-label-top'>Wasserstand-Werte</b><b class='remove-me ui-table-cell-label'>Wasserstand W&nbsp;[NHN&nbsp;&plusmn;&nbsp;cm]</b><span itemprop='value'>648</span></td><td class='noumbruch' ><b class='remove-me ui-table-cell-label'>Datum / Uhrzeit</b>20.12.26 11:00</td><td class='trend-0 icon imgicon'><b class='remove-me ui-table-cell-label'>Trend</b>gleich</td><td class='warn-0 '  data-text='0'><b class='remove-me ui-table-cell-label'>Warnstufe</b><span role='img' alt='' class='cssicon cssicon--circle pi_0'></span>keine</td><td class='noumbruch'><b class='remove-me ui-table-cell-label ui-table-cell-label-top'>Gemessener Gebietsniederschlag</b><b class='remove-me ui-table-cell-label'>Menge&nbsp;[mm]&nbsp;/&nbsp;Zeitraum</b>2.0 mm / 24 Std.</td><td><b class='remove-me ui-table-cell-label'>Datum&nbsp;/&nbsp;Uhrzeit</b>20.12.26 11:05</td><td class='backnieder warn-0 icon'  data-text='0'><b class='remove-me ui-table-cell-label'>Warnstufe</b><span role='img' alt='' class='cssicon cssicon--circle pi_0'></span>keine</td></tr>
+<tr><td itemscope><b class='remove-me ui-table-cell-label'>Gewässer</b><span itemprop='name'>Alster</span></td><td class='ganglinie popups icon imgicon left'><b class='remove-me ui-table-cell-label'>Pegel</b>
+       <button class='pegelbuttonlink p99342' 
+        data-modal='grafik-99342.html' 
+        data-modalTitle='Details zum Pegel Haselknick - 99342' 
+        id='modal_99342_lnk' 
+
+        aria-controls='modal_99342' 
+        aria-label='Öffnet ein modales Fenster mit dem Pegelverlauf' 
+        aria-describedby='tooltip-target-99342' 
+        tabindex='0' 
+        z-index='99' style='transform: scale(1);'>
+            <span class=''
+            id='tooltip-target-99342' 
+            aria-label='Pegel 99342 - keine Warnung' 
+            title='Pegel 99342 - keine Warnung - Klick für Details'>Haselknick
+            </span>
+    </button><td itemscope itemtype='http://schema.org/QuantitativeValue'><b class='remove-me ui-table-cell-label ui-table-cell-label-top'>Wasserstand-Werte</b><b class='remove-me ui-table-cell-label'>Wasserstand W&nbsp;[NHN&nbsp;&plusmn;&nbsp;cm]</b><span itemprop='value'>1.294</span></td><td class='noumbruch' ><b class='remove-me ui-table-cell-label'>Datum / Uhrzeit</b>20.12.26 11:00</td><td class='trend-0 icon imgicon'><b class='remove-me ui-table-cell-label'>Trend</b>gleich</td><td class='warn-0 '  data-text='0'><b class='remove-me ui-table-cell-label'>Warnstufe</b><span role='img' alt='' class='cssicon cssicon--circle pi_0'></span>keine</td><td class='noumbruch'><b class='remove-me ui-table-cell-label ui-table-cell-label-top'>Gemessener Gebietsniederschlag</b><b class='remove-me ui-table-cell-label'>Menge&nbsp;[mm]&nbsp;/&nbsp;Zeitraum</b>1.7 mm / 24 Std.</td><td><b class='remove-me ui-table-cell-label'>Datum&nbsp;/&nbsp;Uhrzeit</b>20.12.26 11:05</td><td class='backnieder warn-0 icon'  data-text='0'><b class='remove-me ui-table-cell-label'>Warnstufe</b><span role='img' alt='' class='cssicon cssicon--circle pi_0'></span>keine</td></tr>
+<tr><td itemscope><b class='remove-me ui-table-cell-label'>Gewässer</b><span itemprop='name'>Kollau</span></td><td class='ganglinie popups icon imgicon left'><b class='remove-me ui-table-cell-label'>Pegel</b>
+       <button class='pegelbuttonlink p99344' 
+        data-modal='grafik-99344.html' 
+        data-modalTitle='Details zum Pegel Niendorfer Straße - 99344' 
+        id='modal_99344_lnk' 
+
+        aria-controls='modal_99344' 
+        aria-label='Öffnet ein modales Fenster mit dem Pegelverlauf' 
+        aria-describedby='tooltip-target-99344' 
+        tabindex='0' 
+        z-index='99' style='transform: scale(1);'>
+            <span class=''
+            id='tooltip-target-99344' 
+            aria-label='Pegel 99344 - keine Warnung' 
+            title='Pegel 99344 - keine Warnung - Klick für Details'>Niendorfer Straße
+            </span>
+    </button><td itemscope itemtype='http://schema.org/QuantitativeValue'><b class='remove-me ui-table-cell-label ui-table-cell-label-top'>Wasserstand-Werte</b><b class='remove-me ui-table-cell-label'>Wasserstand W&nbsp;[NHN&nbsp;&plusmn;&nbsp;cm]</b><span itemprop='value'>585</span></td><td class='noumbruch' ><b class='remove-me ui-table-cell-label'>Datum / Uhrzeit</b>20.12.26 09:00</td><td class='trend-0 icon imgicon'><b class='remove-me ui-table-cell-label'>Trend</b>gleich</td><td class='warn-0 '  data-text='0'><b class='remove-me ui-table-cell-label'>Warnstufe</b><span role='img' alt='' class='cssicon cssicon--circle pi_0'></span>keine</td><td class='noumbruch'><b class='remove-me ui-table-cell-label ui-table-cell-label-top'>Gemessener Gebietsniederschlag</b><b class='remove-me ui-table-cell-label'>Menge&nbsp;[mm]&nbsp;/&nbsp;Zeitraum</b>1.8 mm / 24 Std.</td><td><b class='remove-me ui-table-cell-label'>Datum&nbsp;/&nbsp;Uhrzeit</b>20.12.26 11:05</td><td class='backnieder warn-0 icon'  data-text='0'><b class='remove-me ui-table-cell-label'>Warnstufe</b><span role='img' alt='' class='cssicon cssicon--circle pi_0'></span>keine</td></tr>
+<tr><td itemscope><b class='remove-me ui-table-cell-label'>Gewässer</b><span itemprop='name'>Tarpenbek</span></td><td class='ganglinie popups icon imgicon left'><b class='remove-me ui-table-cell-label'>Pegel</b>
+       <button class='pegelbuttonlink p99345' 
+        data-modal='grafik-99345.html' 
+        data-modalTitle='Details zum Pegel Kellerbleek - 99345' 
+        id='modal_99345_lnk' 
+
+        aria-controls='modal_99345' 
+        aria-label='Öffnet ein modales Fenster mit dem Pegelverlauf' 
+        aria-describedby='tooltip-target-99345' 
+        tabindex='0' 
+        z-index='99' style='transform: scale(1);'>
+            <span class=''
+            id='tooltip-target-99345' 
+            aria-label='Pegel 99345 - keine Warnung' 
+            title='Pegel 99345 - keine Warnung - Klick für Details'>Kellerbleek
+            </span>
+    </button><td itemscope itemtype='http://schema.org/QuantitativeValue'><b class='remove-me ui-table-cell-label ui-table-cell-label-top'>Wasserstand-Werte</b><b class='remove-me ui-table-cell-label'>Wasserstand W&nbsp;[NHN&nbsp;&plusmn;&nbsp;cm]</b><span itemprop='value'>351</span></td><td class='noumbruch' ><b class='remove-me ui-table-cell-label'>Datum / Uhrzeit</b>20.12.26 11:00</td><td class='trend-0 icon imgicon'><b class='remove-me ui-table-cell-label'>Trend</b>gleich</td><td class='warn-0 '  data-text='0'><b class='remove-me ui-table-cell-label'>Warnstufe</b><span role='img' alt='' class='cssicon cssicon--circle pi_0'></span>keine</td><td class='noumbruch'><b class='remove-me ui-table-cell-label ui-table-cell-label-top'>Gemessener Gebietsniederschlag</b><b class='remove-me ui-table-cell-label'>Menge&nbsp;[mm]&nbsp;/&nbsp;Zeitraum</b>1.9 mm / 24 Std.</td><td><b class='remove-me ui-table-cell-label'>Datum&nbsp;/&nbsp;Uhrzeit</b>20.12.26 11:05</td><td class='backnieder warn-0 icon'  data-text='0'><b class='remove-me ui-table-cell-label'>Warnstufe</b><span role='img' alt='' class='cssicon cssicon--circle pi_0'></span>keine</td></tr>
+<tr><td itemscope><b class='remove-me ui-table-cell-label'>Gewässer</b><span itemprop='name'>Bille</span></td><td class='ganglinie popups icon imgicon left'><b class='remove-me ui-table-cell-label'>Pegel</b>
+       <button class='pegelbuttonlink p99346' 
+        data-modal='grafik-99346.html' 
+        data-modalTitle='Details zum Pegel Möörkenweg - 99346' 
+        id='modal_99346_lnk' 
+
+        aria-controls='modal_99346' 
+        aria-label='Öffnet ein modales Fenster mit dem Pegelverlauf' 
+        aria-describedby='tooltip-target-99346' 
+        tabindex='0' 
+        z-index='99' style='transform: scale(1);'>
+            <span class=''
+            id='tooltip-target-99346' 
+            aria-label='Pegel 99346 - keine Warnung' 
+            title='Pegel 99346 - keine Warnung - Klick für Details'>Möörkenweg
+            </span>
+    </button><td itemscope itemtype='http://schema.org/QuantitativeValue'><b class='remove-me ui-table-cell-label ui-table-cell-label-top'>Wasserstand-Werte</b><b class='remove-me ui-table-cell-label'>Wasserstand W&nbsp;[NHN&nbsp;&plusmn;&nbsp;cm]</b><span itemprop='value'>356</span></td><td class='noumbruch' ><b class='remove-me ui-table-cell-label'>Datum / Uhrzeit</b>20.12.26 11:00</td><td class='trend-0 icon imgicon'><b class='remove-me ui-table-cell-label'>Trend</b>gleich</td><td class='warn-0 '  data-text='0'><b class='remove-me ui-table-cell-label'>Warnstufe</b><span role='img' alt='' class='cssicon cssicon--circle pi_0'></span>keine</td><td class='noumbruch'><b class='remove-me ui-table-cell-label ui-table-cell-label-top'>Gemessener Gebietsniederschlag</b><b class='remove-me ui-table-cell-label'>Menge&nbsp;[mm]&nbsp;/&nbsp;Zeitraum</b>2.1 mm / 24 Std.</td><td><b class='remove-me ui-table-cell-label'>Datum&nbsp;/&nbsp;Uhrzeit</b>20.12.26 11:05</td><td class='backnieder warn-0 icon'  data-text='0'><b class='remove-me ui-table-cell-label'>Warnstufe</b><span role='img' alt='' class='cssicon cssicon--circle pi_0'></span>keine</td></tr>
+<tr><td itemscope><b class='remove-me ui-table-cell-label'>Gewässer</b><span itemprop='name'>Tarpenbek</span></td><td class='ganglinie popups icon imgicon left'><b class='remove-me ui-table-cell-label'>Pegel</b>
+       <button class='pegelbuttonlink p99347' 
+        data-modal='grafik-99347.html' 
+        data-modalTitle='Details zum Pegel Schmuggelstieg - 99347' 
+        id='modal_99347_lnk' 
+
+        aria-controls='modal_99347' 
+        aria-label='Öffnet ein modales Fenster mit dem Pegelverlauf' 
+        aria-describedby='tooltip-target-99347' 
+        tabindex='0' 
+        z-index='99' style='transform: scale(1);'>
+            <span class=''
+            id='tooltip-target-99347' 
+            aria-label='Pegel 99347 - keine Warnung' 
+            title='Pegel 99347 - keine Warnung - Klick für Details'>Schmuggelstieg
+            </span>
+    </button><td itemscope itemtype='http://schema.org/QuantitativeValue'><b class='remove-me ui-table-cell-label ui-table-cell-label-top'>Wasserstand-Werte</b><b class='remove-me ui-table-cell-label'>Wasserstand W&nbsp;[NHN&nbsp;&plusmn;&nbsp;cm]</b><span itemprop='value'>2.277</span></td><td class='noumbruch' ><b class='remove-me ui-table-cell-label'>Datum / Uhrzeit</b>20.12.26 11:00</td><td class='trend-0 icon imgicon'><b class='remove-me ui-table-cell-label'>Trend</b>gleich</td><td class='warn-0 '  data-text='0'><b class='remove-me ui-table-cell-label'>Warnstufe</b><span role='img' alt='' class='cssicon cssicon--circle pi_0'></span>keine</td><td class='noumbruch'><b class='remove-me ui-table-cell-label ui-table-cell-label-top'>Gemessener Gebietsniederschlag</b><b class='remove-me ui-table-cell-label'>Menge&nbsp;[mm]&nbsp;/&nbsp;Zeitraum</b>1.5 mm / 24 Std.</td><td><b class='remove-me ui-table-cell-label'>Datum&nbsp;/&nbsp;Uhrzeit</b>20.12.26 11:05</td><td class='backnieder warn-0 icon'  data-text='0'><b class='remove-me ui-table-cell-label'>Warnstufe</b><span role='img' alt='' class='cssicon cssicon--circle pi_0'></span>keine</td></tr>
+<tr><td itemscope><b class='remove-me ui-table-cell-label'>Gewässer</b><span itemprop='name'>Berner Au</span></td><td class='ganglinie popups icon imgicon left'><b class='remove-me ui-table-cell-label'>Pegel</b>
+       <button class='pegelbuttonlink p99351' 
+        data-modal='grafik-99351.html' 
+        data-modalTitle='Details zum Pegel Berner Allee - 99351' 
+        id='modal_99351_lnk' 
+
+        aria-controls='modal_99351' 
+        aria-label='Öffnet ein modales Fenster mit dem Pegelverlauf' 
+        aria-describedby='tooltip-target-99351' 
+        tabindex='0' 
+        z-index='99' style='transform: scale(1);'>
+            <span class=''
+            id='tooltip-target-99351' 
+            aria-label='Pegel 99351 - keine Warnung' 
+            title='Pegel 99351 - keine Warnung - Klick für Details'>Berner Allee
+            </span>
+    </button><td itemscope itemtype='http://schema.org/QuantitativeValue'><b class='remove-me ui-table-cell-label ui-table-cell-label-top'>Wasserstand-Werte</b><b class='remove-me ui-table-cell-label'>Wasserstand W&nbsp;[NHN&nbsp;&plusmn;&nbsp;cm]</b><span itemprop='value'>2.118</span></td><td class='noumbruch' ><b class='remove-me ui-table-cell-label'>Datum / Uhrzeit</b>20.12.26 11:00</td><td class='trend-0 icon imgicon'><b class='remove-me ui-table-cell-label'>Trend</b>gleich</td><td class='warn-0 '  data-text='0'><b class='remove-me ui-table-cell-label'>Warnstufe</b><span role='img' alt='' class='cssicon cssicon--circle pi_0'></span>keine</td><td class='noumbruch'><b class='remove-me ui-table-cell-label ui-table-cell-label-top'>Gemessener Gebietsniederschlag</b><b class='remove-me ui-table-cell-label'>Menge&nbsp;[mm]&nbsp;/&nbsp;Zeitraum</b>1.9 mm / 24 Std.</td><td><b class='remove-me ui-table-cell-label'>Datum&nbsp;/&nbsp;Uhrzeit</b>20.12.26 11:05</td><td class='backnieder warn-0 icon'  data-text='0'><b class='remove-me ui-table-cell-label'>Warnstufe</b><span role='img' alt='' class='cssicon cssicon--circle pi_0'></span>keine</td></tr>
+<tr><td itemscope><b class='remove-me ui-table-cell-label'>Gewässer</b><span itemprop='name'>Wandse</span></td><td class='ganglinie popups icon imgicon left'><b class='remove-me ui-table-cell-label'>Pegel</b>
+       <button class='pegelbuttonlink p99352' 
+        data-modal='grafik-99352.html' 
+        data-modalTitle='Details zum Pegel Am Hohen Hause - 99352' 
+        id='modal_99352_lnk' 
+
+        aria-controls='modal_99352' 
+        aria-label='Öffnet ein modales Fenster mit dem Pegelverlauf' 
+        aria-describedby='tooltip-target-99352' 
+        tabindex='0' 
+        z-index='99' style='transform: scale(1);'>
+            <span class=''
+            id='tooltip-target-99352' 
+            aria-label='Pegel 99352 - keine Warnung' 
+            title='Pegel 99352 - keine Warnung - Klick für Details'>Am Hohen Hause
+            </span>
+    </button><td itemscope itemtype='http://schema.org/QuantitativeValue'><b class='remove-me ui-table-cell-label ui-table-cell-label-top'>Wasserstand-Werte</b><b class='remove-me ui-table-cell-label'>Wasserstand W&nbsp;[NHN&nbsp;&plusmn;&nbsp;cm]</b><span itemprop='value'>1.248</span></td><td class='noumbruch' ><b class='remove-me ui-table-cell-label'>Datum / Uhrzeit</b>20.12.26 11:00</td><td class='trend-0 icon imgicon'><b class='remove-me ui-table-cell-label'>Trend</b>gleich</td><td class='warn-0 '  data-text='0'><b class='remove-me ui-table-cell-label'>Warnstufe</b><span role='img' alt='' class='cssicon cssicon--circle pi_0'></span>keine</td><td class='noumbruch'><b class='remove-me ui-table-cell-label ui-table-cell-label-top'>Gemessener Gebietsniederschlag</b><b class='remove-me ui-table-cell-label'>Menge&nbsp;[mm]&nbsp;/&nbsp;Zeitraum</b>2.0 mm / 24 Std.</td><td><b class='remove-me ui-table-cell-label'>Datum&nbsp;/&nbsp;Uhrzeit</b>20.12.26 11:05</td><td class='backnieder warn-0 icon'  data-text='0'><b class='remove-me ui-table-cell-label'>Warnstufe</b><span role='img' alt='' class='cssicon cssicon--circle pi_0'></span>keine</td></tr>
+<tr><td itemscope><b class='remove-me ui-table-cell-label'>Gewässer</b><span itemprop='name'>Alster</span></td><td class='ganglinie popups icon imgicon left'><b class='remove-me ui-table-cell-label'>Pegel</b>
+       <button class='pegelbuttonlink p99353' 
+        data-modal='grafik-99353.html' 
+        data-modalTitle='Details zum Pegel Bäckerbrücke - 99353' 
+        id='modal_99353_lnk' 
+
+        aria-controls='modal_99353' 
+        aria-label='Öffnet ein modales Fenster mit dem Pegelverlauf' 
+        aria-describedby='tooltip-target-99353' 
+        tabindex='0' 
+        z-index='99' style='transform: scale(1);'>
+            <span class=''
+            id='tooltip-target-99353' 
+            aria-label='Pegel 99353 - keine Warnung' 
+            title='Pegel 99353 - keine Warnung - Klick für Details'>Bäckerbrücke
+            </span>
+    </button><td itemscope itemtype='http://schema.org/QuantitativeValue'><b class='remove-me ui-table-cell-label ui-table-cell-label-top'>Wasserstand-Werte</b><b class='remove-me ui-table-cell-label'>Wasserstand W&nbsp;[NHN&nbsp;&plusmn;&nbsp;cm]</b><span itemprop='value'>924</span></td><td class='noumbruch' ><b class='remove-me ui-table-cell-label'>Datum / Uhrzeit</b>20.12.26 11:00</td><td class='trend-0 icon imgicon'><b class='remove-me ui-table-cell-label'>Trend</b>gleich</td><td class='warn-0 '  data-text='0'><b class='remove-me ui-table-cell-label'>Warnstufe</b><span role='img' alt='' class='cssicon cssicon--circle pi_0'></span>keine</td><td class='noumbruch'><b class='remove-me ui-table-cell-label ui-table-cell-label-top'>Gemessener Gebietsniederschlag</b><b class='remove-me ui-table-cell-label'>Menge&nbsp;[mm]&nbsp;/&nbsp;Zeitraum</b>1.8 mm / 24 Std.</td><td><b class='remove-me ui-table-cell-label'>Datum&nbsp;/&nbsp;Uhrzeit</b>20.12.26 11:05</td><td class='backnieder warn-0 icon'  data-text='0'><b class='remove-me ui-table-cell-label'>Warnstufe</b><span role='img' alt='' class='cssicon cssicon--circle pi_0'></span>keine</td></tr>
+<tr><td itemscope><b class='remove-me ui-table-cell-label'>Gewässer</b><span itemprop='name'>Moorwettern</span></td><td class='ganglinie popups icon imgicon left'><b class='remove-me ui-table-cell-label'>Pegel</b>
+       <button class='pegelbuttonlink p99387' 
+        data-modal='grafik-99387.html' 
+        data-modalTitle='Details zum Pegel Neuenfelder Hinterdeich - 99387' 
+        id='modal_99387_lnk' 
+
+        aria-controls='modal_99387' 
+        aria-label='Öffnet ein modales Fenster mit dem Pegelverlauf' 
+        aria-describedby='tooltip-target-99387' 
+        tabindex='0' 
+        z-index='99' style='transform: scale(1);'>
+            <span class=''
+            id='tooltip-target-99387' 
+            aria-label='Pegel 99387 - keine Warnung' 
+            title='Pegel 99387 - keine Warnung - Klick für Details'>Neuenfelder Hinterdeich
+            </span>
+    </button><td itemscope itemtype='http://schema.org/QuantitativeValue'><b class='remove-me ui-table-cell-label ui-table-cell-label-top'>Wasserstand-Werte</b><b class='remove-me ui-table-cell-label'>Wasserstand W&nbsp;[NHN&nbsp;&plusmn;&nbsp;cm]</b><span itemprop='value'>-50</span></td><td class='noumbruch' ><b class='remove-me ui-table-cell-label'>Datum / Uhrzeit</b>20.12.26 06:00</td><td class='trend-0 icon imgicon'><b class='remove-me ui-table-cell-label'>Trend</b>gleich</td><td class='warn-0 '  data-text='0'><b class='remove-me ui-table-cell-label'>Warnstufe</b><span role='img' alt='' class='cssicon cssicon--circle pi_0'></span>keine</td><td class='noumbruch'><b class='remove-me ui-table-cell-label ui-table-cell-label-top'>Gemessener Gebietsniederschlag</b><b class='remove-me ui-table-cell-label'>Menge&nbsp;[mm]&nbsp;/&nbsp;Zeitraum</b>1.8 mm / 24 Std.</td><td><b class='remove-me ui-table-cell-label'>Datum&nbsp;/&nbsp;Uhrzeit</b>20.12.26 11:05</td><td class='backnieder warn-0 icon'  data-text='0'><b class='remove-me ui-table-cell-label'>Warnstufe</b><span role='img' alt='' class='cssicon cssicon--circle pi_0'></span>keine</td></tr>
+<tr><td itemscope><b class='remove-me ui-table-cell-label'>Gewässer</b><span itemprop='name'>Falkengraben</span></td><td class='ganglinie popups icon imgicon left'><b class='remove-me ui-table-cell-label'>Pegel</b>
+       <button class='pegelbuttonlink p99390' 
+        data-modal='grafik-99390.html' 
+        data-modalTitle='Details zum Pegel An der Falkenbek - 99390' 
+        id='modal_99390_lnk' 
+
+        aria-controls='modal_99390' 
+        aria-label='Öffnet ein modales Fenster mit dem Pegelverlauf' 
+        aria-describedby='tooltip-target-99390' 
+        tabindex='0' 
+        z-index='99' style='transform: scale(1);'>
+            <span class=''
+            id='tooltip-target-99390' 
+            aria-label='Pegel 99390 - keine Warnung' 
+            title='Pegel 99390 - keine Warnung - Klick für Details'>An der Falkenbek
+            </span>
+    </button><td itemscope itemtype='http://schema.org/QuantitativeValue'><b class='remove-me ui-table-cell-label ui-table-cell-label-top'>Wasserstand-Werte</b><b class='remove-me ui-table-cell-label'>Wasserstand W&nbsp;[NHN&nbsp;&plusmn;&nbsp;cm]</b><span itemprop='value'>815</span></td><td class='noumbruch' ><b class='remove-me ui-table-cell-label'>Datum / Uhrzeit</b>20.12.26 11:00</td><td class='trend-0 icon imgicon'><b class='remove-me ui-table-cell-label'>Trend</b>gleich</td><td class='warn-0 '  data-text='0'><b class='remove-me ui-table-cell-label'>Warnstufe</b><span role='img' alt='' class='cssicon cssicon--circle pi_0'></span>keine</td><td class='noumbruch'><b class='remove-me ui-table-cell-label ui-table-cell-label-top'>Gemessener Gebietsniederschlag</b><b class='remove-me ui-table-cell-label'>Menge&nbsp;[mm]&nbsp;/&nbsp;Zeitraum</b>2.0 mm / 24 Std.</td><td><b class='remove-me ui-table-cell-label'>Datum&nbsp;/&nbsp;Uhrzeit</b>20.12.26 11:05</td><td class='backnieder warn-0 icon'  data-text='0'><b class='remove-me ui-table-cell-label'>Warnstufe</b><span role='img' alt='' class='cssicon cssicon--circle pi_0'></span>keine</td></tr>
+<tr><td itemscope><b class='remove-me ui-table-cell-label'>Gewässer</b><span itemprop='name'>Scheidebach</span></td><td class='ganglinie popups icon imgicon left'><b class='remove-me ui-table-cell-label'>Pegel</b>
+       <button class='pegelbuttonlink p99391' 
+        data-modal='grafik-99391.html' 
+        data-modalTitle='Details zum Pegel Dierksstegel - 99391' 
+        id='modal_99391_lnk' 
+
+        aria-controls='modal_99391' 
+        aria-label='Öffnet ein modales Fenster mit dem Pegelverlauf' 
+        aria-describedby='tooltip-target-99391' 
+        tabindex='0' 
+        z-index='99' style='transform: scale(1);'>
+            <span class=''
+            id='tooltip-target-99391' 
+            aria-label='Pegel 99391 - keine Warnung' 
+            title='Pegel 99391 - keine Warnung - Klick für Details'>Dierksstegel
+            </span>
+    </button><td itemscope itemtype='http://schema.org/QuantitativeValue'><b class='remove-me ui-table-cell-label ui-table-cell-label-top'>Wasserstand-Werte</b><b class='remove-me ui-table-cell-label'>Wasserstand W&nbsp;[NHN&nbsp;&plusmn;&nbsp;cm]</b><span itemprop='value'>390</span></td><td class='noumbruch' ><b class='remove-me ui-table-cell-label'>Datum / Uhrzeit</b>20.12.26 11:00</td><td class='trend-0 icon imgicon'><b class='remove-me ui-table-cell-label'>Trend</b>gleich</td><td class='warn-0 '  data-text='0'><b class='remove-me ui-table-cell-label'>Warnstufe</b><span role='img' alt='' class='cssicon cssicon--circle pi_0'></span>keine</td><td class='noumbruch'><b class='remove-me ui-table-cell-label ui-table-cell-label-top'>Gemessener Gebietsniederschlag</b><b class='remove-me ui-table-cell-label'>Menge&nbsp;[mm]&nbsp;/&nbsp;Zeitraum</b>2.0 mm / 24 Std.</td><td><b class='remove-me ui-table-cell-label'>Datum&nbsp;/&nbsp;Uhrzeit</b>20.12.26 11:05</td><td class='backnieder warn-0 icon'  data-text='0'><b class='remove-me ui-table-cell-label'>Warnstufe</b><span role='img' alt='' class='cssicon cssicon--circle pi_0'></span>keine</td></tr>
+<tr><td itemscope><b class='remove-me ui-table-cell-label'>Gewässer</b><span itemprop='name'>Düpenau</span></td><td class='ganglinie popups icon imgicon left'><b class='remove-me ui-table-cell-label'>Pegel</b>
+       <button class='pegelbuttonlink p99410' 
+        data-modal='grafik-99410.html' 
+        data-modalTitle='Details zum Pegel Am Osdorfer Born - 99410' 
+        id='modal_99410_lnk' 
+
+        aria-controls='modal_99410' 
+        aria-label='Öffnet ein modales Fenster mit dem Pegelverlauf' 
+        aria-describedby='tooltip-target-99410' 
+        tabindex='0' 
+        z-index='99' style='transform: scale(1);'>
+            <span class=''
+            id='tooltip-target-99410' 
+            aria-label='Pegel 99410 - keine Warnung' 
+            title='Pegel 99410 - keine Warnung - Klick für Details'>Am Osdorfer Born
+            </span>
+    </button><td itemscope itemtype='http://schema.org/QuantitativeValue'><b class='remove-me ui-table-cell-label ui-table-cell-label-top'>Wasserstand-Werte</b><b class='remove-me ui-table-cell-label'>Wasserstand W&nbsp;[NHN&nbsp;&plusmn;&nbsp;cm]</b><span itemprop='value'>1.687</span></td><td class='noumbruch' ><b class='remove-me ui-table-cell-label'>Datum / Uhrzeit</b>20.12.26 06:00</td><td class='trend-0 icon imgicon'><b class='remove-me ui-table-cell-label'>Trend</b>gleich</td><td class='warn-0 '  data-text='0'><b class='remove-me ui-table-cell-label'>Warnstufe</b><span role='img' alt='' class='cssicon cssicon--circle pi_0'></span>keine</td><td class='noumbruch'><b class='remove-me ui-table-cell-label ui-table-cell-label-top'>Gemessener Gebietsniederschlag</b><b class='remove-me ui-table-cell-label'>Menge&nbsp;[mm]&nbsp;/&nbsp;Zeitraum</b>1.8 mm / 24 Std.</td><td><b class='remove-me ui-table-cell-label'>Datum&nbsp;/&nbsp;Uhrzeit</b>20.12.26 11:05</td><td class='backnieder warn-0 icon'  data-text='0'><b class='remove-me ui-table-cell-label'>Warnstufe</b><span role='img' alt='' class='cssicon cssicon--circle pi_0'></span>keine</td></tr>
+<tr><td itemscope><b class='remove-me ui-table-cell-label'>Gewässer</b><span itemprop='name'>Rethwettern</span></td><td class='ganglinie popups icon imgicon left'><b class='remove-me ui-table-cell-label'>Pegel</b>
+       <button class='pegelbuttonlink p99421' 
+        data-modal='grafik-99421.html' 
+        data-modalTitle='Details zum Pegel Jakobsberg (Einlagedeich) - 99421' 
+        id='modal_99421_lnk' 
+
+        aria-controls='modal_99421' 
+        aria-label='Öffnet ein modales Fenster mit dem Pegelverlauf' 
+        aria-describedby='tooltip-target-99421' 
+        tabindex='0' 
+        z-index='99' style='transform: scale(1);'>
+            <span class=''
+            id='tooltip-target-99421' 
+            aria-label='Pegel 99421 - keine Warnung' 
+            title='Pegel 99421 - keine Warnung - Klick für Details'>Jakobsberg (Einlagedeich)
+            </span>
+    </button><td itemscope itemtype='http://schema.org/QuantitativeValue'><b class='remove-me ui-table-cell-label ui-table-cell-label-top'>Wasserstand-Werte</b><b class='remove-me ui-table-cell-label'>Wasserstand W&nbsp;[NHN&nbsp;&plusmn;&nbsp;cm]</b><span itemprop='value'>8</span></td><td class='noumbruch' ><b class='remove-me ui-table-cell-label'>Datum / Uhrzeit</b>20.12.26 11:00</td><td class='trend-2 icon imgicon'><b class='remove-me ui-table-cell-label'>Trend</b>steigt</td><td class='warn-0 '  data-text='0'><b class='remove-me ui-table-cell-label'>Warnstufe</b><span role='img' alt='' class='cssicon cssicon--circle pi_0'></span>keine</td><td class='noumbruch'><b class='remove-me ui-table-cell-label ui-table-cell-label-top'>Gemessener Gebietsniederschlag</b><b class='remove-me ui-table-cell-label'>Menge&nbsp;[mm]&nbsp;/&nbsp;Zeitraum</b>2.1 mm / 24 Std.</td><td><b class='remove-me ui-table-cell-label'>Datum&nbsp;/&nbsp;Uhrzeit</b>20.12.26 11:05</td><td class='backnieder warn-0 icon'  data-text='0'><b class='remove-me ui-table-cell-label'>Warnstufe</b><span role='img' alt='' class='cssicon cssicon--circle pi_0'></span>keine</td></tr>
+<tr><td itemscope><b class='remove-me ui-table-cell-label'>Gewässer</b><span itemprop='name'>Bewässerungsgraben</span></td><td class='ganglinie popups icon imgicon left'><b class='remove-me ui-table-cell-label'>Pegel</b>
+       <button class='pegelbuttonlink p99422' 
+        data-modal='grafik-99422.html' 
+        data-modalTitle='Details zum Pegel Siedenfelder Weg - 99422' 
+        id='modal_99422_lnk' 
+
+        aria-controls='modal_99422' 
+        aria-label='Öffnet ein modales Fenster mit dem Pegelverlauf' 
+        aria-describedby='tooltip-target-99422' 
+        tabindex='0' 
+        z-index='99' style='transform: scale(1);'>
+            <span class=''
+            id='tooltip-target-99422' 
+            aria-label='Pegel 99422 - keine Warnung' 
+            title='Pegel 99422 - keine Warnung - Klick für Details'>Siedenfelder Weg
+            </span>
+    </button><td itemscope itemtype='http://schema.org/QuantitativeValue'><b class='remove-me ui-table-cell-label ui-table-cell-label-top'>Wasserstand-Werte</b><b class='remove-me ui-table-cell-label'>Wasserstand W&nbsp;[NHN&nbsp;&plusmn;&nbsp;cm]</b><span itemprop='value'>7</span></td><td class='noumbruch' ><b class='remove-me ui-table-cell-label'>Datum / Uhrzeit</b>20.12.26 11:00</td><td class='trend-0 icon imgicon'><b class='remove-me ui-table-cell-label'>Trend</b>gleich</td><td class='warn-0 '  data-text='0'><b class='remove-me ui-table-cell-label'>Warnstufe</b><span role='img' alt='' class='cssicon cssicon--circle pi_0'></span>keine</td><td class='noumbruch'><b class='remove-me ui-table-cell-label ui-table-cell-label-top'>Gemessener Gebietsniederschlag</b><b class='remove-me ui-table-cell-label'>Menge&nbsp;[mm]&nbsp;/&nbsp;Zeitraum</b>2.1 mm / 24 Std.</td><td><b class='remove-me ui-table-cell-label'>Datum&nbsp;/&nbsp;Uhrzeit</b>20.12.26 11:05</td><td class='backnieder warn-0 icon'  data-text='0'><b class='remove-me ui-table-cell-label'>Warnstufe</b><span role='img' alt='' class='cssicon cssicon--circle pi_0'></span>keine</td></tr>
+<tr><td itemscope><b class='remove-me ui-table-cell-label'>Gewässer</b><span itemprop='name'>Bornbach</span></td><td class='ganglinie popups icon imgicon left'><b class='remove-me ui-table-cell-label'>Pegel</b>
+       <button class='pegelbuttonlink p99428' 
+        data-modal='grafik-99428.html' 
+        data-modalTitle='Details zum Pegel Grellkamp - 99428' 
+        id='modal_99428_lnk' 
+
+        aria-controls='modal_99428' 
+        aria-label='Öffnet ein modales Fenster mit dem Pegelverlauf' 
+        aria-describedby='tooltip-target-99428' 
+        tabindex='0' 
+        z-index='99' style='transform: scale(1);'>
+            <span class=''
+            id='tooltip-target-99428' 
+            aria-label='Pegel 99428 - keine Warnung' 
+            title='Pegel 99428 - keine Warnung - Klick für Details'>Grellkamp
+            </span>
+    </button><td itemscope itemtype='http://schema.org/QuantitativeValue'><b class='remove-me ui-table-cell-label ui-table-cell-label-top'>Wasserstand-Werte</b><b class='remove-me ui-table-cell-label'>Wasserstand W&nbsp;[NHN&nbsp;&plusmn;&nbsp;cm]</b><span itemprop='value'>1.456</span></td><td class='noumbruch' ><b class='remove-me ui-table-cell-label'>Datum / Uhrzeit</b>20.12.26 11:00</td><td class='trend-0 icon imgicon'><b class='remove-me ui-table-cell-label'>Trend</b>gleich</td><td class='warn-0 '  data-text='0'><b class='remove-me ui-table-cell-label'>Warnstufe</b><span role='img' alt='' class='cssicon cssicon--circle pi_0'></span>keine</td><td class='noumbruch'><b class='remove-me ui-table-cell-label ui-table-cell-label-top'>Gemessener Gebietsniederschlag</b><b class='remove-me ui-table-cell-label'>Menge&nbsp;[mm]&nbsp;/&nbsp;Zeitraum</b>1.7 mm / 24 Std.</td><td><b class='remove-me ui-table-cell-label'>Datum&nbsp;/&nbsp;Uhrzeit</b>20.12.26 11:05</td><td class='backnieder warn-0 icon'  data-text='0'><b class='remove-me ui-table-cell-label'>Warnstufe</b><span role='img' alt='' class='cssicon cssicon--circle pi_0'></span>keine</td></tr>
+<tr><td itemscope><b class='remove-me ui-table-cell-label'>Gewässer</b><span itemprop='name'>Diekbek</span></td><td class='ganglinie popups icon imgicon left'><b class='remove-me ui-table-cell-label'>Pegel</b>
+       <button class='pegelbuttonlink p99486' 
+        data-modal='grafik-99486.html' 
+        data-modalTitle='Details zum Pegel Lohe - 99486' 
+        id='modal_99486_lnk' 
+
+        aria-controls='modal_99486' 
+        aria-label='Öffnet ein modales Fenster mit dem Pegelverlauf' 
+        aria-describedby='tooltip-target-99486' 
+        tabindex='0' 
+        z-index='99' style='transform: scale(1);'>
+            <span class=''
+            id='tooltip-target-99486' 
+            aria-label='Pegel 99486 - keine Warnung' 
+            title='Pegel 99486 - keine Warnung - Klick für Details'>Lohe
+            </span>
+    </button><td itemscope itemtype='http://schema.org/QuantitativeValue'><b class='remove-me ui-table-cell-label ui-table-cell-label-top'>Wasserstand-Werte</b><b class='remove-me ui-table-cell-label'>Wasserstand W&nbsp;[NHN&nbsp;&plusmn;&nbsp;cm]</b><span itemprop='value'>1.869</span></td><td class='noumbruch' ><b class='remove-me ui-table-cell-label'>Datum / Uhrzeit</b>20.12.26 11:00</td><td class='trend-0 icon imgicon'><b class='remove-me ui-table-cell-label'>Trend</b>gleich</td><td class='warn-0 '  data-text='0'><b class='remove-me ui-table-cell-label'>Warnstufe</b><span role='img' alt='' class='cssicon cssicon--circle pi_0'></span>keine</td><td class='noumbruch'><b class='remove-me ui-table-cell-label ui-table-cell-label-top'>Gemessener Gebietsniederschlag</b><b class='remove-me ui-table-cell-label'>Menge&nbsp;[mm]&nbsp;/&nbsp;Zeitraum</b>1.6 mm / 24 Std.</td><td><b class='remove-me ui-table-cell-label'>Datum&nbsp;/&nbsp;Uhrzeit</b>20.12.26 11:05</td><td class='backnieder warn-0 icon'  data-text='0'><b class='remove-me ui-table-cell-label'>Warnstufe</b><span role='img' alt='' class='cssicon cssicon--circle pi_0'></span>keine</td></tr>
+<tr><td itemscope><b class='remove-me ui-table-cell-label'>Gewässer</b><span itemprop='name'>Brookwetterung</span></td><td class='ganglinie popups icon imgicon left'><b class='remove-me ui-table-cell-label'>Pegel</b>
+       <button class='pegelbuttonlink p99487' 
+        data-modal='grafik-99487.html' 
+        data-modalTitle='Details zum Pegel Horster Damm - 99487' 
+        id='modal_99487_lnk' 
+
+        aria-controls='modal_99487' 
+        aria-label='Öffnet ein modales Fenster mit dem Pegelverlauf' 
+        aria-describedby='tooltip-target-99487' 
+        tabindex='0' 
+        z-index='99' style='transform: scale(1);'>
+            <span class=''
+            id='tooltip-target-99487' 
+            aria-label='Pegel 99487 - keine Warnung' 
+            title='Pegel 99487 - keine Warnung - Klick für Details'>Horster Damm
+            </span>
+    </button><td itemscope itemtype='http://schema.org/QuantitativeValue'><b class='remove-me ui-table-cell-label ui-table-cell-label-top'>Wasserstand-Werte</b><b class='remove-me ui-table-cell-label'>Wasserstand W&nbsp;[NHN&nbsp;&plusmn;&nbsp;cm]</b><span itemprop='value'>242</span></td><td class='noumbruch' ><b class='remove-me ui-table-cell-label'>Datum / Uhrzeit</b>20.12.26 11:00</td><td class='trend-0 icon imgicon'><b class='remove-me ui-table-cell-label'>Trend</b>gleich</td><td class='warn-0 '  data-text='0'><b class='remove-me ui-table-cell-label'>Warnstufe</b><span role='img' alt='' class='cssicon cssicon--circle pi_0'></span>keine</td><td class='noumbruch'><b class='remove-me ui-table-cell-label ui-table-cell-label-top'>Gemessener Gebietsniederschlag</b><b class='remove-me ui-table-cell-label'>Menge&nbsp;[mm]&nbsp;/&nbsp;Zeitraum</b>2.0 mm / 24 Std.</td><td><b class='remove-me ui-table-cell-label'>Datum&nbsp;/&nbsp;Uhrzeit</b>20.12.26 11:05</td><td class='backnieder warn-0 icon'  data-text='0'><b class='remove-me ui-table-cell-label'>Warnstufe</b><span role='img' alt='' class='cssicon cssicon--circle pi_0'></span>keine</td></tr>
+<tr><td itemscope><b class='remove-me ui-table-cell-label'>Gewässer</b><span itemprop='name'>Stillhorner Wettern</span></td><td class='ganglinie popups icon imgicon left'><b class='remove-me ui-table-cell-label'>Pegel</b>
+       <button class='pegelbuttonlink p99559' 
+        data-modal='grafik-99559.html' 
+        data-modalTitle='Details zum Pegel Jakobsberg (Jakobsweg) - 99559' 
+        id='modal_99559_lnk' 
+
+        aria-controls='modal_99559' 
+        aria-label='Öffnet ein modales Fenster mit dem Pegelverlauf' 
+        aria-describedby='tooltip-target-99559' 
+        tabindex='0' 
+        z-index='99' style='transform: scale(1);'>
+            <span class=''
+            id='tooltip-target-99559' 
+            aria-label='Pegel 99559 - keine Warnung' 
+            title='Pegel 99559 - keine Warnung - Klick für Details'>Jakobsberg (Jakobsweg)
+            </span>
+    </button><td itemscope itemtype='http://schema.org/QuantitativeValue'><b class='remove-me ui-table-cell-label ui-table-cell-label-top'>Wasserstand-Werte</b><b class='remove-me ui-table-cell-label'>Wasserstand W&nbsp;[NHN&nbsp;&plusmn;&nbsp;cm]</b><span itemprop='value'>35</span></td><td class='noumbruch' ><b class='remove-me ui-table-cell-label'>Datum / Uhrzeit</b>20.12.26 11:00</td><td class='trend-0 icon imgicon'><b class='remove-me ui-table-cell-label'>Trend</b>gleich</td><td class='warn-0 '  data-text='0'><b class='remove-me ui-table-cell-label'>Warnstufe</b><span role='img' alt='' class='cssicon cssicon--circle pi_0'></span>keine</td><td class='noumbruch'><b class='remove-me ui-table-cell-label ui-table-cell-label-top'>Gemessener Gebietsniederschlag</b><b class='remove-me ui-table-cell-label'>Menge&nbsp;[mm]&nbsp;/&nbsp;Zeitraum</b>2.1 mm / 24 Std.</td><td><b class='remove-me ui-table-cell-label'>Datum&nbsp;/&nbsp;Uhrzeit</b>20.12.26 11:05</td><td class='backnieder warn-0 icon'  data-text='0'><b class='remove-me ui-table-cell-label'>Warnstufe</b><span role='img' alt='' class='cssicon cssicon--circle pi_0'></span>keine</td></tr>
+<tr><td itemscope><b class='remove-me ui-table-cell-label'>Gewässer</b><span itemprop='name'>Neue Höder Wettern</span></td><td class='ganglinie popups icon imgicon left'><b class='remove-me ui-table-cell-label'>Pegel</b>
+       <button class='pegelbuttonlink p99561' 
+        data-modal='grafik-99561.html' 
+        data-modalTitle='Details zum Pegel Moldauweg - 99561' 
+        id='modal_99561_lnk' 
+
+        aria-controls='modal_99561' 
+        aria-label='Öffnet ein modales Fenster mit dem Pegelverlauf' 
+        aria-describedby='tooltip-target-99561' 
+        tabindex='0' 
+        z-index='99' style='transform: scale(1);'>
+            <span class=''
+            id='tooltip-target-99561' 
+            aria-label='Pegel 99561 - keine Warnung' 
+            title='Pegel 99561 - keine Warnung - Klick für Details'>Moldauweg
+            </span>
+    </button><td itemscope itemtype='http://schema.org/QuantitativeValue'><b class='remove-me ui-table-cell-label ui-table-cell-label-top'>Wasserstand-Werte</b><b class='remove-me ui-table-cell-label'>Wasserstand W&nbsp;[NHN&nbsp;&plusmn;&nbsp;cm]</b><span itemprop='value'>-17</span></td><td class='noumbruch' ><b class='remove-me ui-table-cell-label'>Datum / Uhrzeit</b>20.12.26 11:00</td><td class='trend-0 icon imgicon'><b class='remove-me ui-table-cell-label'>Trend</b>gleich</td><td class='warn-0 '  data-text='0'><b class='remove-me ui-table-cell-label'>Warnstufe</b><span role='img' alt='' class='cssicon cssicon--circle pi_0'></span>keine</td><td class='noumbruch'><b class='remove-me ui-table-cell-label ui-table-cell-label-top'>Gemessener Gebietsniederschlag</b><b class='remove-me ui-table-cell-label'>Menge&nbsp;[mm]&nbsp;/&nbsp;Zeitraum</b>2.1 mm / 24 Std.</td><td><b class='remove-me ui-table-cell-label'>Datum&nbsp;/&nbsp;Uhrzeit</b>20.12.26 11:05</td><td class='backnieder warn-0 icon'  data-text='0'><b class='remove-me ui-table-cell-label'>Warnstufe</b><span role='img' alt='' class='cssicon cssicon--circle pi_0'></span>keine</td></tr>
+<tr><td itemscope><b class='remove-me ui-table-cell-label'>Gewässer</b><span itemprop='name'>Seeve-Kanal</span></td><td class='ganglinie popups icon imgicon left'><b class='remove-me ui-table-cell-label'>Pegel</b>
+       <button class='pegelbuttonlink p99562' 
+        data-modal='grafik-99562.html' 
+        data-modalTitle='Details zum Pegel Wagenwerkweg - 99562' 
+        id='modal_99562_lnk' 
+
+        aria-controls='modal_99562' 
+        aria-label='Öffnet ein modales Fenster mit dem Pegelverlauf' 
+        aria-describedby='tooltip-target-99562' 
+        tabindex='0' 
+        z-index='99' style='transform: scale(1);'>
+            <span class=''
+            id='tooltip-target-99562' 
+            aria-label='Pegel 99562 - keine Warnung' 
+            title='Pegel 99562 - keine Warnung - Klick für Details'>Wagenwerkweg
+            </span>
+    </button><td itemscope itemtype='http://schema.org/QuantitativeValue'><b class='remove-me ui-table-cell-label ui-table-cell-label-top'>Wasserstand-Werte</b><b class='remove-me ui-table-cell-label'>Wasserstand W&nbsp;[NHN&nbsp;&plusmn;&nbsp;cm]</b><span itemprop='value'>368</span></td><td class='noumbruch' ><b class='remove-me ui-table-cell-label'>Datum / Uhrzeit</b>20.12.26 11:00</td><td class='trend-0 icon imgicon'><b class='remove-me ui-table-cell-label'>Trend</b>gleich</td><td class='warn-0 '  data-text='0'><b class='remove-me ui-table-cell-label'>Warnstufe</b><span role='img' alt='' class='cssicon cssicon--circle pi_0'></span>keine</td><td class='noumbruch'><b class='remove-me ui-table-cell-label ui-table-cell-label-top'>Gemessener Gebietsniederschlag</b><b class='remove-me ui-table-cell-label'>Menge&nbsp;[mm]&nbsp;/&nbsp;Zeitraum</b>1.7 mm / 24 Std.</td><td><b class='remove-me ui-table-cell-label'>Datum&nbsp;/&nbsp;Uhrzeit</b>20.12.26 11:05</td><td class='backnieder warn-0 icon'  data-text='0'><b class='remove-me ui-table-cell-label'>Warnstufe</b><span role='img' alt='' class='cssicon cssicon--circle pi_0'></span>keine</td></tr>
+<tr><td itemscope><b class='remove-me ui-table-cell-label'>Gewässer</b><span itemprop='name'>Engelbach</span></td><td class='ganglinie popups icon imgicon left'><b class='remove-me ui-table-cell-label'>Pegel</b>
+       <button class='pegelbuttonlink p99605' 
+        data-modal='grafik-99605.html' 
+        data-modalTitle='Details zum Pegel Außenmühlenweg - 99605' 
+        id='modal_99605_lnk' 
+
+        aria-controls='modal_99605' 
+        aria-label='Öffnet ein modales Fenster mit dem Pegelverlauf' 
+        aria-describedby='tooltip-target-99605' 
+        tabindex='0' 
+        z-index='99' style='transform: scale(1);'>
+            <span class=''
+            id='tooltip-target-99605' 
+            aria-label='Pegel 99605 - keine Warnung' 
+            title='Pegel 99605 - keine Warnung - Klick für Details'>Außenmühlenweg
+            </span>
+    </button><td itemscope itemtype='http://schema.org/QuantitativeValue'><b class='remove-me ui-table-cell-label ui-table-cell-label-top'>Wasserstand-Werte</b><b class='remove-me ui-table-cell-label'>Wasserstand W&nbsp;[NHN&nbsp;&plusmn;&nbsp;cm]</b><span itemprop='value'>471</span></td><td class='noumbruch' ><b class='remove-me ui-table-cell-label'>Datum / Uhrzeit</b>20.12.26 11:00</td><td class='trend-0 icon imgicon'><b class='remove-me ui-table-cell-label'>Trend</b>gleich</td><td class='warn-0 '  data-text='0'><b class='remove-me ui-table-cell-label'>Warnstufe</b><span role='img' alt='' class='cssicon cssicon--circle pi_0'></span>keine</td><td class='noumbruch'><b class='remove-me ui-table-cell-label ui-table-cell-label-top'>Gemessener Gebietsniederschlag</b><b class='remove-me ui-table-cell-label'>Menge&nbsp;[mm]&nbsp;/&nbsp;Zeitraum</b>1.9 mm / 24 Std.</td><td><b class='remove-me ui-table-cell-label'>Datum&nbsp;/&nbsp;Uhrzeit</b>20.12.26 11:05</td><td class='backnieder warn-0 icon'  data-text='0'><b class='remove-me ui-table-cell-label'>Warnstufe</b><span role='img' alt='' class='cssicon cssicon--circle pi_0'></span>keine</td></tr>
+<tr><td itemscope><b class='remove-me ui-table-cell-label'>Gewässer</b><span itemprop='name'>Ammersbek</span></td><td class='ganglinie popups icon imgicon left'><b class='remove-me ui-table-cell-label'>Pegel</b>
+       <button class='pegelbuttonlink p99636' 
+        data-modal='grafik-99636.html' 
+        data-modalTitle='Details zum Pegel RHB Brügkamp - 99636' 
+        id='modal_99636_lnk' 
+
+        aria-controls='modal_99636' 
+        aria-label='Öffnet ein modales Fenster mit dem Pegelverlauf' 
+        aria-describedby='tooltip-target-99636' 
+        tabindex='0' 
+        z-index='99' style='transform: scale(1);'>
+            <span class=''
+            id='tooltip-target-99636' 
+            aria-label='Pegel 99636 - keine Warnung' 
+            title='Pegel 99636 - keine Warnung - Klick für Details'>RHB Brügkamp
+            </span>
+    </button><td itemscope itemtype='http://schema.org/QuantitativeValue'><b class='remove-me ui-table-cell-label ui-table-cell-label-top'>Wasserstand-Werte</b><b class='remove-me ui-table-cell-label'>Wasserstand W&nbsp;[NHN&nbsp;&plusmn;&nbsp;cm]</b><span itemprop='value'>2.070</span></td><td class='noumbruch' ><b class='remove-me ui-table-cell-label'>Datum / Uhrzeit</b>20.12.26 11:00</td><td class='trend-0 icon imgicon'><b class='remove-me ui-table-cell-label'>Trend</b>gleich</td><td class='warn-0 '  data-text='0'><b class='remove-me ui-table-cell-label'>Warnstufe</b><span role='img' alt='' class='cssicon cssicon--circle pi_0'></span>keine</td><td class='noumbruch'><b class='remove-me ui-table-cell-label ui-table-cell-label-top'>Gemessener Gebietsniederschlag</b><b class='remove-me ui-table-cell-label'>Menge&nbsp;[mm]&nbsp;/&nbsp;Zeitraum</b>1.7 mm / 24 Std.</td><td><b class='remove-me ui-table-cell-label'>Datum&nbsp;/&nbsp;Uhrzeit</b>20.12.26 11:05</td><td class='backnieder warn-0 icon'  data-text='0'><b class='remove-me ui-table-cell-label'>Warnstufe</b><span role='img' alt='' class='cssicon cssicon--circle pi_0'></span>keine</td></tr>
+<tr><td itemscope><b class='remove-me ui-table-cell-label'>Gewässer</b><span itemprop='name'>Stübenhofer Wettern</span></td><td class='ganglinie popups icon imgicon left'><b class='remove-me ui-table-cell-label'>Pegel</b>
+       <button class='pegelbuttonlink p99642' 
+        data-modal='grafik-99642.html' 
+        data-modalTitle='Details zum Pegel Karl-Arnold-Ring - 99642' 
+        id='modal_99642_lnk' 
+
+        aria-controls='modal_99642' 
+        aria-label='Öffnet ein modales Fenster mit dem Pegelverlauf' 
+        aria-describedby='tooltip-target-99642' 
+        tabindex='0' 
+        z-index='99' style='transform: scale(1);'>
+            <span class=''
+            id='tooltip-target-99642' 
+            aria-label='Pegel 99642 - keine Warnung' 
+            title='Pegel 99642 - keine Warnung - Klick für Details'>Karl-Arnold-Ring
+            </span>
+    </button><td itemscope itemtype='http://schema.org/QuantitativeValue'><b class='remove-me ui-table-cell-label ui-table-cell-label-top'>Wasserstand-Werte</b><b class='remove-me ui-table-cell-label'>Wasserstand W&nbsp;[NHN&nbsp;&plusmn;&nbsp;cm]</b><span itemprop='value'>-25</span></td><td class='noumbruch' ><b class='remove-me ui-table-cell-label'>Datum / Uhrzeit</b>20.12.26 11:00</td><td class='trend-0 icon imgicon'><b class='remove-me ui-table-cell-label'>Trend</b>gleich</td><td class='warn-0 '  data-text='0'><b class='remove-me ui-table-cell-label'>Warnstufe</b><span role='img' alt='' class='cssicon cssicon--circle pi_0'></span>keine</td><td class='noumbruch'><b class='remove-me ui-table-cell-label ui-table-cell-label-top'>Gemessener Gebietsniederschlag</b><b class='remove-me ui-table-cell-label'>Menge&nbsp;[mm]&nbsp;/&nbsp;Zeitraum</b>2.1 mm / 24 Std.</td><td><b class='remove-me ui-table-cell-label'>Datum&nbsp;/&nbsp;Uhrzeit</b>20.12.26 11:05</td><td class='backnieder warn-0 icon'  data-text='0'><b class='remove-me ui-table-cell-label'>Warnstufe</b><span role='img' alt='' class='cssicon cssicon--circle pi_0'></span>keine</td></tr>
+<tr><td itemscope><b class='remove-me ui-table-cell-label'>Gewässer</b><span itemprop='name'>Dove-Elbe</span></td><td class='ganglinie popups icon imgicon left'><b class='remove-me ui-table-cell-label'>Pegel</b>
+       <button class='pegelbuttonlink p99643' 
+        data-modal='grafik-99643.html' 
+        data-modalTitle='Details zum Pegel Allerm. Deich, Sportzentrum - 99643' 
+        id='modal_99643_lnk' 
+
+        aria-controls='modal_99643' 
+        aria-label='Öffnet ein modales Fenster mit dem Pegelverlauf' 
+        aria-describedby='tooltip-target-99643' 
+        tabindex='0' 
+        z-index='99' style='transform: scale(1);'>
+            <span class=''
+            id='tooltip-target-99643' 
+            aria-label='Pegel 99643 - keine Warnung' 
+            title='Pegel 99643 - keine Warnung - Klick für Details'>Allerm. Deich, Sportzentrum
+            </span>
+    </button><td itemscope itemtype='http://schema.org/QuantitativeValue'><b class='remove-me ui-table-cell-label ui-table-cell-label-top'>Wasserstand-Werte</b><b class='remove-me ui-table-cell-label'>Wasserstand W&nbsp;[NHN&nbsp;&plusmn;&nbsp;cm]</b><span itemprop='value'>88</span></td><td class='noumbruch' ><b class='remove-me ui-table-cell-label'>Datum / Uhrzeit</b>20.12.26 11:00</td><td class='trend-0 icon imgicon'><b class='remove-me ui-table-cell-label'>Trend</b>gleich</td><td class='warn-0 '  data-text='0'><b class='remove-me ui-table-cell-label'>Warnstufe</b><span role='img' alt='' class='cssicon cssicon--circle pi_0'></span>keine</td><td class='noumbruch'><b class='remove-me ui-table-cell-label ui-table-cell-label-top'>Gemessener Gebietsniederschlag</b><b class='remove-me ui-table-cell-label'>Menge&nbsp;[mm]&nbsp;/&nbsp;Zeitraum</b>2.2 mm / 24 Std.</td><td><b class='remove-me ui-table-cell-label'>Datum&nbsp;/&nbsp;Uhrzeit</b>20.12.26 11:05</td><td class='backnieder warn-0 icon'  data-text='0'><b class='remove-me ui-table-cell-label'>Warnstufe</b><span role='img' alt='' class='cssicon cssicon--circle pi_0'></span>keine</td></tr>
+<tr><td itemscope><b class='remove-me ui-table-cell-label'>Gewässer</b><span itemprop='name'>Schulenbrooksbek</span></td><td class='ganglinie popups icon imgicon left'><b class='remove-me ui-table-cell-label'>Pegel</b>
+       <button class='pegelbuttonlink p99652' 
+        data-modal='grafik-99652.html' 
+        data-modalTitle='Details zum Pegel Möllers Kamp - 99652' 
+        id='modal_99652_lnk' 
+
+        aria-controls='modal_99652' 
+        aria-label='Öffnet ein modales Fenster mit dem Pegelverlauf' 
+        aria-describedby='tooltip-target-99652' 
+        tabindex='0' 
+        z-index='99' style='transform: scale(1);'>
+            <span class=''
+            id='tooltip-target-99652' 
+            aria-label='Pegel 99652 - keine Warnung' 
+            title='Pegel 99652 - keine Warnung - Klick für Details'>Möllers Kamp
+            </span>
+    </button><td itemscope itemtype='http://schema.org/QuantitativeValue'><b class='remove-me ui-table-cell-label ui-table-cell-label-top'>Wasserstand-Werte</b><b class='remove-me ui-table-cell-label'>Wasserstand W&nbsp;[NHN&nbsp;&plusmn;&nbsp;cm]</b><span itemprop='value'>680</span></td><td class='noumbruch' ><b class='remove-me ui-table-cell-label'>Datum / Uhrzeit</b>20.12.26 06:00</td><td class='trend-0 icon imgicon'><b class='remove-me ui-table-cell-label'>Trend</b>gleich</td><td class='warn-0 '  data-text='0'><b class='remove-me ui-table-cell-label'>Warnstufe</b><span role='img' alt='' class='cssicon cssicon--circle pi_0'></span>keine</td><td class='noumbruch'><b class='remove-me ui-table-cell-label ui-table-cell-label-top'>Gemessener Gebietsniederschlag</b><b class='remove-me ui-table-cell-label'>Menge&nbsp;[mm]&nbsp;/&nbsp;Zeitraum</b>2.3 mm / 24 Std.</td><td><b class='remove-me ui-table-cell-label'>Datum&nbsp;/&nbsp;Uhrzeit</b>20.12.26 11:05</td><td class='backnieder warn-0 icon'  data-text='0'><b class='remove-me ui-table-cell-label'>Warnstufe</b><span role='img' alt='' class='cssicon cssicon--circle pi_0'></span>keine</td></tr>
+<tr><td itemscope><b class='remove-me ui-table-cell-label'>Gewässer</b><span itemprop='name'>Alte Süderelbe</span></td><td class='ganglinie popups icon imgicon left'><b class='remove-me ui-table-cell-label'>Pegel</b>
+       <button class='pegelbuttonlink p80000001' 
+        data-modal='grafik-80000001.html' 
+        data-modalTitle='Details zum Pegel Hintzenort - 80000001' 
+        id='modal_80000001_lnk' 
+
+        aria-controls='modal_80000001' 
+        aria-label='Öffnet ein modales Fenster mit dem Pegelverlauf' 
+        aria-describedby='tooltip-target-80000001' 
+        tabindex='0' 
+        z-index='99' style='transform: scale(1);'>
+            <span class=''
+            id='tooltip-target-80000001' 
+            aria-label='Pegel 80000001 - keine Warnung' 
+            title='Pegel 80000001 - keine Warnung - Klick für Details'>Hintzenort
+            </span>
+    </button><td itemscope itemtype='http://schema.org/QuantitativeValue'><b class='remove-me ui-table-cell-label ui-table-cell-label-top'>Wasserstand-Werte</b><b class='remove-me ui-table-cell-label'>Wasserstand W&nbsp;[NHN&nbsp;&plusmn;&nbsp;cm]</b><span itemprop='value'>33</span></td><td class='noumbruch' ><b class='remove-me ui-table-cell-label'>Datum / Uhrzeit</b>20.12.26 10:50</td><td class='trend-0 icon imgicon'><b class='remove-me ui-table-cell-label'>Trend</b>gleich</td><td class='warn-0 '  data-text='0'><b class='remove-me ui-table-cell-label'>Warnstufe</b><span role='img' alt='' class='cssicon cssicon--circle pi_0'></span>keine</td><td class='noumbruch'><b class='remove-me ui-table-cell-label ui-table-cell-label-top'>Gemessener Gebietsniederschlag</b><b class='remove-me ui-table-cell-label'>Menge&nbsp;[mm]&nbsp;/&nbsp;Zeitraum</b>1.9 mm / 24 Std.</td><td><b class='remove-me ui-table-cell-label'>Datum&nbsp;/&nbsp;Uhrzeit</b>20.12.26 11:05</td><td class='backnieder warn-0 icon'  data-text='0'><b class='remove-me ui-table-cell-label'>Warnstufe</b><span role='img' alt='' class='cssicon cssicon--circle pi_0'></span>keine</td></tr>
+<tr><td itemscope><b class='remove-me ui-table-cell-label'>Gewässer</b><span itemprop='name'>Este</span></td><td class='ganglinie popups icon imgicon left'><b class='remove-me ui-table-cell-label'>Pegel</b>
+       <button class='pegelbuttonlink p5950081' 
+        data-modal='grafik-5950081.html' 
+        data-modalTitle='Details zum Pegel Este Inneres Sperrwerk BP - 5950081' 
+        id='modal_5950081_lnk' 
+
+        aria-controls='modal_5950081' 
+        aria-label='Öffnet ein modales Fenster mit dem Pegelverlauf' 
+        aria-describedby='tooltip-target-5950081' 
+        tabindex='0' 
+        z-index='99' style='transform: scale(1);'>
+            <span class=''
+            id='tooltip-target-5950081' 
+            aria-label='Pegel 5950081 - keine Warnung' 
+            title='Pegel 5950081 - keine Warnung - Klick für Details'>Este Inneres Sperrwerk BP
+            </span>
+    </button><td itemscope itemtype='http://schema.org/QuantitativeValue'><b class='remove-me ui-table-cell-label ui-table-cell-label-top'>Wasserstand-Werte</b><b class='remove-me ui-table-cell-label'>Wasserstand W&nbsp;[NHN&nbsp;&plusmn;&nbsp;cm]</b><span itemprop='value'>194</span></td><td class='noumbruch' ><b class='remove-me ui-table-cell-label'>Datum / Uhrzeit</b>20.12.26 10:48</td><td class='trend-2 icon imgicon'><b class='remove-me ui-table-cell-label'>Trend</b>steigt</td><td class='warn-0 '  data-text='0'><b class='remove-me ui-table-cell-label'>Warnstufe</b><span role='img' alt='' class='cssicon cssicon--circle pi_0'></span>keine</td><td class='noumbruch'><b class='remove-me ui-table-cell-label ui-table-cell-label-top'>Gemessener Gebietsniederschlag</b><b class='remove-me ui-table-cell-label'>Menge&nbsp;[mm]&nbsp;/&nbsp;Zeitraum</b>1.9 mm / 24 Std.</td><td><b class='remove-me ui-table-cell-label'>Datum&nbsp;/&nbsp;Uhrzeit</b>20.12.26 11:05</td><td class='backnieder warn-0 icon'  data-text='0'><b class='remove-me ui-table-cell-label'>Warnstufe</b><span role='img' alt='' class='cssicon cssicon--circle pi_0'></span>keine</td></tr>
+<tr><td itemscope><b class='remove-me ui-table-cell-label'>Gewässer</b><span itemprop='name'>Este</span></td><td class='ganglinie popups icon imgicon left'><b class='remove-me ui-table-cell-label'>Pegel</b>
+       <button class='pegelbuttonlink p5950082' 
+        data-modal='grafik-5950082.html' 
+        data-modalTitle='Details zum Pegel Este Inneres Sperrwerk AP - 5950082' 
+        id='modal_5950082_lnk' 
+
+        aria-controls='modal_5950082' 
+        aria-label='Öffnet ein modales Fenster mit dem Pegelverlauf' 
+        aria-describedby='tooltip-target-5950082' 
+        tabindex='0' 
+        z-index='99' style='transform: scale(1);'>
+            <span class=''
+            id='tooltip-target-5950082' 
+            aria-label='Pegel 5950082 - keine Warnung' 
+            title='Pegel 5950082 - keine Warnung - Klick für Details'>Este Inneres Sperrwerk AP
+            </span>
+    </button><td itemscope itemtype='http://schema.org/QuantitativeValue'><b class='remove-me ui-table-cell-label ui-table-cell-label-top'>Wasserstand-Werte</b><b class='remove-me ui-table-cell-label'>Wasserstand W&nbsp;[NHN&nbsp;&plusmn;&nbsp;cm]</b><span itemprop='value'>190</span></td><td class='noumbruch' ><b class='remove-me ui-table-cell-label'>Datum / Uhrzeit</b>20.12.26 10:48</td><td class='trend-0 icon imgicon'><b class='remove-me ui-table-cell-label'>Trend</b>gleich</td><td class='warn-0 '  data-text='0'><b class='remove-me ui-table-cell-label'>Warnstufe</b><span role='img' alt='' class='cssicon cssicon--circle pi_0'></span>keine</td><td class='noumbruch'><b class='remove-me ui-table-cell-label ui-table-cell-label-top'>Gemessener Gebietsniederschlag</b><b class='remove-me ui-table-cell-label'>Menge&nbsp;[mm]&nbsp;/&nbsp;Zeitraum</b>1.9 mm / 24 Std.</td><td><b class='remove-me ui-table-cell-label'>Datum&nbsp;/&nbsp;Uhrzeit</b>20.12.26 11:05</td><td class='backnieder warn-0 icon'  data-text='0'><b class='remove-me ui-table-cell-label'>Warnstufe</b><span role='img' alt='' class='cssicon cssicon--circle pi_0'></span>keine</td></tr>
+</tbody></table>
+	   <aside class="legende legende--table legende--top" aria-label="Legende">
+	   	<h2>Warnstufe</h2>
+		<dl>
+		 <dt><span role='img' aria-label='Status grün' class='cssicon cssicon--circle pi_0' title='Status grün' ></span></dt><dd>Keine Warnstufe</dd>
+		 <dt><span role='img' aria-label='Status gelb' class='cssicon cssicon--circle pi_1' title='Status gelb' ></span></dt><dd>Mittlere Warnstufe</dd>
+		 <dt><span role='img' aria-label='Status rot' class='cssicon cssicon--circle pi_2' title='Status rot' ></span></dt><dd>Hohe Warnstufe</dd>
+		 <dt><span role='img' aria-label='Status lila' class='cssicon cssicon--circle pi_3' title='Status lila' ></span></dt><dd>Sehr hohe Warnstufe (Niederschlag)</dd>		 
+		 <dt><span role='img' aria-label='Status grau' class='cssicon cssicon--circle pi_-1' title='Status grau' ></span></dt><dd>Keine aktuellen Daten</dd>
+		</dl>
+		</aside><!-- temp_foot_table.html -->
+
+
+    <!-- modal -->
+    <!-- https://github.com/2kool2/accessible-popup -->
+<script src="js/accessible-popup.4.1.min.js"></script>    
+
+<svg role="img" style="display:none">
+  <defs>
+    <symbol viewBox="0 0 38 38" id="icon-cross">
+      <path d="M19 17.6l5.3-5.4 1.4 1.4-5.3 5.4 5.3 5.3-1.4 1.4-5.3-5.3-5.3 5.3-1.4-1.4 5.2-5.3-5.2-5.3 1.4-1.4 5.3 5.3z"/>
+    </symbol>
+    <symbol viewBox='0 0 150 130' id="icon-loading">
+      <title>Loading</title>
+      <path d='M81.5 33l30.8-32.8c0.3-0.3 0.5-0.2 0.3 0.3 -1.8 5.2-1.7 15.3-1.7 15.3 -0.1 6.8-0.8 11.7-6.6 17.9L74.8 65.1c-0.2 0.2-0.4 0-0.3-0.2 1.5-5.1 1.2-15.1 1.2-15.1C75.4 45.6 76.4 38.4 81.5 33M105.9 54.8l43.8 10.3c0.4 0.1 0.4 0.4-0.2 0.4 -5.4 1-14.1 6.1-14.1 6.1 -6 3.3-10.5 5.2-18.8 3.2l-41.9-9.9c-0.3-0.1-0.2-0.3 0-0.4 5.2-1.3 13.7-6.5 13.7-6.5C92 55.9 98.7 53.1 105.9 54.8M99.4 86.3l13 43.2c0.1 0.4-0.1 0.5-0.4 0.1 -3.6-4.2-12.4-9.2-12.4-9.2 -5.8-3.5-9.7-6.5-12.2-14.6L75 64.5c-0.1-0.3 0.2-0.4 0.3-0.2 3.7 3.9 12.5 8.6 12.5 8.6C91.5 74.8 97.3 79.2 99.4 86.3M68.7 97l-30.8 32.8c-0.3 0.3-0.5 0.2-0.3-0.3 1.8-5.2 1.7-15.3 1.7-15.3 0.1-6.8 0.8-11.7 6.6-17.9l29.5-31.4c0.2-0.2 0.4 0 0.3 0.2 -1.5 5.1-1.2 15.1-1.2 15.1C74.8 84.4 73.8 91.6 68.7 97M44.1 75.8L0.3 65.4C-0.1 65.3-0.1 65 0.5 65c5.4-1 14.1-6.1 14.1-6.1 6-3.3 10.5-5.2 18.8-3.2l41.9 9.9c0.3 0.1 0.2 0.3 0 0.4 -5.2 1.3-13.7 6.5-13.7 6.5C58.1 74.7 51.3 77.5 44.1 75.8M50.2 43.8l-13-43.2c-0.1-0.4 0.1-0.5 0.4-0.1C41.2 4.7 50 9.7 50 9.7c5.8 3.5 9.7 6.5 12.2 14.6l12.4 41.3c0.1 0.3-0.2 0.4-0.3 0.2 -3.7-3.9-12.5-8.6-12.5-8.6C58.1 55.4 52.4 50.9 50.2 43.8'/>
+    </symbol>
+  </defs>
+</svg>
+
+<!-- /temp_foot_table.html --><!-- Template allgemein temp_footer.html -->
+		
+        </div > <!-- .textcontent -->
+    </main><!-- .content -->
+	
+	<footer class="footer">
+	<nav class="navfoot"  aria-label="Zusatz-Navigation">
+    <ul class="sub-navigation">
+      <li class="first"><a href="impressum.html">Datenschutz und Impressum</a></li>
+      <li class=""><a href="barriere.html">Barrierefreiheit</a></li>
+      <li><a href="kontakt.html">Kontakt</a></li>
+     </ul> 
+     <br><br>
+    <ul class="sub-navigation">     
+
+      <li><a href="https://www.hamburg.de/bvm/" target="_blank">Behörde für Verkehr und Mobilitätswende</a></li>
+      <li><a href="https://www.hamburg.de/hochwasser/" target="_blank">Behörde für Umwelt, Klima, Energie und Agrarwirtschaft</a></li>
+      <li class="last-link"><a href="https://www.hamburg.de" target="_blank">hamburg.de</a></li>
+    </ul>
+    </nav>
+	</footer><!-- .footer -->
+</div><!-- .wrapper -->
+	<script>
+	// no-js entfernen
+	$('.no-js').removeClass('no-js');	
+	
+	var username = Cookies.get("user");
+	if (username != "" && typeof username !='undefined') {
+    console.log("user gefunden");
+		//$("#login").html( "Intern [<span class='logname'>"+ username + "</span>]");
+		$("#login").html("Intern [<span class='logname'></span>]").find(".logname").text(username); // sicherer
+		$("#main-skip-target").removeClass("logout");
+		$("#main-skip-target").addClass("login");		
+	} 
+    // ausgeloggt?
+    if( boolLogout ){
+        //document.cookie = 'user; Max-Age=-99999999'; // schon in php?!
+        Cookies.remove('user');
+        username = "";
+        $('#login').text( 'Anmelden' ); 
+		$("#main-skip-target").removeClass("login");
+		$("#main-skip-target").addClass("logout");		
+        console.log("user abgemeldet");
+    }   	
+
+	
+	</script>
+<!-- /temp_footer.html -->
+</body>
+</html>

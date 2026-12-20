@@ -1,35 +1,45 @@
 # lhpapi
+
 Python client to retrieve data provided by the 16 German federal state flood information centers jointly known as [Länderübergreifendes Hochwasser Portal (LHP)](https://www.hochwasserzentralen.de)
 
 ## Install
-```
+
+```console
 pip install lhpapi
 ```
 
 ## Usage
 
 ### Quickstart example
-Get values for the Isar in Munich
-```
-from lhpapi import HochwasserPortalAPI, LHPError
 
-try:
-    api = HochwasserPortalAPI("BY_16005701")
-    
+Get values for the Isar in Munich
+
+```python
+from lhpapi import HochwasserPortalAPI
+
+api = HochwasserPortalAPI("BY_16005701")
+
+print(f"init_done:\t{api.init_done}")
+print(f"data_valid:\t{api.data_valid}")
+
+if api.init_done:
     print(f"ident:\t\t{api.ident}")
     print(f"name:\t\t{api.name}")
     print(f"url:\t\t{api.url}")
     print(f"hint:\t\t{api.hint}")
+
+if api.data_valid:
     print(f"level:\t\t{api.level} cm")
     print(f"stage:\t\t{api.stage}")
     print(f"flow:\t\t{api.flow} m³/s")
     print(f"last_update:\t{api.last_update}")
-except LHPError as err:
-    print("Something went wrong!")
 ```
 
 Result
-```
+
+```text
+init_done:      True
+data_valid:     True
 ident:          BY_16005701
 name:           München / Isar
 url:            https://www.hnd.bayern.de/pegel/isar/muenchen-16005701
@@ -41,48 +51,86 @@ last_update:    2024-03-01 21:15:00+00:00
 ```
 
 ### Detailed description
-**Methods:**
-- **`__init__(ident: str)`**  
-  Create a new LHP API class instance
-  
-  The `ident` must be one of the stream gauges (`Pegel`) listed in [pegel.md](https://github.com/stephan192/lhpapi/blob/master/docs/pegel.md). Some stream gauges are listed twice or even more often in [pegel.md](https://github.com/stephan192/lhpapi/blob/master/docs/pegel.md), because they are listed on more than one state portal. Select the one of your choice.
-  
-  Method `update()` is automatically called at the end of a successfull init.
 
-- **`update()`**  
-  Update data by querying the LHP servers and parsing the result
-  
-  Function should be called regularly, e.g. every 15minutes, to update the data stored in the class attributes.
+**Methods:**
+
+- **`__init__(ident: str)`**
+
+  Creates a new LHP API instance and initializes the selected stream gauge.
+
+  The `ident` must be one of the stream gauges (`Pegel`) listed in [pegel.md](https://github.com/stephan192/lhpapi/blob/master/docs/pegel.md). Some stream gauges are listed twice or more often in [pegel.md](https://github.com/stephan192/lhpapi/blob/master/docs/pegel.md), because they are listed on more than one state portal. Select the one of your choice.
+
+  Initialization errors do not raise an exception. Use `init_done` to check whether initialization succeeded. If initialization succeeds, `update()` is called automatically.
+
+  An identifier that is too short, malformed, or belongs to an unsupported federal state is considered invalid. In this case, no further initialization attempts are made and `init_done` remains `False`. Identifiers can be checked and retried explicitly only for network or temporary fetch errors; `update()` will not retry permanently invalid identifiers.
+
+- **`update()`**
+
+  Updates the dynamic data by querying the relevant LHP server and parsing the result.
+
+  If initialization has not succeeded and an identifier is available, `update()` retries initialization. Call `update()` regularly, for example every 15 minutes, to refresh the data stored in the class attributes.
 
 **Attributes (read only):**
-- **`ident : str`**  
+
+- **`init_done : bool`**
+
+  Indicates whether initialization succeeded.
+
+- **`ident : str | None`**
+
   The identifier of the selected stream gauge
 
-- **`name : str`**  
+- **`name : str | None`**
+
   The name of the selected stream gauge
 
-- **`url : str`**  
+- **`url : str | None`**
+
   An URL pointing to additional information about the selected stream gauge
 
-- **`hint : str`**  
-  A hint reported for the the selected stream gauge
+- **`hint : str | None`**
 
-- **`level : float`**  
+  A hint reported for the selected stream gauge
+
+- **`data_valid : bool`**
+
+  Indicates whether the last data update succeeded. It is `False` before a successful update.
+
+- **`level : float | None`**
+
   The actual water level (in German *Pegelstand* or colloquially *Wasserstand*). A value in centimetres, starting from 0 cm = *Pegelnullpunktshöhe*.
-  
-- **`stage : int`**  
+
+- **`stage : int | None`**
+
   The actual warning stage (in German depending on ferderal state e.g. *Meldestufe* in Bavaria, *Alarmstufe* in Brandenburg). A number between 0 (=no flood) and 4 (= very large flood).
 
-- **`flow : float`**  
+- **`flow : float | None`**
+
   The actual flow rate (in German *Abfluss* or *Durchfluss*). A value in m³/s.
 
-- **`last_update : datetime`**  
+- **`last_update : datetime | None`**
+
   A datetime object representing the last update
 
+### All stations
+
+Use `get_all_stations()` to retrieve the available station identifiers and names:
+
+```python
+from lhpapi import get_all_stations
+
+stations = get_all_stations()
+if stations is not None:
+    print(stations)
+```
+
+The function returns `None` if the station list cannot be fetched or the received
+data is not a dictionary.
 
 ### List of supported values
-* :heavy_check_mark: Value mostly available. Check individual state portal because not all stream gauges report all values, values not avaiable are reported as `None`.
-* :x: Value generally yet not available.
+
+- :heavy_check_mark: Value mostly available. Check individual state portal because not all stream gauges report all values, values not avaiable are reported as `None`.
+- :x: Value generally yet not available.
 
 | Prefix | State                  | Level              | Stage              | Flow               | Portal |
 |--------|------------------------|--------------------|--------------------|--------------------|--------|

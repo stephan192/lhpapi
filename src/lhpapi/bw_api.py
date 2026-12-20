@@ -7,7 +7,7 @@ from json import loads
 
 from .api_utils import (
     DynamicData,
-    LHPError,
+    FetchError,
     StaticData,
     calc_stage,
     convert_to_datetime,
@@ -50,11 +50,17 @@ def init_BW(ident: str) -> StaticData:  # pylint: disable=invalid-name
                 if (stage_level is not None) and (stage_level > 0.0):
                     stage_levels[3] = stage_level
                 return StaticData(
-                    ident=ident, name=name, url=url, stage_levels=stage_levels
+                    ident=ident,
+                    name=name,
+                    url=url,
+                    stage_levels=stage_levels,
+                    init_done=True,
                 )
+        return StaticData()
+    except FetchError:
         return StaticData(ident=ident)
-    except Exception as err:
-        raise LHPError(err, "bw_api.py: init_BW()") from err
+    except Exception:  # pylint: disable=broad-exception-caught
+        return StaticData()
 
 
 def calc_last_update(time_str: str) -> datetime:
@@ -74,10 +80,6 @@ def update_BW(static_data: StaticData) -> DynamicData:  # pylint: disable=invali
         page = fetch_text("https://www.hvz.baden-wuerttemberg.de/js/hvz_peg_stmn.js")
         lines = page.split("\r\n")[6:-4]
         # Parse data
-        level = None
-        stage = None
-        flow = None
-        last_update = None
         for line in lines:
             # Building a valid json string
             content = line[line.find("[") : (line.find("]") + 1)]
@@ -85,6 +87,10 @@ def update_BW(static_data: StaticData) -> DynamicData:  # pylint: disable=invali
             content = '{ "data":' + content + "}"
             data = loads(content)["data"]
             if data[0] == static_data.ident[3:]:
+                level = None
+                stage = None
+                flow = None
+                last_update = None
                 if data[5] == "cm":
                     level = convert_to_float(data[4])
                     stage = calc_stage(level, static_data.stage_levels)
@@ -93,7 +99,13 @@ def update_BW(static_data: StaticData) -> DynamicData:  # pylint: disable=invali
                     flow = convert_to_float(data[7])
                     if last_update is None:
                         last_update = calc_last_update(data[9])
-                break
-        return DynamicData(level=level, stage=stage, flow=flow, last_update=last_update)
-    except Exception as err:
-        raise LHPError(err, "bw_api.py: update_BW()") from err
+                return DynamicData(
+                    level=level,
+                    stage=stage,
+                    flow=flow,
+                    last_update=last_update,
+                    data_valid=True,
+                )
+        return DynamicData()
+    except Exception:  # pylint: disable=broad-exception-caught
+        return DynamicData()

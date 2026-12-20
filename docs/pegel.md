@@ -13,8 +13,8 @@
 | BB_0495701 | Mühlhof / Strom |
 | BB_0496600 | Gollmitz / Strom |
 | BB_0496800 | Boitzenburg / Strom |
-| BB_0496802 | Boitzenburg, Wehr Küchenteich OP / Strom |
-| BB_0496803 | Boitzenburg, Wehr Küchenteich UP / Strom |
+| BB_0496802 | Boitzenburg, Wehr Küchenteich OP / Strom |
+| BB_0496803 | Boitzenburg, Wehr Küchenteich UP / Strom |
 | BB_0496900 | Funkenhagen / Strom |
 | BB_0498301 | Hardenbeck, Wehr UP / Hausseebruchgraben |
 | BB_0499700 | Suckow / Stierngraben |

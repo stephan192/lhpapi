@@ -4,7 +4,7 @@ from __future__ import annotations
 
 from .api_utils import (
     DynamicData,
-    LHPError,
+    FetchError,
     StaticData,
     convert_to_datetime,
     convert_to_float,
@@ -44,10 +44,13 @@ def init_NI(ident: str) -> StaticData:  # pylint: disable=invalid-name
                     internal_url=internal_url,
                     url=url,
                     hint=hint,
+                    init_done=True,
                 )
+        return StaticData()
+    except FetchError:
         return StaticData(ident=ident)
-    except Exception as err:
-        raise LHPError(err, "ni_api.py: init_NI()") from err
+    except Exception:  # pylint: disable=broad-exception-caught
+        return StaticData()
 
 
 def update_NI(static_data: StaticData) -> DynamicData:  # pylint: disable=invalid-name
@@ -99,6 +102,14 @@ def update_NI(static_data: StaticData) -> DynamicData:  # pylint: disable=invali
                 )
             except (IndexError, KeyError):
                 last_update = None
-        return DynamicData(level=level, stage=stage, flow=flow, last_update=last_update)
-    except Exception as err:
-        raise LHPError(err, "ni_api.py: update_NI()") from err
+        if last_update is not None:
+            return DynamicData(
+                level=level,
+                stage=stage,
+                flow=flow,
+                last_update=last_update,
+                data_valid=True,
+            )
+        return DynamicData()
+    except Exception:  # pylint: disable=broad-exception-caught
+        return DynamicData()

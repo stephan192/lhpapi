@@ -13,17 +13,6 @@ from requests import get
 from requests.exceptions import RequestException
 
 
-class LHPError(Exception):
-    """Exception occurred while running."""
-
-    def __init__(self, exception: Exception | str, location: str) -> None:
-        """Init the error."""
-        if isinstance(exception, str):
-            super().__init__(f"{location}: {exception}")
-        else:
-            super().__init__(f"{location}: {exception.__class__.__name__}: {exception}")
-
-
 class FetchError(Exception):
     """ "Exception occurred while fetching data via requests."""
 
@@ -32,22 +21,24 @@ class FetchError(Exception):
 class StaticData:
     """Class containing the static data."""
 
-    ident: str
-    name: str = None
-    internal_url: str = None
-    url: str = None
-    hint: str = None
-    stage_levels: list[float] = None
+    init_done: bool = False
+    ident: str | None = None
+    name: str | None = None
+    internal_url: str | None = None
+    url: str | None = None
+    hint: str | None = None
+    stage_levels: list[float] | None = None
 
 
 @dataclass
 class DynamicData:
     """Class containing the dynamic data."""
 
-    level: float = None
-    stage: int = None
-    flow: float = None
-    last_update: datetime = None
+    data_valid: bool = False
+    level: float | None = None
+    stage: int | None = None
+    flow: float | None = None
+    last_update: datetime | None = None
 
 
 def fetch_json(url: str, timeout: float = 10.0) -> Any:

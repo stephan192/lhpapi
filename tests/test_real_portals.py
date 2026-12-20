@@ -1,10 +1,12 @@
-"""Tests for the lhpapi."""
+"""Integration tests against the real provider portals."""
 
 from datetime import datetime
 
 import pytest
 
 from lhpapi import HochwasserPortalAPI
+
+pytestmark = pytest.mark.live
 
 MIN_STAGE = 0
 MAX_STAGE = 4
