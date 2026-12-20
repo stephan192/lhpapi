@@ -1,0 +1,151 @@
+"""Tests for initialization and update state handling."""
+
+from datetime import UTC, datetime
+
+import pytest
+
+import lhpapi
+from lhpapi.api_utils import DynamicData, FetchError, StaticData
+
+
+@pytest.mark.parametrize("ident", ["X", "XX_invalid", "BY_invalid", None])
+def test_invalid_identifiers_create_inactive_api(monkeypatch, ident):
+    """Invalid identifiers should produce an API with inactive initialization."""
+    monkeypatch.setattr(
+        lhpapi,
+        "update_lhp_data",
+        lambda static_data: pytest.fail("update must not run for invalid identifiers"),
+    )
+
+    api = lhpapi.HochwasserPortalAPI(ident)
+
+    assert api.init_done is False
+    assert api.data_valid is False
+    assert api.ident is None
+    assert api.name is None
+    assert api.url is None
+    assert api.hint is None
+    assert api.level is None
+    assert api.stage is None
+    assert api.flow is None
+    assert api.last_update is None
+
+
+def test_network_error_during_init_is_retried_by_update(monkeypatch):
+    """A temporary fetch error should leave the identifier available for retry."""
+    ident = "BY_16005701"
+    init_calls = []
+
+    def init_lhp_data(provided_ident):
+        init_calls.append(provided_ident)
+        if len(init_calls) == 1:
+            return StaticData(ident=provided_ident)
+        return StaticData(
+            ident=provided_ident,
+            name="München / Isar",
+            url="https://example.org/isar",
+            init_done=True,
+        )
+
+    monkeypatch.setattr(lhpapi, "init_lhp_data", init_lhp_data)
+    monkeypatch.setattr(
+        lhpapi,
+        "update_lhp_data",
+        lambda static_data: DynamicData(
+            level=123.0,
+            stage=1,
+            flow=45.6,
+            last_update=datetime(2026, 12, 20, 8, 0, tzinfo=UTC),
+            data_valid=True,
+        ),
+    )
+
+    api = lhpapi.HochwasserPortalAPI(ident)
+
+    assert api.init_done is False
+    assert api.data_valid is False
+    assert api.ident == ident
+    assert api.name is None
+    assert api.url is None
+    assert api.hint is None
+    assert api.level is None
+    assert api.stage is None
+    assert api.flow is None
+    assert api.last_update is None
+
+    api.update()
+
+    assert init_calls == [ident, ident]
+    assert api.init_done is True
+    assert api.data_valid is True
+    assert api.ident == ident
+    assert api.name == "München / Isar"
+    assert api.url == "https://example.org/isar"
+    assert api.hint is None
+    assert api.level == 123.0
+    assert api.stage == 1
+    assert api.flow == 45.6
+    assert api.last_update == datetime(2026, 12, 20, 8, 0, tzinfo=UTC)
+
+
+def test_failed_update_marks_dynamic_data_invalid(monkeypatch):
+    """A failed dynamic update should clear stale values and set data_valid False."""
+    ident = "BY_16005701"
+
+    monkeypatch.setattr(
+        lhpapi,
+        "init_lhp_data",
+        lambda provided_ident: StaticData(
+            ident=provided_ident,
+            name="München / Isar",
+            init_done=True,
+        ),
+    )
+    monkeypatch.setattr(lhpapi, "update_lhp_data", lambda static_data: DynamicData())
+
+    api = lhpapi.HochwasserPortalAPI(ident)
+
+    assert api.init_done is True
+    assert api.ident == ident
+    assert api.name == "München / Isar"
+    assert api.url is None
+    assert api.hint is None
+    assert api.data_valid is False
+    assert api.level is None
+    assert api.stage is None
+    assert api.flow is None
+    assert api.last_update is None
+
+
+@pytest.mark.parametrize(
+    ("fetch_result", "expected"),
+    [
+        (
+            {
+                "BY_16005701": "München / Isar",
+                "RP_25900700": "Koblenz / Rhein",
+            },
+            {
+                "BY_16005701": "München / Isar",
+                "RP_25900700": "Koblenz / Rhein",
+            },
+        ),
+        ("invalid content", None),
+    ],
+)
+def test_get_all_stations_validates_response(monkeypatch, fetch_result, expected):
+    """get_all_stations should return only dictionaries and otherwise None."""
+    monkeypatch.setattr(lhpapi, "fetch_json", lambda url: fetch_result)
+
+    assert lhpapi.get_all_stations() == expected
+
+
+def test_get_all_stations_returns_none_on_fetch_error(monkeypatch):
+    """A station-list fetch failure should return None rather than raise."""
+
+    def fail_fetch(url):
+        raise FetchError("station list unavailable")
+
+    monkeypatch.setattr(lhpapi, "fetch_json", fail_fetch)
+
+    assert lhpapi.get_all_stations() is None

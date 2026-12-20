@@ -1,4 +1,4 @@
-"""Tests for the lhpapi."""
+"""Integration tests against the real provider portals."""
 
 from datetime import datetime
 
