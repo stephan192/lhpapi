@@ -13,8 +13,8 @@
 | BB_0495701 | Mühlhof / Strom |
 | BB_0496600 | Gollmitz / Strom |
 | BB_0496800 | Boitzenburg / Strom |
-| BB_0496802 | Boitzenburg, Wehr Küchenteich OP / Strom |
-| BB_0496803 | Boitzenburg, Wehr Küchenteich UP / Strom |
+| BB_0496802 | Boitzenburg, Wehr Küchenteich OP / Strom |
+| BB_0496803 | Boitzenburg, Wehr Küchenteich UP / Strom |
 | BB_0496900 | Funkenhagen / Strom |
 | BB_0498301 | Hardenbeck, Wehr UP / Hausseebruchgraben |
 | BB_0499700 | Suckow / Stierngraben |
@@ -1345,6 +1345,7 @@
 | BY_18666001 | Brodhausen / Sur |
 | BY_18668007 | Hammer / Oberteisendorfer Ache |
 | BY_18669000 | Thundorf / Kleine Sur |
+| BY_18673955 | Seethal / Abtsdorfer See |
 | BY_18682507 | Buchwinkel / Waginger See |
 | BY_18683000 | Unverzug / Götzinger Achen |
 | BY_18687001 | Waging / Höllenbach |
@@ -2134,6 +2135,7 @@
 | MV_596090 | Plau UP / Müritz-Elde-Wasserstrasse |
 | MV_59618.0 | Kronskamp / Müritz-Elde-Wasserstraße |
 | MV_59619.5 | Neustadt-Glewe / Neustädter See |
+| MV_596200 | Malchow Wehr OP / Müritz-Elde-Wasserstrasse |
 | MV_596250 | Lewitz OP / Müritz-Elde-Wasserstrasse |
 | MV_596330 | Grabow OP / Müritz-Elde-Wasserstrasse |
 | MV_596370 | Eldena OP / Müritz-Elde-Wasserstrasse |
@@ -2332,9 +2334,9 @@
 | NW_2727890000100 | Niederpleis / Pleisbach |
 | NW_2728189000100 | Derschlag / Dörspe |
 | NW_2728219000100 | Oberagger / Steinagger |
-| NW_2728313000100 | Rebbelroth (Agger Verband) / Agger |
+| NW_2728313000100 | Rebbelroth / Agger |
 | NW_2728510000200 | Ruenderoth (Agger Verband) / Agger |
-| NW_2728759000100 | Overath (Agger Verband) / Agger |
+| NW_2728759000100 | Overath / Agger |
 | NW_2728845300100 | Perke (Agger Verband) / Wiehl |
 | NW_2728849000100 | Hommerich / Kürtener Sülz |
 | NW_2728851100100 | Welzen / Sülz |
@@ -3125,7 +3127,6 @@
 | SN_10000800 | Kleinzschepa / Lossa |
 | SN_10000820 | Herzogswalde 2 / Triebisch |
 | SN_10000900 | Jugel / Pechöfener Bach (Smolny potok) |
-| SN_10000940 | Niederau / Niederauer Dorfbach |
 | SN_10000960 | Neusalza-Spremberg / Spree |
 | SN_10001040 | Großbardau / Schnellbach |
 | SN_10001060 | Glasten / Parthe |

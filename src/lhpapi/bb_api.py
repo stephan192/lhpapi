@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+import re
 from html import unescape
 
 from .api_utils import (
@@ -15,55 +16,46 @@ from .api_utils import (
 )
 
 
-def substract_ascii_offset(num: int) -> int:
-    """Substract ASCII offset."""
-    if 47 < num < 58:
-        return num - 48
-    if 64 < num < 71:
-        return num - 55
-    return num
-
-
 def fix_bb_encoding(string_in: str) -> str:
     """Fix utf-8 encoding for BB."""
-    replace = False
-    cnt = 0
+    escape_pattern = re.compile(r"\\u([0-9a-fA-F]{4})")
     string_out = ""
-    for char in string_in:
-        num = ord(char)
-        # Find '\'
-        if num == 92:
-            replace = True
-            cnt = 0
+    position = 0
+
+    while position < len(string_in):
+        match = escape_pattern.match(string_in, position)
+        if match is None:
+            string_out += string_in[position]
+            position += 1
             continue
-        if replace:
-            if cnt == 0:
-                # Find '\u'
-                if num == 117:
-                    cnt += 1
-                else:
-                    string_out = string_out + chr(92)
-                    string_out = string_out + chr(num)
-                    replace = False
+
+        codepoint = int(match.group(1), 16)
+        if 0xD800 <= codepoint <= 0xDBFF:
+            next_match = escape_pattern.match(string_in, match.end())
+            if next_match is not None:
+                low_codepoint = int(next_match.group(1), 16)
+                if 0xDC00 <= low_codepoint <= 0xDFFF:
+                    combined = (
+                        0x10000
+                        + ((codepoint - 0xD800) << 10)
+                        + (low_codepoint - 0xDC00)
+                    )
+                    string_out += chr(combined)
+                    position = next_match.end()
                     continue
-            else:
-                num = substract_ascii_offset(num)
-                if cnt == 1:
-                    new_num = num * 4096
-                    cnt += 1
-                elif cnt == 2:
-                    new_num = new_num + (num * 256)
-                    cnt += 1
-                elif cnt == 3:
-                    new_num = new_num + (num * 16)
-                    cnt += 1
-                elif cnt == 4:
-                    new_num = new_num + num
-                    string_out = string_out + chr(new_num)
-                    replace = False
+
+        if 0xD800 <= codepoint <= 0xDFFF:
+            string_out += match.group(0)
         else:
-            string_out = string_out + chr(num)
-    return unescape(string_out)
+            string_out += chr(codepoint)
+        position = match.end()
+
+    string_out = unescape(string_out)
+    return "".join(
+        char
+        for char in string_out
+        if ord(char) >= 0x20 and not 0x7F <= ord(char) <= 0x9F
+    )
 
 
 def init_BB(ident: str) -> StaticData:  # pylint: disable=invalid-name
