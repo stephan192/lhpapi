@@ -39,6 +39,43 @@
                 "panel": "dedicated",
                 "clear": true
             }
+        },
+        {
+            "label": "Test: Pytest Live",
+            "type": "process",
+            "command": "python",
+            "args": [
+                "-m",
+                "pytest",
+                "--live"
+            ],
+            "options": {
+                "cwd": "${workspaceFolder}"
+            },
+            "problemMatcher": [],
+            "presentation": {
+                "reveal": "always",
+                "panel": "dedicated",
+                "clear": true
+            }
+        },
+        {
+            "label": "Test: Update snapshots",
+            "type": "process",
+            "command": "python",
+            "args": [
+                "-m",
+                "tests.update_snapshots"
+            ],
+            "options": {
+                "cwd": "${workspaceFolder}"
+            },
+            "problemMatcher": [],
+            "presentation": {
+                "reveal": "always",
+                "panel": "dedicated",
+                "clear": true
+            }
         }
     ]
 }

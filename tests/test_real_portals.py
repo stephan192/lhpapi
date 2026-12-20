@@ -6,6 +6,8 @@ import pytest
 
 from lhpapi import HochwasserPortalAPI
 
+pytestmark = pytest.mark.live
+
 MIN_STAGE = 0
 MAX_STAGE = 4
 

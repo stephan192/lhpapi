@@ -51,3 +51,6 @@ pythonpath = "src"
 addopts = [
     "--import-mode=importlib",
 ]
+markers = [
+    "live: tests that query real provider portals (opt-in)",
+]

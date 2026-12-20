@@ -1,0 +1,7815 @@
+{
+  "type" : "FeatureCollection",
+  "features" : [ {
+    "type" : "Feature",
+    "geometry" : {"type":"Point","coordinates":[7.1503,49.0532]},
+    "properties" : {
+      "locationId" : "P.DREAL.1464130",
+      "locationName" : "Pegel Wittringen",
+      "shortName" : "Pegel Wittringen",
+      "lat" : "49.05317484237883",
+      "lon" : "7.150277559448128",
+      "z" : "200.68",
+      "attributes" : [ {
+        "name" : "Betreiber",
+        "type" : "text",
+        "id" : "Betreiber",
+        "value" : "Dreal Grand-Est"
+      }, {
+        "name" : "Warnung_Datenausfall",
+        "type" : "text",
+        "id" : "Warnung_Datenausfall",
+        "value" : "Nein"
+      }, {
+        "name" : "Typ",
+        "type" : "text",
+        "id" : "Typ",
+        "value" : "Vorhersage"
+      }, {
+        "name" : "Gewaesser",
+        "type" : "text",
+        "id" : "Gewaesser",
+        "value" : "Saar"
+      }, {
+        "name" : "Warnpegel",
+        "type" : "text",
+        "id" : "Warnpegel",
+        "value" : "Nein"
+      }, {
+        "name" : "Wassertemperatur",
+        "type" : "text",
+        "id" : "Wassertemperatur",
+        "value" : "Nein"
+      }, {
+        "name" : "Darstellung_Wasserstand",
+        "type" : "text",
+        "id" : "Darstellung_Wasserstand",
+        "value" : "Wasserstand 1"
+      }, {
+        "name" : "Amtlich",
+        "type" : "text",
+        "id" : "Amtlich",
+        "value" : "Ja"
+      }, {
+        "name" : "ChangeFactor.W",
+        "type" : "number",
+        "id" : "ChangeFactor.W",
+        "value" : "3.0"
+      } ]
+    }
+  }, {
+    "type" : "Feature",
+    "geometry" : {"type":"Point","coordinates":[7.0762,49.5076]},
+    "properties" : {
+      "locationId" : "P.LUA.1011120",
+      "locationName" : "Pegel Oberthal",
+      "shortName" : "Pegel Oberthal",
+      "lat" : "49.50755347600784",
+      "lon" : "7.076216426515533",
+      "z" : "309.79",
+      "attributes" : [ {
+        "name" : "Betreiber",
+        "type" : "text",
+        "id" : "Betreiber",
+        "value" : "LUA"
+      }, {
+        "name" : "Warnung_Datenausfall",
+        "type" : "text",
+        "id" : "Warnung_Datenausfall",
+        "value" : "Nein"
+      }, {
+        "name" : "Typ",
+        "type" : "text",
+        "id" : "Typ",
+        "value" : "Gewässerkundlich"
+      }, {
+        "name" : "Gewaesser",
+        "type" : "text",
+        "id" : "Gewaesser",
+        "value" : "Blies"
+      }, {
+        "name" : "MNQ",
+        "type" : "number",
+        "id" : "MNQ",
+        "value" : "0.042"
+      }, {
+        "name" : "MQ",
+        "type" : "number",
+        "id" : "MQ",
+        "value" : "0.315"
+      }, {
+        "name" : "MHQ",
+        "type" : "number",
+        "id" : "MHQ",
+        "value" : "3.96"
+      }, {
+        "name" : "HQ2",
+        "type" : "number",
+        "id" : "HQ2",
+        "value" : "4.13"
+      }, {
+        "name" : "HQ5",
+        "type" : "number",
+        "id" : "HQ5",
+        "value" : "5.392"
+      }, {
+        "name" : "HQ10",
+        "type" : "number",
+        "id" : "HQ10",
+        "value" : "6.303"
+      }, {
+        "name" : "HQ20",
+        "type" : "number",
+        "id" : "HQ20",
+        "value" : "7.138"
+      }, {
+        "name" : "HQ50",
+        "type" : "number",
+        "id" : "HQ50",
+        "value" : "8.243"
+      }, {
+        "name" : "HQ100",
+        "type" : "number",
+        "id" : "HQ100",
+        "value" : "9.035"
+      }, {
+        "name" : "MNW",
+        "type" : "number",
+        "id" : "MNW",
+        "value" : "11.0"
+      }, {
+        "name" : "MW",
+        "type" : "number",
+        "id" : "MW",
+        "value" : "26.0"
+      }, {
+        "name" : "MHW",
+        "type" : "number",
+        "id" : "MHW",
+        "value" : "102.0"
+      }, {
+        "name" : "HW2",
+        "type" : "number",
+        "id" : "HW2",
+        "value" : "105.0"
+      }, {
+        "name" : "HW5",
+        "type" : "number",
+        "id" : "HW5",
+        "value" : "129.0"
+      }, {
+        "name" : "HW10",
+        "type" : "number",
+        "id" : "HW10",
+        "value" : "147.0"
+      }, {
+        "name" : "HW20",
+        "type" : "number",
+        "id" : "HW20",
+        "value" : "162.0"
+      }, {
+        "name" : "HW50",
+        "type" : "number",
+        "id" : "HW50",
+        "value" : "178.0"
+      }, {
+        "name" : "HW100",
+        "type" : "number",
+        "id" : "HW100",
+        "value" : "185.0"
+      }, {
+        "name" : "Warnpegel",
+        "type" : "text",
+        "id" : "Warnpegel",
+        "value" : "Nein"
+      }, {
+        "name" : "Wassertemperatur",
+        "type" : "text",
+        "id" : "Wassertemperatur",
+        "value" : "Nein"
+      }, {
+        "name" : "Darstellung_Wasserstand",
+        "type" : "text",
+        "id" : "Darstellung_Wasserstand",
+        "value" : "Wasserstand 1"
+      }, {
+        "name" : "Amtlich",
+        "type" : "text",
+        "id" : "Amtlich",
+        "value" : "Ja"
+      }, {
+        "name" : "ChangeFactor.W",
+        "type" : "number",
+        "id" : "ChangeFactor.W",
+        "value" : "3.0"
+      } ]
+    }
+  }, {
+    "type" : "Feature",
+    "geometry" : {"type":"Point","coordinates":[7.1143,49.4975]},
+    "properties" : {
+      "locationId" : "P.LUA.1012120",
+      "locationName" : "Pegel Bliesen",
+      "shortName" : "Pegel Bliesen",
+      "lat" : "49.49754857291612",
+      "lon" : "7.1143409878921995",
+      "z" : "291.49",
+      "attributes" : [ {
+        "name" : "Betreiber",
+        "type" : "text",
+        "id" : "Betreiber",
+        "value" : "LUA"
+      }, {
+        "name" : "Warnung_Datenausfall",
+        "type" : "text",
+        "id" : "Warnung_Datenausfall",
+        "value" : "Nein"
+      }, {
+        "name" : "Typ",
+        "type" : "text",
+        "id" : "Typ",
+        "value" : "Überwachung"
+      }, {
+        "name" : "Gewaesser",
+        "type" : "text",
+        "id" : "Gewaesser",
+        "value" : "Blies"
+      }, {
+        "name" : "Warnpegel",
+        "type" : "text",
+        "id" : "Warnpegel",
+        "value" : "Nein"
+      }, {
+        "name" : "Wassertemperatur",
+        "type" : "text",
+        "id" : "Wassertemperatur",
+        "value" : "Nein"
+      }, {
+        "name" : "Darstellung_Wasserstand",
+        "type" : "text",
+        "id" : "Darstellung_Wasserstand",
+        "value" : "Wasserstand 1"
+      }, {
+        "name" : "Amtlich",
+        "type" : "text",
+        "id" : "Amtlich",
+        "value" : "Ja"
+      }, {
+        "name" : "ChangeFactor.W",
+        "type" : "number",
+        "id" : "ChangeFactor.W",
+        "value" : "3.0"
+      } ]
+    }
+  }, {
+    "type" : "Feature",
+    "geometry" : {"type":"Point","coordinates":[7.1627,49.4756]},
+    "properties" : {
+      "locationId" : "P.LUA.1013120",
+      "locationName" : "Pegel Alsfassen",
+      "shortName" : "Pegel Alsfassen",
+      "lat" : "49.47561314415224",
+      "lon" : "7.162700292506741",
+      "z" : "275.21",
+      "attributes" : [ {
+        "name" : "Betreiber",
+        "type" : "text",
+        "id" : "Betreiber",
+        "value" : "LUA"
+      }, {
+        "name" : "Warnung_Datenausfall",
+        "type" : "text",
+        "id" : "Warnung_Datenausfall",
+        "value" : "Ja"
+      }, {
+        "name" : "Typ",
+        "type" : "text",
+        "id" : "Typ",
+        "value" : "Vorhersage"
+      }, {
+        "name" : "Gewaesser",
+        "type" : "text",
+        "id" : "Gewaesser",
+        "value" : "Blies"
+      }, {
+        "name" : "MNQ",
+        "type" : "number",
+        "id" : "MNQ",
+        "value" : "0.081"
+      }, {
+        "name" : "MQ",
+        "type" : "number",
+        "id" : "MQ",
+        "value" : "0.696"
+      }, {
+        "name" : "MHQ",
+        "type" : "number",
+        "id" : "MHQ",
+        "value" : "12.8"
+      }, {
+        "name" : "HQ2",
+        "type" : "number",
+        "id" : "HQ2",
+        "value" : "14.0"
+      }, {
+        "name" : "HQ5",
+        "type" : "number",
+        "id" : "HQ5",
+        "value" : "20.0"
+      }, {
+        "name" : "HQ10",
+        "type" : "number",
+        "id" : "HQ10",
+        "value" : "25.0"
+      }, {
+        "name" : "HQ20",
+        "type" : "number",
+        "id" : "HQ20",
+        "value" : "29.0"
+      }, {
+        "name" : "HQ50",
+        "type" : "number",
+        "id" : "HQ50",
+        "value" : "35.0"
+      }, {
+        "name" : "HQ100",
+        "type" : "number",
+        "id" : "HQ100",
+        "value" : "39.0"
+      }, {
+        "name" : "MNW",
+        "type" : "number",
+        "id" : "MNW",
+        "value" : "14.0"
+      }, {
+        "name" : "MW",
+        "type" : "number",
+        "id" : "MW",
+        "value" : "34.0"
+      }, {
+        "name" : "MHW",
+        "type" : "number",
+        "id" : "MHW",
+        "value" : "120.0"
+      }, {
+        "name" : "HW2",
+        "type" : "number",
+        "id" : "HW2",
+        "value" : "122.0"
+      }, {
+        "name" : "HW5",
+        "type" : "number",
+        "id" : "HW5",
+        "value" : "128.0"
+      }, {
+        "name" : "HW10",
+        "type" : "number",
+        "id" : "HW10",
+        "value" : "134.0"
+      }, {
+        "name" : "HW20",
+        "type" : "number",
+        "id" : "HW20",
+        "value" : "138.0"
+      }, {
+        "name" : "HW50",
+        "type" : "number",
+        "id" : "HW50",
+        "value" : "144.0"
+      }, {
+        "name" : "HW100",
+        "type" : "number",
+        "id" : "HW100",
+        "value" : "148.0"
+      }, {
+        "name" : "HW_MH_1",
+        "type" : "number",
+        "id" : "HW_MH_1",
+        "value" : "80.0"
+      }, {
+        "name" : "HW_MH_2",
+        "type" : "number",
+        "id" : "HW_MH_2",
+        "value" : "110.0"
+      }, {
+        "name" : "HW_MH_3",
+        "type" : "number",
+        "id" : "HW_MH_3",
+        "value" : "125.0"
+      }, {
+        "name" : "HW_MH_4",
+        "type" : "number",
+        "id" : "HW_MH_4",
+        "value" : "140.0"
+      }, {
+        "name" : "Warnpegel",
+        "type" : "text",
+        "id" : "Warnpegel",
+        "value" : "Ja"
+      }, {
+        "name" : "Wassertemperatur",
+        "type" : "text",
+        "id" : "Wassertemperatur",
+        "value" : "Nein"
+      }, {
+        "name" : "Darstellung_Wasserstand",
+        "type" : "text",
+        "id" : "Darstellung_Wasserstand",
+        "value" : "Wasserstand 1"
+      }, {
+        "name" : "Amtlich",
+        "type" : "text",
+        "id" : "Amtlich",
+        "value" : "Ja"
+      }, {
+        "name" : "ChangeFactor.W",
+        "type" : "number",
+        "id" : "ChangeFactor.W",
+        "value" : "3.0"
+      } ]
+    }
+  }, {
+    "type" : "Feature",
+    "geometry" : {"type":"Point","coordinates":[7.1726,49.4705]},
+    "properties" : {
+      "locationId" : "P.LUA.1014120",
+      "locationName" : "Pegel Urweiler",
+      "shortName" : "Pegel Urweiler",
+      "lat" : "49.470516947783416",
+      "lon" : "7.172622436693813",
+      "z" : "273.81",
+      "attributes" : [ {
+        "name" : "Betreiber",
+        "type" : "text",
+        "id" : "Betreiber",
+        "value" : "LUA"
+      }, {
+        "name" : "Warnung_Datenausfall",
+        "type" : "text",
+        "id" : "Warnung_Datenausfall",
+        "value" : "Ja"
+      }, {
+        "name" : "Typ",
+        "type" : "text",
+        "id" : "Typ",
+        "value" : "Vorhersage"
+      }, {
+        "name" : "Gewaesser",
+        "type" : "text",
+        "id" : "Gewaesser",
+        "value" : "Todbach"
+      }, {
+        "name" : "MNQ",
+        "type" : "number",
+        "id" : "MNQ",
+        "value" : "0.048"
+      }, {
+        "name" : "MQ",
+        "type" : "number",
+        "id" : "MQ",
+        "value" : "0.656"
+      }, {
+        "name" : "MHQ",
+        "type" : "number",
+        "id" : "MHQ",
+        "value" : "15.1"
+      }, {
+        "name" : "HQ2",
+        "type" : "number",
+        "id" : "HQ2",
+        "value" : "16.0"
+      }, {
+        "name" : "HQ5",
+        "type" : "number",
+        "id" : "HQ5",
+        "value" : "21.0"
+      }, {
+        "name" : "HQ10",
+        "type" : "number",
+        "id" : "HQ10",
+        "value" : "25.0"
+      }, {
+        "name" : "HQ20",
+        "type" : "number",
+        "id" : "HQ20",
+        "value" : "28.0"
+      }, {
+        "name" : "HQ50",
+        "type" : "number",
+        "id" : "HQ50",
+        "value" : "33.0"
+      }, {
+        "name" : "HQ100",
+        "type" : "number",
+        "id" : "HQ100",
+        "value" : "36.0"
+      }, {
+        "name" : "MNW",
+        "type" : "number",
+        "id" : "MNW",
+        "value" : "6.0"
+      }, {
+        "name" : "MW",
+        "type" : "number",
+        "id" : "MW",
+        "value" : "24.0"
+      }, {
+        "name" : "MHW",
+        "type" : "number",
+        "id" : "MHW",
+        "value" : "157.0"
+      }, {
+        "name" : "HW2",
+        "type" : "number",
+        "id" : "HW2",
+        "value" : "163.0"
+      }, {
+        "name" : "HW5",
+        "type" : "number",
+        "id" : "HW5",
+        "value" : "197.0"
+      }, {
+        "name" : "HW10",
+        "type" : "number",
+        "id" : "HW10",
+        "value" : "223.0"
+      }, {
+        "name" : "HW20",
+        "type" : "number",
+        "id" : "HW20",
+        "value" : "241.0"
+      }, {
+        "name" : "HW50",
+        "type" : "number",
+        "id" : "HW50",
+        "value" : "258.0"
+      }, {
+        "name" : "HW100",
+        "type" : "number",
+        "id" : "HW100",
+        "value" : "262.0"
+      }, {
+        "name" : "HW_MH_1",
+        "type" : "number",
+        "id" : "HW_MH_1",
+        "value" : "100.0"
+      }, {
+        "name" : "HW_MH_2",
+        "type" : "number",
+        "id" : "HW_MH_2",
+        "value" : "155.0"
+      }, {
+        "name" : "HW_MH_3",
+        "type" : "number",
+        "id" : "HW_MH_3",
+        "value" : "190.0"
+      }, {
+        "name" : "HW_MH_4",
+        "type" : "number",
+        "id" : "HW_MH_4",
+        "value" : "240.0"
+      }, {
+        "name" : "Warnpegel",
+        "type" : "text",
+        "id" : "Warnpegel",
+        "value" : "Ja"
+      }, {
+        "name" : "Wassertemperatur",
+        "type" : "text",
+        "id" : "Wassertemperatur",
+        "value" : "Nein"
+      }, {
+        "name" : "Darstellung_Wasserstand",
+        "type" : "text",
+        "id" : "Darstellung_Wasserstand",
+        "value" : "Wasserstand 1"
+      }, {
+        "name" : "Amtlich",
+        "type" : "text",
+        "id" : "Amtlich",
+        "value" : "Ja"
+      }, {
+        "name" : "ChangeFactor.W",
+        "type" : "number",
+        "id" : "ChangeFactor.W",
+        "value" : "3.0"
+      } ]
+    }
+  }, {
+    "type" : "Feature",
+    "geometry" : {"type":"Point","coordinates":[7.1669,49.3995]},
+    "properties" : {
+      "locationId" : "P.LUA.1022120",
+      "locationName" : "Pegel Ottweiler",
+      "shortName" : "Pegel Ottweiler",
+      "lat" : "49.39947809182091",
+      "lon" : "7.16692155185402",
+      "z" : "251.04",
+      "attributes" : [ {
+        "name" : "Betreiber",
+        "type" : "text",
+        "id" : "Betreiber",
+        "value" : "LUA"
+      }, {
+        "name" : "Warnung_Datenausfall",
+        "type" : "text",
+        "id" : "Warnung_Datenausfall",
+        "value" : "Ja"
+      }, {
+        "name" : "Typ",
+        "type" : "text",
+        "id" : "Typ",
+        "value" : "Vorhersage"
+      }, {
+        "name" : "Gewaesser",
+        "type" : "text",
+        "id" : "Gewaesser",
+        "value" : "Blies"
+      }, {
+        "name" : "MNQ",
+        "type" : "number",
+        "id" : "MNQ",
+        "value" : "0.404"
+      }, {
+        "name" : "MQ",
+        "type" : "number",
+        "id" : "MQ",
+        "value" : "2.18"
+      }, {
+        "name" : "MHQ",
+        "type" : "number",
+        "id" : "MHQ",
+        "value" : "38.5"
+      }, {
+        "name" : "HQ2",
+        "type" : "number",
+        "id" : "HQ2",
+        "value" : "41.0"
+      }, {
+        "name" : "HQ5",
+        "type" : "number",
+        "id" : "HQ5",
+        "value" : "54.0"
+      }, {
+        "name" : "HQ10",
+        "type" : "number",
+        "id" : "HQ10",
+        "value" : "64.0"
+      }, {
+        "name" : "HQ20",
+        "type" : "number",
+        "id" : "HQ20",
+        "value" : "73.0"
+      }, {
+        "name" : "HQ50",
+        "type" : "number",
+        "id" : "HQ50",
+        "value" : "85.0"
+      }, {
+        "name" : "HQ100",
+        "type" : "number",
+        "id" : "HQ100",
+        "value" : "93.0"
+      }, {
+        "name" : "MNW",
+        "type" : "number",
+        "id" : "MNW",
+        "value" : "17.0"
+      }, {
+        "name" : "MW",
+        "type" : "number",
+        "id" : "MW",
+        "value" : "43.0"
+      }, {
+        "name" : "MHW",
+        "type" : "number",
+        "id" : "MHW",
+        "value" : "195.0"
+      }, {
+        "name" : "HW2",
+        "type" : "number",
+        "id" : "HW2",
+        "value" : "204.0"
+      }, {
+        "name" : "HW5",
+        "type" : "number",
+        "id" : "HW5",
+        "value" : "242.0"
+      }, {
+        "name" : "HW10",
+        "type" : "number",
+        "id" : "HW10",
+        "value" : "272.0"
+      }, {
+        "name" : "HW20",
+        "type" : "number",
+        "id" : "HW20",
+        "value" : "300.0"
+      }, {
+        "name" : "HW50",
+        "type" : "number",
+        "id" : "HW50",
+        "value" : "335.0"
+      }, {
+        "name" : "HW100",
+        "type" : "number",
+        "id" : "HW100",
+        "value" : "357.0"
+      }, {
+        "name" : "HW_MH_1",
+        "type" : "number",
+        "id" : "HW_MH_1",
+        "value" : "150.0"
+      }, {
+        "name" : "HW_MH_2",
+        "type" : "number",
+        "id" : "HW_MH_2",
+        "value" : "190.0"
+      }, {
+        "name" : "HW_MH_3",
+        "type" : "number",
+        "id" : "HW_MH_3",
+        "value" : "230.0"
+      }, {
+        "name" : "HW_MH_4",
+        "type" : "number",
+        "id" : "HW_MH_4",
+        "value" : "310.0"
+      }, {
+        "name" : "Warnpegel",
+        "type" : "text",
+        "id" : "Warnpegel",
+        "value" : "Ja"
+      }, {
+        "name" : "Wassertemperatur",
+        "type" : "text",
+        "id" : "Wassertemperatur",
+        "value" : "Nein"
+      }, {
+        "name" : "Darstellung_Wasserstand",
+        "type" : "text",
+        "id" : "Darstellung_Wasserstand",
+        "value" : "Wasserstand 1"
+      }, {
+        "name" : "Amtlich",
+        "type" : "text",
+        "id" : "Amtlich",
+        "value" : "Ja"
+      }, {
+        "name" : "ChangeFactor.W",
+        "type" : "number",
+        "id" : "ChangeFactor.W",
+        "value" : "3.0"
+      } ]
+    }
+  }, {
+    "type" : "Feature",
+    "geometry" : {"type":"Point","coordinates":[7.1573,49.1602]},
+    "properties" : {
+      "locationId" : "P.LUA.1031120",
+      "locationName" : "Pegel Bebelsheim",
+      "shortName" : "Pegel Bebelsheim",
+      "lat" : "49.16018746962619",
+      "lon" : "7.157267740591493",
+      "z" : "235.16",
+      "attributes" : [ {
+        "name" : "Betreiber",
+        "type" : "text",
+        "id" : "Betreiber",
+        "value" : "LUA"
+      }, {
+        "name" : "Warnung_Datenausfall",
+        "type" : "text",
+        "id" : "Warnung_Datenausfall",
+        "value" : "Nein"
+      }, {
+        "name" : "Typ",
+        "type" : "text",
+        "id" : "Typ",
+        "value" : "Gewässerkundlich"
+      }, {
+        "name" : "Gewaesser",
+        "type" : "text",
+        "id" : "Gewaesser",
+        "value" : "Mandelbach"
+      }, {
+        "name" : "MNQ",
+        "type" : "number",
+        "id" : "MNQ",
+        "value" : "0.054"
+      }, {
+        "name" : "MQ",
+        "type" : "number",
+        "id" : "MQ",
+        "value" : "0.244"
+      }, {
+        "name" : "MHQ",
+        "type" : "number",
+        "id" : "MHQ",
+        "value" : "4.62"
+      }, {
+        "name" : "MNW",
+        "type" : "number",
+        "id" : "MNW",
+        "value" : "14.0"
+      }, {
+        "name" : "MW",
+        "type" : "number",
+        "id" : "MW",
+        "value" : "29.0"
+      }, {
+        "name" : "MHW",
+        "type" : "number",
+        "id" : "MHW",
+        "value" : "139.0"
+      }, {
+        "name" : "Warnpegel",
+        "type" : "text",
+        "id" : "Warnpegel",
+        "value" : "Nein"
+      }, {
+        "name" : "Wassertemperatur",
+        "type" : "text",
+        "id" : "Wassertemperatur",
+        "value" : "Nein"
+      }, {
+        "name" : "Darstellung_Wasserstand",
+        "type" : "text",
+        "id" : "Darstellung_Wasserstand",
+        "value" : "Wasserstand 1"
+      }, {
+        "name" : "Amtlich",
+        "type" : "text",
+        "id" : "Amtlich",
+        "value" : "Ja"
+      }, {
+        "name" : "ChangeFactor.W",
+        "type" : "number",
+        "id" : "ChangeFactor.W",
+        "value" : "3.0"
+      } ]
+    }
+  }, {
+    "type" : "Feature",
+    "geometry" : {"type":"Point","coordinates":[7.1797,49.3497]},
+    "properties" : {
+      "locationId" : "P.LUA.1041120",
+      "locationName" : "Pegel Neunkirchen",
+      "shortName" : "Pegel Neunkirchen",
+      "lat" : "49.3497444431862",
+      "lon" : "7.179676283099355",
+      "z" : "237.19",
+      "attributes" : [ {
+        "name" : "Betreiber",
+        "type" : "text",
+        "id" : "Betreiber",
+        "value" : "LUA"
+      }, {
+        "name" : "Warnung_Datenausfall",
+        "type" : "text",
+        "id" : "Warnung_Datenausfall",
+        "value" : "Ja"
+      }, {
+        "name" : "Typ",
+        "type" : "text",
+        "id" : "Typ",
+        "value" : "Vorhersage"
+      }, {
+        "name" : "Gewaesser",
+        "type" : "text",
+        "id" : "Gewaesser",
+        "value" : "Blies"
+      }, {
+        "name" : "MNQ",
+        "type" : "number",
+        "id" : "MNQ",
+        "value" : "0.91"
+      }, {
+        "name" : "MQ",
+        "type" : "number",
+        "id" : "MQ",
+        "value" : "4.62"
+      }, {
+        "name" : "MHQ",
+        "type" : "number",
+        "id" : "MHQ",
+        "value" : "68.0"
+      }, {
+        "name" : "HQ2",
+        "type" : "number",
+        "id" : "HQ2",
+        "value" : "70.0"
+      }, {
+        "name" : "HQ5",
+        "type" : "number",
+        "id" : "HQ5",
+        "value" : "97.0"
+      }, {
+        "name" : "HQ10",
+        "type" : "number",
+        "id" : "HQ10",
+        "value" : "119.0"
+      }, {
+        "name" : "HQ20",
+        "type" : "number",
+        "id" : "HQ20",
+        "value" : "140.0"
+      }, {
+        "name" : "HQ50",
+        "type" : "number",
+        "id" : "HQ50",
+        "value" : "168.0"
+      }, {
+        "name" : "HQ100",
+        "type" : "number",
+        "id" : "HQ100",
+        "value" : "189.0"
+      }, {
+        "name" : "MNW",
+        "type" : "number",
+        "id" : "MNW",
+        "value" : "43.0"
+      }, {
+        "name" : "MW",
+        "type" : "number",
+        "id" : "MW",
+        "value" : "94.0"
+      }, {
+        "name" : "MHW",
+        "type" : "number",
+        "id" : "MHW",
+        "value" : "320.0"
+      }, {
+        "name" : "HW2",
+        "type" : "number",
+        "id" : "HW2",
+        "value" : "325.0"
+      }, {
+        "name" : "HW5",
+        "type" : "number",
+        "id" : "HW5",
+        "value" : "373.0"
+      }, {
+        "name" : "HW10",
+        "type" : "number",
+        "id" : "HW10",
+        "value" : "408.0"
+      }, {
+        "name" : "HW20",
+        "type" : "number",
+        "id" : "HW20",
+        "value" : "443.0"
+      }, {
+        "name" : "HW50",
+        "type" : "number",
+        "id" : "HW50",
+        "value" : "488.0"
+      }, {
+        "name" : "HW100",
+        "type" : "number",
+        "id" : "HW100",
+        "value" : "517.0"
+      }, {
+        "name" : "HW_MH_1",
+        "type" : "number",
+        "id" : "HW_MH_1",
+        "value" : "250.0"
+      }, {
+        "name" : "HW_MH_2",
+        "type" : "number",
+        "id" : "HW_MH_2",
+        "value" : "320.0"
+      }, {
+        "name" : "HW_MH_3",
+        "type" : "number",
+        "id" : "HW_MH_3",
+        "value" : "380.0"
+      }, {
+        "name" : "HW_MH_4",
+        "type" : "number",
+        "id" : "HW_MH_4",
+        "value" : "470.0"
+      }, {
+        "name" : "Warnpegel",
+        "type" : "text",
+        "id" : "Warnpegel",
+        "value" : "Ja"
+      }, {
+        "name" : "Wassertemperatur",
+        "type" : "text",
+        "id" : "Wassertemperatur",
+        "value" : "Nein"
+      }, {
+        "name" : "Darstellung_Wasserstand",
+        "type" : "text",
+        "id" : "Darstellung_Wasserstand",
+        "value" : "Wasserstand 1"
+      }, {
+        "name" : "Amtlich",
+        "type" : "text",
+        "id" : "Amtlich",
+        "value" : "Ja"
+      }, {
+        "name" : "ChangeFactor.W",
+        "type" : "number",
+        "id" : "ChangeFactor.W",
+        "value" : "3.0"
+      } ]
+    }
+  }, {
+    "type" : "Feature",
+    "geometry" : {"type":"Point","coordinates":[7.2624,49.2365]},
+    "properties" : {
+      "locationId" : "P.LUA.1051110",
+      "locationName" : "Pegel Blieskastel",
+      "shortName" : "Pegel Blieskastel",
+      "lat" : "49.23649254212001",
+      "lon" : "7.262383596594192",
+      "z" : "213.4",
+      "attributes" : [ {
+        "name" : "Betreiber",
+        "type" : "text",
+        "id" : "Betreiber",
+        "value" : "LUA"
+      }, {
+        "name" : "Warnung_Datenausfall",
+        "type" : "text",
+        "id" : "Warnung_Datenausfall",
+        "value" : "Ja"
+      }, {
+        "name" : "Typ",
+        "type" : "text",
+        "id" : "Typ",
+        "value" : "Vorhersage"
+      }, {
+        "name" : "Gewaesser",
+        "type" : "text",
+        "id" : "Gewaesser",
+        "value" : "Blies"
+      }, {
+        "name" : "MNQ",
+        "type" : "number",
+        "id" : "MNQ",
+        "value" : "7.52"
+      }, {
+        "name" : "MQ",
+        "type" : "number",
+        "id" : "MQ",
+        "value" : "17.7"
+      }, {
+        "name" : "MHQ",
+        "type" : "number",
+        "id" : "MHQ",
+        "value" : "109.0"
+      }, {
+        "name" : "HQ2",
+        "type" : "number",
+        "id" : "HQ2",
+        "value" : "116.0"
+      }, {
+        "name" : "HQ5",
+        "type" : "number",
+        "id" : "HQ5",
+        "value" : "149.0"
+      }, {
+        "name" : "HQ10",
+        "type" : "number",
+        "id" : "HQ10",
+        "value" : "177.0"
+      }, {
+        "name" : "HQ20",
+        "type" : "number",
+        "id" : "HQ20",
+        "value" : "207.0"
+      }, {
+        "name" : "HQ50",
+        "type" : "number",
+        "id" : "HQ50",
+        "value" : "255.0"
+      }, {
+        "name" : "HQ100",
+        "type" : "number",
+        "id" : "HQ100",
+        "value" : "295.0"
+      }, {
+        "name" : "MNW",
+        "type" : "number",
+        "id" : "MNW",
+        "value" : "51.0"
+      }, {
+        "name" : "MW",
+        "type" : "number",
+        "id" : "MW",
+        "value" : "87.0"
+      }, {
+        "name" : "MHW",
+        "type" : "number",
+        "id" : "MHW",
+        "value" : "311.0"
+      }, {
+        "name" : "HW2",
+        "type" : "number",
+        "id" : "HW2",
+        "value" : "325.0"
+      }, {
+        "name" : "HW5",
+        "type" : "number",
+        "id" : "HW5",
+        "value" : "368.0"
+      }, {
+        "name" : "HW10",
+        "type" : "number",
+        "id" : "HW10",
+        "value" : "391.0"
+      }, {
+        "name" : "HW20",
+        "type" : "number",
+        "id" : "HW20",
+        "value" : "411.0"
+      }, {
+        "name" : "HW50",
+        "type" : "number",
+        "id" : "HW50",
+        "value" : "437.0"
+      }, {
+        "name" : "HW100",
+        "type" : "number",
+        "id" : "HW100",
+        "value" : "451.0"
+      }, {
+        "name" : "HW_MH_1",
+        "type" : "number",
+        "id" : "HW_MH_1",
+        "value" : "180.0"
+      }, {
+        "name" : "HW_MH_2",
+        "type" : "number",
+        "id" : "HW_MH_2",
+        "value" : "270.0"
+      }, {
+        "name" : "HW_MH_3",
+        "type" : "number",
+        "id" : "HW_MH_3",
+        "value" : "320.0"
+      }, {
+        "name" : "HW_MH_4",
+        "type" : "number",
+        "id" : "HW_MH_4",
+        "value" : "410.0"
+      }, {
+        "name" : "Warnpegel",
+        "type" : "text",
+        "id" : "Warnpegel",
+        "value" : "Ja"
+      }, {
+        "name" : "Wassertemperatur",
+        "type" : "text",
+        "id" : "Wassertemperatur",
+        "value" : "Nein"
+      }, {
+        "name" : "Darstellung_Wasserstand",
+        "type" : "text",
+        "id" : "Darstellung_Wasserstand",
+        "value" : "Wasserstand 1"
+      }, {
+        "name" : "Amtlich",
+        "type" : "text",
+        "id" : "Amtlich",
+        "value" : "Ja"
+      }, {
+        "name" : "ChangeFactor.W",
+        "type" : "number",
+        "id" : "ChangeFactor.W",
+        "value" : "3.0"
+      } ]
+    }
+  }, {
+    "type" : "Feature",
+    "geometry" : {"type":"Point","coordinates":[7.1813,49.1348]},
+    "properties" : {
+      "locationId" : "P.LUA.1062220",
+      "locationName" : "Pegel Reinheim",
+      "shortName" : "Pegel Reinheim",
+      "lat" : "49.13477627779576",
+      "lon" : "7.181256619323177",
+      "z" : "202.0",
+      "attributes" : [ {
+        "name" : "Betreiber",
+        "type" : "text",
+        "id" : "Betreiber",
+        "value" : "LUA"
+      }, {
+        "name" : "Warnung_Datenausfall",
+        "type" : "text",
+        "id" : "Warnung_Datenausfall",
+        "value" : "Ja"
+      }, {
+        "name" : "Typ",
+        "type" : "text",
+        "id" : "Typ",
+        "value" : "Vorhersage"
+      }, {
+        "name" : "Gewaesser",
+        "type" : "text",
+        "id" : "Gewaesser",
+        "value" : "Blies"
+      }, {
+        "name" : "MNQ",
+        "type" : "number",
+        "id" : "MNQ",
+        "value" : "7.09"
+      }, {
+        "name" : "MQ",
+        "type" : "number",
+        "id" : "MQ",
+        "value" : "18.8"
+      }, {
+        "name" : "MHQ",
+        "type" : "number",
+        "id" : "MHQ",
+        "value" : "144.0"
+      }, {
+        "name" : "HQ2",
+        "type" : "number",
+        "id" : "HQ2",
+        "value" : "148.0"
+      }, {
+        "name" : "HQ5",
+        "type" : "number",
+        "id" : "HQ5",
+        "value" : "202.0"
+      }, {
+        "name" : "HQ10",
+        "type" : "number",
+        "id" : "HQ10",
+        "value" : "242.0"
+      }, {
+        "name" : "HQ20",
+        "type" : "number",
+        "id" : "HQ20",
+        "value" : "279.0"
+      }, {
+        "name" : "HQ50",
+        "type" : "number",
+        "id" : "HQ50",
+        "value" : "329.0"
+      }, {
+        "name" : "HQ100",
+        "type" : "number",
+        "id" : "HQ100",
+        "value" : "365.0"
+      }, {
+        "name" : "MNW",
+        "type" : "number",
+        "id" : "MNW",
+        "value" : "122.0"
+      }, {
+        "name" : "MW",
+        "type" : "number",
+        "id" : "MW",
+        "value" : "169.0"
+      }, {
+        "name" : "MHW",
+        "type" : "number",
+        "id" : "MHW",
+        "value" : "497.0"
+      }, {
+        "name" : "HW2",
+        "type" : "number",
+        "id" : "HW2",
+        "value" : "504.0"
+      }, {
+        "name" : "HW5",
+        "type" : "number",
+        "id" : "HW5",
+        "value" : "561.0"
+      }, {
+        "name" : "HW10",
+        "type" : "number",
+        "id" : "HW10",
+        "value" : "585.0"
+      }, {
+        "name" : "HW20",
+        "type" : "number",
+        "id" : "HW20",
+        "value" : "605.0"
+      }, {
+        "name" : "HW50",
+        "type" : "number",
+        "id" : "HW50",
+        "value" : "630.0"
+      }, {
+        "name" : "HW100",
+        "type" : "number",
+        "id" : "HW100",
+        "value" : "647.0"
+      }, {
+        "name" : "HW_MH_1",
+        "type" : "number",
+        "id" : "HW_MH_1",
+        "value" : "350.0"
+      }, {
+        "name" : "HW_MH_2",
+        "type" : "number",
+        "id" : "HW_MH_2",
+        "value" : "480.0"
+      }, {
+        "name" : "HW_MH_3",
+        "type" : "number",
+        "id" : "HW_MH_3",
+        "value" : "530.0"
+      }, {
+        "name" : "HW_MH_4",
+        "type" : "number",
+        "id" : "HW_MH_4",
+        "value" : "640.0"
+      }, {
+        "name" : "Warnpegel",
+        "type" : "text",
+        "id" : "Warnpegel",
+        "value" : "Ja"
+      }, {
+        "name" : "Wassertemperatur",
+        "type" : "text",
+        "id" : "Wassertemperatur",
+        "value" : "Nein"
+      }, {
+        "name" : "Darstellung_Wasserstand",
+        "type" : "text",
+        "id" : "Darstellung_Wasserstand",
+        "value" : "Wasserstand 1"
+      }, {
+        "name" : "Amtlich",
+        "type" : "text",
+        "id" : "Amtlich",
+        "value" : "Ja"
+      }, {
+        "name" : "ChangeFactor.W",
+        "type" : "number",
+        "id" : "ChangeFactor.W",
+        "value" : "3.0"
+      } ]
+    }
+  }, {
+    "type" : "Feature",
+    "geometry" : {"type":"Point","coordinates":[6.9725,49.6054]},
+    "properties" : {
+      "locationId" : "P.LUA.1071120",
+      "locationName" : "Pegel Nonnweiler IV",
+      "shortName" : "Pegel Nonnweiler IV",
+      "lat" : "49.6054447563548",
+      "lon" : "6.972525162255862",
+      "z" : "378.37",
+      "attributes" : [ {
+        "name" : "Betreiber",
+        "type" : "text",
+        "id" : "Betreiber",
+        "value" : "LUA"
+      }, {
+        "name" : "Warnung_Datenausfall",
+        "type" : "text",
+        "id" : "Warnung_Datenausfall",
+        "value" : "Nein"
+      }, {
+        "name" : "Typ",
+        "type" : "text",
+        "id" : "Typ",
+        "value" : "Überwachung"
+      }, {
+        "name" : "Gewaesser",
+        "type" : "text",
+        "id" : "Gewaesser",
+        "value" : "Prims"
+      }, {
+        "name" : "MNQ",
+        "type" : "number",
+        "id" : "MNQ",
+        "value" : "0.17"
+      }, {
+        "name" : "MQ",
+        "type" : "number",
+        "id" : "MQ",
+        "value" : "0.908"
+      }, {
+        "name" : "MHQ",
+        "type" : "number",
+        "id" : "MHQ",
+        "value" : "10.0"
+      }, {
+        "name" : "HQ2",
+        "type" : "number",
+        "id" : "HQ2",
+        "value" : "10.0"
+      }, {
+        "name" : "HQ5",
+        "type" : "number",
+        "id" : "HQ5",
+        "value" : "15.0"
+      }, {
+        "name" : "HQ10",
+        "type" : "number",
+        "id" : "HQ10",
+        "value" : "18.0"
+      }, {
+        "name" : "HQ20",
+        "type" : "number",
+        "id" : "HQ20",
+        "value" : "21.0"
+      }, {
+        "name" : "HQ50",
+        "type" : "number",
+        "id" : "HQ50",
+        "value" : "26.0"
+      }, {
+        "name" : "HQ100",
+        "type" : "number",
+        "id" : "HQ100",
+        "value" : "29.0"
+      }, {
+        "name" : "MNW",
+        "type" : "number",
+        "id" : "MNW",
+        "value" : "24.0"
+      }, {
+        "name" : "MW",
+        "type" : "number",
+        "id" : "MW",
+        "value" : "51.0"
+      }, {
+        "name" : "MHW",
+        "type" : "number",
+        "id" : "MHW",
+        "value" : "100.0"
+      }, {
+        "name" : "HW2",
+        "type" : "number",
+        "id" : "HW2",
+        "value" : "100.0"
+      }, {
+        "name" : "HW5",
+        "type" : "number",
+        "id" : "HW5",
+        "value" : "120.0"
+      }, {
+        "name" : "HW10",
+        "type" : "number",
+        "id" : "HW10",
+        "value" : "132.0"
+      }, {
+        "name" : "HW20",
+        "type" : "number",
+        "id" : "HW20",
+        "value" : "144.0"
+      }, {
+        "name" : "HW50",
+        "type" : "number",
+        "id" : "HW50",
+        "value" : "164.0"
+      }, {
+        "name" : "HW100",
+        "type" : "number",
+        "id" : "HW100",
+        "value" : "176.0"
+      }, {
+        "name" : "Warnpegel",
+        "type" : "text",
+        "id" : "Warnpegel",
+        "value" : "Nein"
+      }, {
+        "name" : "Wassertemperatur",
+        "type" : "text",
+        "id" : "Wassertemperatur",
+        "value" : "Nein"
+      }, {
+        "name" : "Darstellung_Wasserstand",
+        "type" : "text",
+        "id" : "Darstellung_Wasserstand",
+        "value" : "Wasserstand 1"
+      }, {
+        "name" : "Amtlich",
+        "type" : "text",
+        "id" : "Amtlich",
+        "value" : "Ja"
+      } ]
+    }
+  }, {
+    "type" : "Feature",
+    "geometry" : {"type":"Point","coordinates":[7.1733,49.5643]},
+    "properties" : {
+      "locationId" : "P.LUA.1081120",
+      "locationName" : "Pegel Wolfersweiler",
+      "shortName" : "Pegel Wolfersweiler",
+      "lat" : "49.5642881915646",
+      "lon" : "7.173314462248089",
+      "z" : "369.6",
+      "attributes" : [ {
+        "name" : "Betreiber",
+        "type" : "text",
+        "id" : "Betreiber",
+        "value" : "LUA"
+      }, {
+        "name" : "Warnung_Datenausfall",
+        "type" : "text",
+        "id" : "Warnung_Datenausfall",
+        "value" : "Nein"
+      }, {
+        "name" : "Typ",
+        "type" : "text",
+        "id" : "Typ",
+        "value" : "Gewässerkundlich"
+      }, {
+        "name" : "Gewaesser",
+        "type" : "text",
+        "id" : "Gewaesser",
+        "value" : "Freisbach"
+      }, {
+        "name" : "MNQ",
+        "type" : "number",
+        "id" : "MNQ",
+        "value" : "0.057"
+      }, {
+        "name" : "MQ",
+        "type" : "number",
+        "id" : "MQ",
+        "value" : "0.91"
+      }, {
+        "name" : "MHQ",
+        "type" : "number",
+        "id" : "MHQ",
+        "value" : "22.1"
+      }, {
+        "name" : "MNW",
+        "type" : "number",
+        "id" : "MNW",
+        "value" : "14.0"
+      }, {
+        "name" : "MW",
+        "type" : "number",
+        "id" : "MW",
+        "value" : "38.0"
+      }, {
+        "name" : "MHW",
+        "type" : "number",
+        "id" : "MHW",
+        "value" : "140.0"
+      }, {
+        "name" : "Warnpegel",
+        "type" : "text",
+        "id" : "Warnpegel",
+        "value" : "Nein"
+      }, {
+        "name" : "Wassertemperatur",
+        "type" : "text",
+        "id" : "Wassertemperatur",
+        "value" : "Nein"
+      }, {
+        "name" : "Darstellung_Wasserstand",
+        "type" : "text",
+        "id" : "Darstellung_Wasserstand",
+        "value" : "Wasserstand 1"
+      }, {
+        "name" : "Amtlich",
+        "type" : "text",
+        "id" : "Amtlich",
+        "value" : "Ja"
+      }, {
+        "name" : "ChangeFactor.W",
+        "type" : "number",
+        "id" : "ChangeFactor.W",
+        "value" : "3.0"
+      } ]
+    }
+  }, {
+    "type" : "Feature",
+    "geometry" : {"type":"Point","coordinates":[6.7877,49.3764]},
+    "properties" : {
+      "locationId" : "P.LUA.1092220",
+      "locationName" : "Pegel Nalbach",
+      "shortName" : "Pegel Nalbach",
+      "lat" : "49.376415437725214",
+      "lon" : "6.787745252396238",
+      "z" : "186.39",
+      "attributes" : [ {
+        "name" : "Betreiber",
+        "type" : "text",
+        "id" : "Betreiber",
+        "value" : "LUA"
+      }, {
+        "name" : "Warnung_Datenausfall",
+        "type" : "text",
+        "id" : "Warnung_Datenausfall",
+        "value" : "Ja"
+      }, {
+        "name" : "Typ",
+        "type" : "text",
+        "id" : "Typ",
+        "value" : "Vorhersage"
+      }, {
+        "name" : "Gewaesser",
+        "type" : "text",
+        "id" : "Gewaesser",
+        "value" : "Prims"
+      }, {
+        "name" : "MNQ",
+        "type" : "number",
+        "id" : "MNQ",
+        "value" : "1.94"
+      }, {
+        "name" : "MQ",
+        "type" : "number",
+        "id" : "MQ",
+        "value" : "10.5"
+      }, {
+        "name" : "MHQ",
+        "type" : "number",
+        "id" : "MHQ",
+        "value" : "144.0"
+      }, {
+        "name" : "HQ2",
+        "type" : "number",
+        "id" : "HQ2",
+        "value" : "149.0"
+      }, {
+        "name" : "HQ5",
+        "type" : "number",
+        "id" : "HQ5",
+        "value" : "190.0"
+      }, {
+        "name" : "HQ10",
+        "type" : "number",
+        "id" : "HQ10",
+        "value" : "219.0"
+      }, {
+        "name" : "HQ20",
+        "type" : "number",
+        "id" : "HQ20",
+        "value" : "246.0"
+      }, {
+        "name" : "HQ50",
+        "type" : "number",
+        "id" : "HQ50",
+        "value" : "281.0"
+      }, {
+        "name" : "HQ100",
+        "type" : "number",
+        "id" : "HQ100",
+        "value" : "306.0"
+      }, {
+        "name" : "MNW",
+        "type" : "number",
+        "id" : "MNW",
+        "value" : "73.0"
+      }, {
+        "name" : "MW",
+        "type" : "number",
+        "id" : "MW",
+        "value" : "116.0"
+      }, {
+        "name" : "MHW",
+        "type" : "number",
+        "id" : "MHW",
+        "value" : "329.0"
+      }, {
+        "name" : "HW2",
+        "type" : "number",
+        "id" : "HW2",
+        "value" : "336.0"
+      }, {
+        "name" : "HW5",
+        "type" : "number",
+        "id" : "HW5",
+        "value" : "386.0"
+      }, {
+        "name" : "HW10",
+        "type" : "number",
+        "id" : "HW10",
+        "value" : "420.0"
+      }, {
+        "name" : "HW20",
+        "type" : "number",
+        "id" : "HW20",
+        "value" : "449.0"
+      }, {
+        "name" : "HW50",
+        "type" : "number",
+        "id" : "HW50",
+        "value" : "485.0"
+      }, {
+        "name" : "HW100",
+        "type" : "number",
+        "id" : "HW100",
+        "value" : "510.0"
+      }, {
+        "name" : "HW_MH_1",
+        "type" : "number",
+        "id" : "HW_MH_1",
+        "value" : "280.0"
+      }, {
+        "name" : "HW_MH_2",
+        "type" : "number",
+        "id" : "HW_MH_2",
+        "value" : "370.0"
+      }, {
+        "name" : "HW_MH_3",
+        "type" : "number",
+        "id" : "HW_MH_3",
+        "value" : "410.0"
+      }, {
+        "name" : "HW_MH_4",
+        "type" : "number",
+        "id" : "HW_MH_4",
+        "value" : "470.0"
+      }, {
+        "name" : "Warnpegel",
+        "type" : "text",
+        "id" : "Warnpegel",
+        "value" : "Ja"
+      }, {
+        "name" : "Wassertemperatur",
+        "type" : "text",
+        "id" : "Wassertemperatur",
+        "value" : "Nein"
+      }, {
+        "name" : "Darstellung_Wasserstand",
+        "type" : "text",
+        "id" : "Darstellung_Wasserstand",
+        "value" : "Wasserstand 1"
+      }, {
+        "name" : "Amtlich",
+        "type" : "text",
+        "id" : "Amtlich",
+        "value" : "Ja"
+      }, {
+        "name" : "ChangeFactor.W",
+        "type" : "number",
+        "id" : "ChangeFactor.W",
+        "value" : "3.0"
+      } ]
+    }
+  }, {
+    "type" : "Feature",
+    "geometry" : {"type":"Point","coordinates":[6.5927,49.3423]},
+    "properties" : {
+      "locationId" : "P.LUA.1102220",
+      "locationName" : "Pegel Niedaltdorf",
+      "shortName" : "Pegel Niedaltdorf",
+      "lat" : "49.34225330233333",
+      "lon" : "6.592709396627802",
+      "z" : "183.38",
+      "attributes" : [ {
+        "name" : "Betreiber",
+        "type" : "text",
+        "id" : "Betreiber",
+        "value" : "LUA"
+      }, {
+        "name" : "Warnung_Datenausfall",
+        "type" : "text",
+        "id" : "Warnung_Datenausfall",
+        "value" : "Ja"
+      }, {
+        "name" : "Typ",
+        "type" : "text",
+        "id" : "Typ",
+        "value" : "Vorhersage"
+      }, {
+        "name" : "Gewaesser",
+        "type" : "text",
+        "id" : "Gewaesser",
+        "value" : "Nied"
+      }, {
+        "name" : "MNQ",
+        "type" : "number",
+        "id" : "MNQ",
+        "value" : "1.82"
+      }, {
+        "name" : "MQ",
+        "type" : "number",
+        "id" : "MQ",
+        "value" : "12.6"
+      }, {
+        "name" : "MHQ",
+        "type" : "number",
+        "id" : "MHQ",
+        "value" : "161.0"
+      }, {
+        "name" : "HQ2",
+        "type" : "number",
+        "id" : "HQ2",
+        "value" : "171.0"
+      }, {
+        "name" : "HQ5",
+        "type" : "number",
+        "id" : "HQ5",
+        "value" : "225.0"
+      }, {
+        "name" : "HQ10",
+        "type" : "number",
+        "id" : "HQ10",
+        "value" : "264.0"
+      }, {
+        "name" : "HQ20",
+        "type" : "number",
+        "id" : "HQ20",
+        "value" : "301.0"
+      }, {
+        "name" : "HQ50",
+        "type" : "number",
+        "id" : "HQ50",
+        "value" : "349.0"
+      }, {
+        "name" : "HQ100",
+        "type" : "number",
+        "id" : "HQ100",
+        "value" : "383.0"
+      }, {
+        "name" : "MNW",
+        "type" : "number",
+        "id" : "MNW",
+        "value" : "26.0"
+      }, {
+        "name" : "MW",
+        "type" : "number",
+        "id" : "MW",
+        "value" : "60.0"
+      }, {
+        "name" : "MHW",
+        "type" : "number",
+        "id" : "MHW",
+        "value" : "320.0"
+      }, {
+        "name" : "HW2",
+        "type" : "number",
+        "id" : "HW2",
+        "value" : "328.0"
+      }, {
+        "name" : "HW5",
+        "type" : "number",
+        "id" : "HW5",
+        "value" : "368.0"
+      }, {
+        "name" : "HW10",
+        "type" : "number",
+        "id" : "HW10",
+        "value" : "395.0"
+      }, {
+        "name" : "HW20",
+        "type" : "number",
+        "id" : "HW20",
+        "value" : "419.0"
+      }, {
+        "name" : "HW50",
+        "type" : "number",
+        "id" : "HW50",
+        "value" : "443.0"
+      }, {
+        "name" : "HW100",
+        "type" : "number",
+        "id" : "HW100",
+        "value" : "458.0"
+      }, {
+        "name" : "HW_MH_1",
+        "type" : "number",
+        "id" : "HW_MH_1",
+        "value" : "180.0"
+      }, {
+        "name" : "HW_MH_2",
+        "type" : "number",
+        "id" : "HW_MH_2",
+        "value" : "320.0"
+      }, {
+        "name" : "HW_MH_3",
+        "type" : "number",
+        "id" : "HW_MH_3",
+        "value" : "360.0"
+      }, {
+        "name" : "HW_MH_4",
+        "type" : "number",
+        "id" : "HW_MH_4",
+        "value" : "410.0"
+      }, {
+        "name" : "Warnpegel",
+        "type" : "text",
+        "id" : "Warnpegel",
+        "value" : "Ja"
+      }, {
+        "name" : "Wassertemperatur",
+        "type" : "text",
+        "id" : "Wassertemperatur",
+        "value" : "Nein"
+      }, {
+        "name" : "Darstellung_Wasserstand",
+        "type" : "text",
+        "id" : "Darstellung_Wasserstand",
+        "value" : "Wasserstand 1"
+      }, {
+        "name" : "Amtlich",
+        "type" : "text",
+        "id" : "Amtlich",
+        "value" : "Ja"
+      }, {
+        "name" : "ChangeFactor.W",
+        "type" : "number",
+        "id" : "ChangeFactor.W",
+        "value" : "3.0"
+      } ]
+    }
+  }, {
+    "type" : "Feature",
+    "geometry" : {"type":"Point","coordinates":[6.6972,49.2496]},
+    "properties" : {
+      "locationId" : "P.LUA.1113120",
+      "locationName" : "Pegel Überherrn",
+      "shortName" : "Pegel Überherrn",
+      "lat" : "49.249617830041096",
+      "lon" : "6.697236690847438",
+      "z" : "195.5",
+      "attributes" : [ {
+        "name" : "Betreiber",
+        "type" : "text",
+        "id" : "Betreiber",
+        "value" : "LUA"
+      }, {
+        "name" : "Warnung_Datenausfall",
+        "type" : "text",
+        "id" : "Warnung_Datenausfall",
+        "value" : "Nein"
+      }, {
+        "name" : "Typ",
+        "type" : "text",
+        "id" : "Typ",
+        "value" : "Gewässerkundlich"
+      }, {
+        "name" : "Gewaesser",
+        "type" : "text",
+        "id" : "Gewaesser",
+        "value" : "Bist"
+      }, {
+        "name" : "MNQ",
+        "type" : "number",
+        "id" : "MNQ",
+        "value" : "0.409"
+      }, {
+        "name" : "MQ",
+        "type" : "number",
+        "id" : "MQ",
+        "value" : "1.03"
+      }, {
+        "name" : "MHQ",
+        "type" : "number",
+        "id" : "MHQ",
+        "value" : "8.58"
+      }, {
+        "name" : "HQ2",
+        "type" : "number",
+        "id" : "HQ2",
+        "value" : "8.622"
+      }, {
+        "name" : "HQ5",
+        "type" : "number",
+        "id" : "HQ5",
+        "value" : "12.0"
+      }, {
+        "name" : "HQ10",
+        "type" : "number",
+        "id" : "HQ10",
+        "value" : "14.0"
+      }, {
+        "name" : "HQ20",
+        "type" : "number",
+        "id" : "HQ20",
+        "value" : "16.0"
+      }, {
+        "name" : "HQ50",
+        "type" : "number",
+        "id" : "HQ50",
+        "value" : "20.0"
+      }, {
+        "name" : "HQ100",
+        "type" : "number",
+        "id" : "HQ100",
+        "value" : "23.0"
+      }, {
+        "name" : "MNW",
+        "type" : "number",
+        "id" : "MNW",
+        "value" : "21.0"
+      }, {
+        "name" : "MW",
+        "type" : "number",
+        "id" : "MW",
+        "value" : "38.0"
+      }, {
+        "name" : "MHW",
+        "type" : "number",
+        "id" : "MHW",
+        "value" : "153.0"
+      }, {
+        "name" : "HW2",
+        "type" : "number",
+        "id" : "HW2",
+        "value" : "154.0"
+      }, {
+        "name" : "HW5",
+        "type" : "number",
+        "id" : "HW5",
+        "value" : "181.0"
+      }, {
+        "name" : "HW10",
+        "type" : "number",
+        "id" : "HW10",
+        "value" : "196.0"
+      }, {
+        "name" : "HW20",
+        "type" : "number",
+        "id" : "HW20",
+        "value" : "209.0"
+      }, {
+        "name" : "HW50",
+        "type" : "number",
+        "id" : "HW50",
+        "value" : "241.0"
+      }, {
+        "name" : "HW100",
+        "type" : "number",
+        "id" : "HW100",
+        "value" : "255.0"
+      }, {
+        "name" : "HW_MH_1",
+        "type" : "number",
+        "id" : "HW_MH_1",
+        "value" : "150.0"
+      }, {
+        "name" : "HW_MH_2",
+        "type" : "number",
+        "id" : "HW_MH_2",
+        "value" : "180.0"
+      }, {
+        "name" : "HW_MH_3",
+        "type" : "number",
+        "id" : "HW_MH_3",
+        "value" : "200.0"
+      }, {
+        "name" : "HW_MH_4",
+        "type" : "number",
+        "id" : "HW_MH_4",
+        "value" : "230.0"
+      }, {
+        "name" : "Warnpegel",
+        "type" : "text",
+        "id" : "Warnpegel",
+        "value" : "Ja"
+      }, {
+        "name" : "Wassertemperatur",
+        "type" : "text",
+        "id" : "Wassertemperatur",
+        "value" : "Nein"
+      }, {
+        "name" : "Darstellung_Wasserstand",
+        "type" : "text",
+        "id" : "Darstellung_Wasserstand",
+        "value" : "Wasserstand 1"
+      }, {
+        "name" : "Amtlich",
+        "type" : "text",
+        "id" : "Amtlich",
+        "value" : "Ja"
+      }, {
+        "name" : "ChangeFactor.W",
+        "type" : "number",
+        "id" : "ChangeFactor.W",
+        "value" : "3.0"
+      } ]
+    }
+  }, {
+    "type" : "Feature",
+    "geometry" : {"type":"Point","coordinates":[6.83,49.232]},
+    "properties" : {
+      "locationId" : "P.LUA.1122120",
+      "locationName" : "Pegel Geislautern",
+      "shortName" : "Pegel Geislautern",
+      "lat" : "49.23202787496552",
+      "lon" : "6.829961221523079",
+      "z" : "184.38",
+      "attributes" : [ {
+        "name" : "Betreiber",
+        "type" : "text",
+        "id" : "Betreiber",
+        "value" : "LUA"
+      }, {
+        "name" : "Warnung_Datenausfall",
+        "type" : "text",
+        "id" : "Warnung_Datenausfall",
+        "value" : "Nein"
+      }, {
+        "name" : "Typ",
+        "type" : "text",
+        "id" : "Typ",
+        "value" : "Gewässerkundlich"
+      }, {
+        "name" : "Gewaesser",
+        "type" : "text",
+        "id" : "Gewaesser",
+        "value" : "Rossel"
+      }, {
+        "name" : "MNQ",
+        "type" : "number",
+        "id" : "MNQ",
+        "value" : "1.16"
+      }, {
+        "name" : "MQ",
+        "type" : "number",
+        "id" : "MQ",
+        "value" : "2.04"
+      }, {
+        "name" : "MHQ",
+        "type" : "number",
+        "id" : "MHQ",
+        "value" : "15.7"
+      }, {
+        "name" : "HQ2",
+        "type" : "number",
+        "id" : "HQ2",
+        "value" : "15.0"
+      }, {
+        "name" : "HQ5",
+        "type" : "number",
+        "id" : "HQ5",
+        "value" : "20.0"
+      }, {
+        "name" : "HQ10",
+        "type" : "number",
+        "id" : "HQ10",
+        "value" : "24.0"
+      }, {
+        "name" : "HQ20",
+        "type" : "number",
+        "id" : "HQ20",
+        "value" : "27.0"
+      }, {
+        "name" : "HQ50",
+        "type" : "number",
+        "id" : "HQ50",
+        "value" : "33.0"
+      }, {
+        "name" : "HQ100",
+        "type" : "number",
+        "id" : "HQ100",
+        "value" : "37.0"
+      }, {
+        "name" : "MNW",
+        "type" : "number",
+        "id" : "MNW",
+        "value" : "59.0"
+      }, {
+        "name" : "MW",
+        "type" : "number",
+        "id" : "MW",
+        "value" : "76.0"
+      }, {
+        "name" : "MHW",
+        "type" : "number",
+        "id" : "MHW",
+        "value" : "212.0"
+      }, {
+        "name" : "HW2",
+        "type" : "number",
+        "id" : "HW2",
+        "value" : "205.0"
+      }, {
+        "name" : "HW5",
+        "type" : "number",
+        "id" : "HW5",
+        "value" : "252.0"
+      }, {
+        "name" : "HW10",
+        "type" : "number",
+        "id" : "HW10",
+        "value" : "288.0"
+      }, {
+        "name" : "HW20",
+        "type" : "number",
+        "id" : "HW20",
+        "value" : "310.0"
+      }, {
+        "name" : "HW50",
+        "type" : "number",
+        "id" : "HW50",
+        "value" : "343.0"
+      }, {
+        "name" : "HW100",
+        "type" : "number",
+        "id" : "HW100",
+        "value" : "361.0"
+      }, {
+        "name" : "HW_MH_1",
+        "type" : "number",
+        "id" : "HW_MH_1",
+        "value" : "210.0"
+      }, {
+        "name" : "HW_MH_2",
+        "type" : "number",
+        "id" : "HW_MH_2",
+        "value" : "250.0"
+      }, {
+        "name" : "HW_MH_3",
+        "type" : "number",
+        "id" : "HW_MH_3",
+        "value" : "290.0"
+      }, {
+        "name" : "HW_MH_4",
+        "type" : "number",
+        "id" : "HW_MH_4",
+        "value" : "330.0"
+      }, {
+        "name" : "Warnpegel",
+        "type" : "text",
+        "id" : "Warnpegel",
+        "value" : "Ja"
+      }, {
+        "name" : "Wassertemperatur",
+        "type" : "text",
+        "id" : "Wassertemperatur",
+        "value" : "Nein"
+      }, {
+        "name" : "Darstellung_Wasserstand",
+        "type" : "text",
+        "id" : "Darstellung_Wasserstand",
+        "value" : "Wasserstand 1"
+      }, {
+        "name" : "Amtlich",
+        "type" : "text",
+        "id" : "Amtlich",
+        "value" : "Ja"
+      }, {
+        "name" : "ChangeFactor.W",
+        "type" : "number",
+        "id" : "ChangeFactor.W",
+        "value" : "3.0"
+      } ]
+    }
+  }, {
+    "type" : "Feature",
+    "geometry" : {"type":"Point","coordinates":[6.6472,49.4464]},
+    "properties" : {
+      "locationId" : "P.LUA.1131120",
+      "locationName" : "Pegel Merzig",
+      "shortName" : "Pegel Merzig",
+      "lat" : "49.44636312188218",
+      "lon" : "6.6471629782552",
+      "z" : "175.85",
+      "attributes" : [ {
+        "name" : "Betreiber",
+        "type" : "text",
+        "id" : "Betreiber",
+        "value" : "LUA"
+      }, {
+        "name" : "Warnung_Datenausfall",
+        "type" : "text",
+        "id" : "Warnung_Datenausfall",
+        "value" : "Nein"
+      }, {
+        "name" : "Typ",
+        "type" : "text",
+        "id" : "Typ",
+        "value" : "Gewässerkundlich"
+      }, {
+        "name" : "Gewaesser",
+        "type" : "text",
+        "id" : "Gewaesser",
+        "value" : "Seffersbach"
+      }, {
+        "name" : "MNQ",
+        "type" : "number",
+        "id" : "MNQ",
+        "value" : "0.278"
+      }, {
+        "name" : "MQ",
+        "type" : "number",
+        "id" : "MQ",
+        "value" : "0.516"
+      }, {
+        "name" : "MHQ",
+        "type" : "number",
+        "id" : "MHQ",
+        "value" : "3.92"
+      }, {
+        "name" : "HQ2",
+        "type" : "number",
+        "id" : "HQ2",
+        "value" : "3.76"
+      }, {
+        "name" : "HQ5",
+        "type" : "number",
+        "id" : "HQ5",
+        "value" : "5.411"
+      }, {
+        "name" : "HQ10",
+        "type" : "number",
+        "id" : "HQ10",
+        "value" : "6.899"
+      }, {
+        "name" : "HQ20",
+        "type" : "number",
+        "id" : "HQ20",
+        "value" : "8.521"
+      }, {
+        "name" : "HQ50",
+        "type" : "number",
+        "id" : "HQ50",
+        "value" : "11.0"
+      }, {
+        "name" : "HQ100",
+        "type" : "number",
+        "id" : "HQ100",
+        "value" : "13.0"
+      }, {
+        "name" : "MNW",
+        "type" : "number",
+        "id" : "MNW",
+        "value" : "9.0"
+      }, {
+        "name" : "MW",
+        "type" : "number",
+        "id" : "MW",
+        "value" : "16.0"
+      }, {
+        "name" : "MHW",
+        "type" : "number",
+        "id" : "MHW",
+        "value" : "96.0"
+      }, {
+        "name" : "HW2",
+        "type" : "number",
+        "id" : "HW2",
+        "value" : "93.0"
+      }, {
+        "name" : "HW5",
+        "type" : "number",
+        "id" : "HW5",
+        "value" : "116.0"
+      }, {
+        "name" : "HW10",
+        "type" : "number",
+        "id" : "HW10",
+        "value" : "130.0"
+      }, {
+        "name" : "HW20",
+        "type" : "number",
+        "id" : "HW20",
+        "value" : "143.0"
+      }, {
+        "name" : "HW50",
+        "type" : "number",
+        "id" : "HW50",
+        "value" : "158.0"
+      }, {
+        "name" : "HW100",
+        "type" : "number",
+        "id" : "HW100",
+        "value" : "169.0"
+      }, {
+        "name" : "Warnpegel",
+        "type" : "text",
+        "id" : "Warnpegel",
+        "value" : "Nein"
+      }, {
+        "name" : "Wassertemperatur",
+        "type" : "text",
+        "id" : "Wassertemperatur",
+        "value" : "Nein"
+      }, {
+        "name" : "Darstellung_Wasserstand",
+        "type" : "text",
+        "id" : "Darstellung_Wasserstand",
+        "value" : "Wasserstand 1"
+      }, {
+        "name" : "Amtlich",
+        "type" : "text",
+        "id" : "Amtlich",
+        "value" : "Ja"
+      }, {
+        "name" : "ChangeFactor.W",
+        "type" : "number",
+        "id" : "ChangeFactor.W",
+        "value" : "3.0"
+      } ]
+    }
+  }, {
+    "type" : "Feature",
+    "geometry" : {"type":"Point","coordinates":[6.7542,49.3303]},
+    "properties" : {
+      "locationId" : "P.LUA.1151120",
+      "locationName" : "Pegel SLS-Roden",
+      "shortName" : "Pegel SLS-Roden",
+      "lat" : "49.33031056480636",
+      "lon" : "6.754176029468887",
+      "z" : "180.0",
+      "attributes" : [ {
+        "name" : "Betreiber",
+        "type" : "text",
+        "id" : "Betreiber",
+        "value" : "LUA"
+      }, {
+        "name" : "Warnung_Datenausfall",
+        "type" : "text",
+        "id" : "Warnung_Datenausfall",
+        "value" : "Nein"
+      }, {
+        "name" : "Typ",
+        "type" : "text",
+        "id" : "Typ",
+        "value" : "Gewässerkundlich"
+      }, {
+        "name" : "Gewaesser",
+        "type" : "text",
+        "id" : "Gewaesser",
+        "value" : "Ellbach"
+      }, {
+        "name" : "MNQ",
+        "type" : "number",
+        "id" : "MNQ",
+        "value" : "0.085"
+      }, {
+        "name" : "MQ",
+        "type" : "number",
+        "id" : "MQ",
+        "value" : "0.318"
+      }, {
+        "name" : "MHQ",
+        "type" : "number",
+        "id" : "MHQ",
+        "value" : "7.8"
+      }, {
+        "name" : "HQ2",
+        "type" : "number",
+        "id" : "HQ2",
+        "value" : "7.642"
+      }, {
+        "name" : "HQ5",
+        "type" : "number",
+        "id" : "HQ5",
+        "value" : "11.0"
+      }, {
+        "name" : "HQ10",
+        "type" : "number",
+        "id" : "HQ10",
+        "value" : "14.0"
+      }, {
+        "name" : "HQ20",
+        "type" : "number",
+        "id" : "HQ20",
+        "value" : "17.0"
+      }, {
+        "name" : "HQ50",
+        "type" : "number",
+        "id" : "HQ50",
+        "value" : "21.0"
+      }, {
+        "name" : "HQ100",
+        "type" : "number",
+        "id" : "HQ100",
+        "value" : "24.0"
+      }, {
+        "name" : "MNW",
+        "type" : "number",
+        "id" : "MNW",
+        "value" : "37.0"
+      }, {
+        "name" : "MW",
+        "type" : "number",
+        "id" : "MW",
+        "value" : "19.0"
+      }, {
+        "name" : "MHW",
+        "type" : "number",
+        "id" : "MHW",
+        "value" : "102.0"
+      }, {
+        "name" : "HW2",
+        "type" : "number",
+        "id" : "HW2",
+        "value" : "101.0"
+      }, {
+        "name" : "HW5",
+        "type" : "number",
+        "id" : "HW5",
+        "value" : "122.0"
+      }, {
+        "name" : "HW10",
+        "type" : "number",
+        "id" : "HW10",
+        "value" : "137.0"
+      }, {
+        "name" : "HW20",
+        "type" : "number",
+        "id" : "HW20",
+        "value" : "151.0"
+      }, {
+        "name" : "HW50",
+        "type" : "number",
+        "id" : "HW50",
+        "value" : "169.0"
+      }, {
+        "name" : "HW100",
+        "type" : "number",
+        "id" : "HW100",
+        "value" : "183.0"
+      }, {
+        "name" : "Warnpegel",
+        "type" : "text",
+        "id" : "Warnpegel",
+        "value" : "Nein"
+      }, {
+        "name" : "Wassertemperatur",
+        "type" : "text",
+        "id" : "Wassertemperatur",
+        "value" : "Nein"
+      }, {
+        "name" : "Darstellung_Wasserstand",
+        "type" : "text",
+        "id" : "Darstellung_Wasserstand",
+        "value" : "Wasserstand 1"
+      }, {
+        "name" : "Amtlich",
+        "type" : "text",
+        "id" : "Amtlich",
+        "value" : "Ja"
+      }, {
+        "name" : "ChangeFactor.W",
+        "type" : "number",
+        "id" : "ChangeFactor.W",
+        "value" : "3.0"
+      } ]
+    }
+  }, {
+    "type" : "Feature",
+    "geometry" : {"type":"Point","coordinates":[6.8706,49.2567]},
+    "properties" : {
+      "locationId" : "P.LUA.1162120",
+      "locationName" : "Pegel Völklingen",
+      "shortName" : "Pegel Völklingen",
+      "lat" : "49.25672407250182",
+      "lon" : "6.870646642440691",
+      "z" : "189.9",
+      "attributes" : [ {
+        "name" : "Betreiber",
+        "type" : "text",
+        "id" : "Betreiber",
+        "value" : "LUA"
+      }, {
+        "name" : "Warnung_Datenausfall",
+        "type" : "text",
+        "id" : "Warnung_Datenausfall",
+        "value" : "Nein"
+      }, {
+        "name" : "Typ",
+        "type" : "text",
+        "id" : "Typ",
+        "value" : "Gewässerkundlich"
+      }, {
+        "name" : "Gewaesser",
+        "type" : "text",
+        "id" : "Gewaesser",
+        "value" : "Köllerbach"
+      }, {
+        "name" : "MNQ",
+        "type" : "number",
+        "id" : "MNQ",
+        "value" : "0.234"
+      }, {
+        "name" : "MQ",
+        "type" : "number",
+        "id" : "MQ",
+        "value" : "1.13"
+      }, {
+        "name" : "MHQ",
+        "type" : "number",
+        "id" : "MHQ",
+        "value" : "24.7"
+      }, {
+        "name" : "HQ2",
+        "type" : "number",
+        "id" : "HQ2",
+        "value" : "24.0"
+      }, {
+        "name" : "HQ5",
+        "type" : "number",
+        "id" : "HQ5",
+        "value" : "35.0"
+      }, {
+        "name" : "HQ10",
+        "type" : "number",
+        "id" : "HQ10",
+        "value" : "45.0"
+      }, {
+        "name" : "HQ20",
+        "type" : "number",
+        "id" : "HQ20",
+        "value" : "55.0"
+      }, {
+        "name" : "HQ50",
+        "type" : "number",
+        "id" : "HQ50",
+        "value" : "71.0"
+      }, {
+        "name" : "HQ100",
+        "type" : "number",
+        "id" : "HQ100",
+        "value" : "85.0"
+      }, {
+        "name" : "MNW",
+        "type" : "number",
+        "id" : "MNW",
+        "value" : "41.0"
+      }, {
+        "name" : "MW",
+        "type" : "number",
+        "id" : "MW",
+        "value" : "64.0"
+      }, {
+        "name" : "MHW",
+        "type" : "number",
+        "id" : "MHW",
+        "value" : "182.0"
+      }, {
+        "name" : "HW2",
+        "type" : "number",
+        "id" : "HW2",
+        "value" : "180.0"
+      }, {
+        "name" : "HW5",
+        "type" : "number",
+        "id" : "HW5",
+        "value" : "206.0"
+      }, {
+        "name" : "HW10",
+        "type" : "number",
+        "id" : "HW10",
+        "value" : "226.0"
+      }, {
+        "name" : "HW20",
+        "type" : "number",
+        "id" : "HW20",
+        "value" : "245.0"
+      }, {
+        "name" : "HW50",
+        "type" : "number",
+        "id" : "HW50",
+        "value" : "272.0"
+      }, {
+        "name" : "HW100",
+        "type" : "number",
+        "id" : "HW100",
+        "value" : "295.0"
+      }, {
+        "name" : "Warnpegel",
+        "type" : "text",
+        "id" : "Warnpegel",
+        "value" : "Nein"
+      }, {
+        "name" : "Wassertemperatur",
+        "type" : "text",
+        "id" : "Wassertemperatur",
+        "value" : "Nein"
+      }, {
+        "name" : "Darstellung_Wasserstand",
+        "type" : "text",
+        "id" : "Darstellung_Wasserstand",
+        "value" : "Wasserstand 1"
+      }, {
+        "name" : "Amtlich",
+        "type" : "text",
+        "id" : "Amtlich",
+        "value" : "Ja"
+      }, {
+        "name" : "ChangeFactor.W",
+        "type" : "number",
+        "id" : "ChangeFactor.W",
+        "value" : "3.0"
+      } ]
+    }
+  }, {
+    "type" : "Feature",
+    "geometry" : {"type":"Point","coordinates":[6.9773,49.251]},
+    "properties" : {
+      "locationId" : "P.LUA.1171120",
+      "locationName" : "Pegel Sbr.-Rußhütte",
+      "shortName" : "Pegel Sbr.-Rußhütte",
+      "lat" : "49.251039160319515",
+      "lon" : "6.977271613665957",
+      "z" : "194.79",
+      "attributes" : [ {
+        "name" : "Betreiber",
+        "type" : "text",
+        "id" : "Betreiber",
+        "value" : "LUA"
+      }, {
+        "name" : "Warnung_Datenausfall",
+        "type" : "text",
+        "id" : "Warnung_Datenausfall",
+        "value" : "Nein"
+      }, {
+        "name" : "Typ",
+        "type" : "text",
+        "id" : "Typ",
+        "value" : "Gewässerkundlich"
+      }, {
+        "name" : "Gewaesser",
+        "type" : "text",
+        "id" : "Gewaesser",
+        "value" : "Fischbach"
+      }, {
+        "name" : "MNQ",
+        "type" : "number",
+        "id" : "MNQ",
+        "value" : "0.253"
+      }, {
+        "name" : "MQ",
+        "type" : "number",
+        "id" : "MQ",
+        "value" : "0.802"
+      }, {
+        "name" : "MHQ",
+        "type" : "number",
+        "id" : "MHQ",
+        "value" : "12.9"
+      }, {
+        "name" : "HQ2",
+        "type" : "number",
+        "id" : "HQ2",
+        "value" : "11.0"
+      }, {
+        "name" : "HQ5",
+        "type" : "number",
+        "id" : "HQ5",
+        "value" : "19.0"
+      }, {
+        "name" : "HQ10",
+        "type" : "number",
+        "id" : "HQ10",
+        "value" : "26.0"
+      }, {
+        "name" : "HQ20",
+        "type" : "number",
+        "id" : "HQ20",
+        "value" : "36.0"
+      }, {
+        "name" : "HQ50",
+        "type" : "number",
+        "id" : "HQ50",
+        "value" : "54.0"
+      }, {
+        "name" : "HQ100",
+        "type" : "number",
+        "id" : "HQ100",
+        "value" : "72.0"
+      }, {
+        "name" : "MNW",
+        "type" : "number",
+        "id" : "MNW",
+        "value" : "30.0"
+      }, {
+        "name" : "MW",
+        "type" : "number",
+        "id" : "MW",
+        "value" : "42.0"
+      }, {
+        "name" : "MHW",
+        "type" : "number",
+        "id" : "MHW",
+        "value" : "130.0"
+      }, {
+        "name" : "HW2",
+        "type" : "number",
+        "id" : "HW2",
+        "value" : "121.0"
+      }, {
+        "name" : "HW5",
+        "type" : "number",
+        "id" : "HW5",
+        "value" : "155.0"
+      }, {
+        "name" : "HW10",
+        "type" : "number",
+        "id" : "HW10",
+        "value" : "175.0"
+      }, {
+        "name" : "HW20",
+        "type" : "number",
+        "id" : "HW20",
+        "value" : "197.0"
+      }, {
+        "name" : "HW50",
+        "type" : "number",
+        "id" : "HW50",
+        "value" : "234.0"
+      }, {
+        "name" : "HW100",
+        "type" : "number",
+        "id" : "HW100",
+        "value" : "272.0"
+      }, {
+        "name" : "Warnpegel",
+        "type" : "text",
+        "id" : "Warnpegel",
+        "value" : "Nein"
+      }, {
+        "name" : "Wassertemperatur",
+        "type" : "text",
+        "id" : "Wassertemperatur",
+        "value" : "Nein"
+      }, {
+        "name" : "Darstellung_Wasserstand",
+        "type" : "text",
+        "id" : "Darstellung_Wasserstand",
+        "value" : "Wasserstand 1"
+      }, {
+        "name" : "Amtlich",
+        "type" : "text",
+        "id" : "Amtlich",
+        "value" : "Ja"
+      }, {
+        "name" : "ChangeFactor.W",
+        "type" : "number",
+        "id" : "ChangeFactor.W",
+        "value" : "3.0"
+      } ]
+    }
+  }, {
+    "type" : "Feature",
+    "geometry" : {"type":"Point","coordinates":[7.0064,49.2645]},
+    "properties" : {
+      "locationId" : "P.LUA.1181120",
+      "locationName" : "Pegel Jägersfreude",
+      "shortName" : "Pegel Jägersfreude",
+      "lat" : "49.26454438819357",
+      "lon" : "7.006369800128225",
+      "z" : "203.53",
+      "attributes" : [ {
+        "name" : "Betreiber",
+        "type" : "text",
+        "id" : "Betreiber",
+        "value" : "LUA"
+      }, {
+        "name" : "Warnung_Datenausfall",
+        "type" : "text",
+        "id" : "Warnung_Datenausfall",
+        "value" : "Nein"
+      }, {
+        "name" : "Typ",
+        "type" : "text",
+        "id" : "Typ",
+        "value" : "Gewässerkundlich"
+      }, {
+        "name" : "Gewaesser",
+        "type" : "text",
+        "id" : "Gewaesser",
+        "value" : "Sulzbach"
+      }, {
+        "name" : "MNQ",
+        "type" : "number",
+        "id" : "MNQ",
+        "value" : "0.064"
+      }, {
+        "name" : "MQ",
+        "type" : "number",
+        "id" : "MQ",
+        "value" : "0.241"
+      }, {
+        "name" : "MHQ",
+        "type" : "number",
+        "id" : "MHQ",
+        "value" : "10.2"
+      }, {
+        "name" : "HQ2",
+        "type" : "number",
+        "id" : "HQ2",
+        "value" : "8.916"
+      }, {
+        "name" : "HQ5",
+        "type" : "number",
+        "id" : "HQ5",
+        "value" : "11.0"
+      }, {
+        "name" : "HQ10",
+        "type" : "number",
+        "id" : "HQ10",
+        "value" : "13.0"
+      }, {
+        "name" : "HQ20",
+        "type" : "number",
+        "id" : "HQ20",
+        "value" : "15.0"
+      }, {
+        "name" : "HQ50",
+        "type" : "number",
+        "id" : "HQ50",
+        "value" : "17.0"
+      }, {
+        "name" : "HQ100",
+        "type" : "number",
+        "id" : "HQ100",
+        "value" : "19.0"
+      }, {
+        "name" : "MNW",
+        "type" : "number",
+        "id" : "MNW",
+        "value" : "17.0"
+      }, {
+        "name" : "MW",
+        "type" : "number",
+        "id" : "MW",
+        "value" : "30.0"
+      }, {
+        "name" : "MHW",
+        "type" : "number",
+        "id" : "MHW",
+        "value" : "165.0"
+      }, {
+        "name" : "HW2",
+        "type" : "number",
+        "id" : "HW2",
+        "value" : "156.0"
+      }, {
+        "name" : "HW5",
+        "type" : "number",
+        "id" : "HW5",
+        "value" : "170.0"
+      }, {
+        "name" : "HW10",
+        "type" : "number",
+        "id" : "HW10",
+        "value" : "183.0"
+      }, {
+        "name" : "HW20",
+        "type" : "number",
+        "id" : "HW20",
+        "value" : "195.0"
+      }, {
+        "name" : "HW50",
+        "type" : "number",
+        "id" : "HW50",
+        "value" : "206.0"
+      }, {
+        "name" : "HW100",
+        "type" : "number",
+        "id" : "HW100",
+        "value" : "215.0"
+      }, {
+        "name" : "Warnpegel",
+        "type" : "text",
+        "id" : "Warnpegel",
+        "value" : "Nein"
+      }, {
+        "name" : "Wassertemperatur",
+        "type" : "text",
+        "id" : "Wassertemperatur",
+        "value" : "Nein"
+      }, {
+        "name" : "Darstellung_Wasserstand",
+        "type" : "text",
+        "id" : "Darstellung_Wasserstand",
+        "value" : "Wasserstand 1"
+      }, {
+        "name" : "Amtlich",
+        "type" : "text",
+        "id" : "Amtlich",
+        "value" : "Ja"
+      }, {
+        "name" : "ChangeFactor.W",
+        "type" : "number",
+        "id" : "ChangeFactor.W",
+        "value" : "3.0"
+      } ]
+    }
+  }, {
+    "type" : "Feature",
+    "geometry" : {"type":"Point","coordinates":[7.0443,49.2242]},
+    "properties" : {
+      "locationId" : "P.LUA.1191120",
+      "locationName" : "Pegel Sbr.-Schafbrücke",
+      "shortName" : "Pegel Sbr.-Schafbrücke",
+      "lat" : "49.22416137420979",
+      "lon" : "7.044255592960578",
+      "z" : "193.76",
+      "attributes" : [ {
+        "name" : "Betreiber",
+        "type" : "text",
+        "id" : "Betreiber",
+        "value" : "LUA"
+      }, {
+        "name" : "Warnung_Datenausfall",
+        "type" : "text",
+        "id" : "Warnung_Datenausfall",
+        "value" : "Nein"
+      }, {
+        "name" : "Typ",
+        "type" : "text",
+        "id" : "Typ",
+        "value" : "Gewässerkundlich"
+      }, {
+        "name" : "Gewaesser",
+        "type" : "text",
+        "id" : "Gewaesser",
+        "value" : "Rohrbach"
+      }, {
+        "name" : "MNQ",
+        "type" : "number",
+        "id" : "MNQ",
+        "value" : "0.239"
+      }, {
+        "name" : "MQ",
+        "type" : "number",
+        "id" : "MQ",
+        "value" : "0.455"
+      }, {
+        "name" : "MHQ",
+        "type" : "number",
+        "id" : "MHQ",
+        "value" : "7.46"
+      }, {
+        "name" : "HQ2",
+        "type" : "number",
+        "id" : "HQ2",
+        "value" : "7.63"
+      }, {
+        "name" : "HQ5",
+        "type" : "number",
+        "id" : "HQ5",
+        "value" : "9.782"
+      }, {
+        "name" : "HQ10",
+        "type" : "number",
+        "id" : "HQ10",
+        "value" : "11.0"
+      }, {
+        "name" : "HQ20",
+        "type" : "number",
+        "id" : "HQ20",
+        "value" : "13.0"
+      }, {
+        "name" : "HQ50",
+        "type" : "number",
+        "id" : "HQ50",
+        "value" : "15.0"
+      }, {
+        "name" : "HQ100",
+        "type" : "number",
+        "id" : "HQ100",
+        "value" : "16.0"
+      }, {
+        "name" : "MNW",
+        "type" : "number",
+        "id" : "MNW",
+        "value" : "36.0"
+      }, {
+        "name" : "MW",
+        "type" : "number",
+        "id" : "MW",
+        "value" : "47.0"
+      }, {
+        "name" : "MHW",
+        "type" : "number",
+        "id" : "MHW",
+        "value" : "167.0"
+      }, {
+        "name" : "HW2",
+        "type" : "number",
+        "id" : "HW2",
+        "value" : "168.0"
+      }, {
+        "name" : "HW5",
+        "type" : "number",
+        "id" : "HW5",
+        "value" : "182.0"
+      }, {
+        "name" : "HW10",
+        "type" : "number",
+        "id" : "HW10",
+        "value" : "188.0"
+      }, {
+        "name" : "HW20",
+        "type" : "number",
+        "id" : "HW20",
+        "value" : "196.0"
+      }, {
+        "name" : "HW50",
+        "type" : "number",
+        "id" : "HW50",
+        "value" : "205.0"
+      }, {
+        "name" : "HW100",
+        "type" : "number",
+        "id" : "HW100",
+        "value" : "209.0"
+      }, {
+        "name" : "Warnpegel",
+        "type" : "text",
+        "id" : "Warnpegel",
+        "value" : "Nein"
+      }, {
+        "name" : "Wassertemperatur",
+        "type" : "text",
+        "id" : "Wassertemperatur",
+        "value" : "Nein"
+      }, {
+        "name" : "Darstellung_Wasserstand",
+        "type" : "text",
+        "id" : "Darstellung_Wasserstand",
+        "value" : "Wasserstand 1"
+      }, {
+        "name" : "Amtlich",
+        "type" : "text",
+        "id" : "Amtlich",
+        "value" : "Ja"
+      }, {
+        "name" : "ChangeFactor.W",
+        "type" : "number",
+        "id" : "ChangeFactor.W",
+        "value" : "3.0"
+      } ]
+    }
+  }, {
+    "type" : "Feature",
+    "geometry" : {"type":"Point","coordinates":[7.0582,49.2038]},
+    "properties" : {
+      "locationId" : "P.LUA.1201120",
+      "locationName" : "Pegel Fechingen",
+      "shortName" : "Pegel Fechingen",
+      "lat" : "49.20384992919007",
+      "lon" : "7.058209622031204",
+      "z" : "197.75",
+      "attributes" : [ {
+        "name" : "Betreiber",
+        "type" : "text",
+        "id" : "Betreiber",
+        "value" : "LUA"
+      }, {
+        "name" : "Warnung_Datenausfall",
+        "type" : "text",
+        "id" : "Warnung_Datenausfall",
+        "value" : "Nein"
+      }, {
+        "name" : "Typ",
+        "type" : "text",
+        "id" : "Typ",
+        "value" : "Gewässerkundlich"
+      }, {
+        "name" : "Gewaesser",
+        "type" : "text",
+        "id" : "Gewaesser",
+        "value" : "Saarbach"
+      }, {
+        "name" : "MNQ",
+        "type" : "number",
+        "id" : "MNQ",
+        "value" : "0.095"
+      }, {
+        "name" : "MQ",
+        "type" : "number",
+        "id" : "MQ",
+        "value" : "0.5"
+      }, {
+        "name" : "MHQ",
+        "type" : "number",
+        "id" : "MHQ",
+        "value" : "14.6"
+      }, {
+        "name" : "HQ2",
+        "type" : "number",
+        "id" : "HQ2",
+        "value" : "13.0"
+      }, {
+        "name" : "HQ5",
+        "type" : "number",
+        "id" : "HQ5",
+        "value" : "22.0"
+      }, {
+        "name" : "HQ10",
+        "type" : "number",
+        "id" : "HQ10",
+        "value" : "29.0"
+      }, {
+        "name" : "HQ20",
+        "type" : "number",
+        "id" : "HQ20",
+        "value" : "37.0"
+      }, {
+        "name" : "HQ50",
+        "type" : "number",
+        "id" : "HQ50",
+        "value" : "48.0"
+      }, {
+        "name" : "HQ100",
+        "type" : "number",
+        "id" : "HQ100",
+        "value" : "56.0"
+      }, {
+        "name" : "MNW",
+        "type" : "number",
+        "id" : "MNW",
+        "value" : "18.0"
+      }, {
+        "name" : "MW",
+        "type" : "number",
+        "id" : "MW",
+        "value" : "36.0"
+      }, {
+        "name" : "MHW",
+        "type" : "number",
+        "id" : "MHW",
+        "value" : "160.0"
+      }, {
+        "name" : "HW2",
+        "type" : "number",
+        "id" : "HW2",
+        "value" : "151.0"
+      }, {
+        "name" : "HW5",
+        "type" : "number",
+        "id" : "HW5",
+        "value" : "197.0"
+      }, {
+        "name" : "HW10",
+        "type" : "number",
+        "id" : "HW10",
+        "value" : "229.0"
+      }, {
+        "name" : "HW20",
+        "type" : "number",
+        "id" : "HW20",
+        "value" : "267.0"
+      }, {
+        "name" : "HW50",
+        "type" : "number",
+        "id" : "HW50",
+        "value" : "318.0"
+      }, {
+        "name" : "HW100",
+        "type" : "number",
+        "id" : "HW100",
+        "value" : "352.0"
+      }, {
+        "name" : "Warnpegel",
+        "type" : "text",
+        "id" : "Warnpegel",
+        "value" : "Nein"
+      }, {
+        "name" : "Wassertemperatur",
+        "type" : "text",
+        "id" : "Wassertemperatur",
+        "value" : "Nein"
+      }, {
+        "name" : "Darstellung_Wasserstand",
+        "type" : "text",
+        "id" : "Darstellung_Wasserstand",
+        "value" : "Wasserstand 1"
+      }, {
+        "name" : "Amtlich",
+        "type" : "text",
+        "id" : "Amtlich",
+        "value" : "Ja"
+      }, {
+        "name" : "ChangeFactor.W",
+        "type" : "number",
+        "id" : "ChangeFactor.W",
+        "value" : "3.0"
+      } ]
+    }
+  }, {
+    "type" : "Feature",
+    "geometry" : {"type":"Point","coordinates":[7.2546,49.2498]},
+    "properties" : {
+      "locationId" : "P.LUA.1211120",
+      "locationName" : "Pegel Lautzkirchen",
+      "shortName" : "Pegel Lautzkirchen",
+      "lat" : "49.249788280983914",
+      "lon" : "7.2546200317870415",
+      "z" : "217.45",
+      "attributes" : [ {
+        "name" : "Betreiber",
+        "type" : "text",
+        "id" : "Betreiber",
+        "value" : "LUA"
+      }, {
+        "name" : "Warnung_Datenausfall",
+        "type" : "text",
+        "id" : "Warnung_Datenausfall",
+        "value" : "Nein"
+      }, {
+        "name" : "Typ",
+        "type" : "text",
+        "id" : "Typ",
+        "value" : "Gewässerkundlich"
+      }, {
+        "name" : "Gewaesser",
+        "type" : "text",
+        "id" : "Gewaesser",
+        "value" : "Würzbach"
+      }, {
+        "name" : "MNQ",
+        "type" : "number",
+        "id" : "MNQ",
+        "value" : "0.121"
+      }, {
+        "name" : "MQ",
+        "type" : "number",
+        "id" : "MQ",
+        "value" : "0.327"
+      }, {
+        "name" : "MHQ",
+        "type" : "number",
+        "id" : "MHQ",
+        "value" : "3.9"
+      }, {
+        "name" : "HQ2",
+        "type" : "number",
+        "id" : "HQ2",
+        "value" : "3.106"
+      }, {
+        "name" : "HQ5",
+        "type" : "number",
+        "id" : "HQ5",
+        "value" : "5.044"
+      }, {
+        "name" : "HQ10",
+        "type" : "number",
+        "id" : "HQ10",
+        "value" : "7.258"
+      }, {
+        "name" : "HQ20",
+        "type" : "number",
+        "id" : "HQ20",
+        "value" : "10.0"
+      }, {
+        "name" : "HQ50",
+        "type" : "number",
+        "id" : "HQ50",
+        "value" : "16.0"
+      }, {
+        "name" : "HQ100",
+        "type" : "number",
+        "id" : "HQ100",
+        "value" : "23.0"
+      }, {
+        "name" : "MNW",
+        "type" : "number",
+        "id" : "MNW",
+        "value" : "24.0"
+      }, {
+        "name" : "MW",
+        "type" : "number",
+        "id" : "MW",
+        "value" : "31.0"
+      }, {
+        "name" : "MHW",
+        "type" : "number",
+        "id" : "MHW",
+        "value" : "103.0"
+      }, {
+        "name" : "HW2",
+        "type" : "number",
+        "id" : "HW2",
+        "value" : "92.0"
+      }, {
+        "name" : "HW5",
+        "type" : "number",
+        "id" : "HW5",
+        "value" : "111.0"
+      }, {
+        "name" : "HW10",
+        "type" : "number",
+        "id" : "HW10",
+        "value" : "120.0"
+      }, {
+        "name" : "HW20",
+        "type" : "number",
+        "id" : "HW20",
+        "value" : "126.0"
+      }, {
+        "name" : "HW50",
+        "type" : "number",
+        "id" : "HW50",
+        "value" : "135.0"
+      }, {
+        "name" : "HW100",
+        "type" : "number",
+        "id" : "HW100",
+        "value" : "145.0"
+      }, {
+        "name" : "Warnpegel",
+        "type" : "text",
+        "id" : "Warnpegel",
+        "value" : "Nein"
+      }, {
+        "name" : "Wassertemperatur",
+        "type" : "text",
+        "id" : "Wassertemperatur",
+        "value" : "Nein"
+      }, {
+        "name" : "Darstellung_Wasserstand",
+        "type" : "text",
+        "id" : "Darstellung_Wasserstand",
+        "value" : "Wasserstand 1"
+      }, {
+        "name" : "Amtlich",
+        "type" : "text",
+        "id" : "Amtlich",
+        "value" : "Ja"
+      }, {
+        "name" : "ChangeFactor.W",
+        "type" : "number",
+        "id" : "ChangeFactor.W",
+        "value" : "3.0"
+      } ]
+    }
+  }, {
+    "type" : "Feature",
+    "geometry" : {"type":"Point","coordinates":[7.2353,49.1544]},
+    "properties" : {
+      "locationId" : "P.LUA.1221120",
+      "locationName" : "Pegel Walsheim",
+      "shortName" : "Pegel Walsheim",
+      "lat" : "49.154362292916275",
+      "lon" : "7.235263613720388",
+      "z" : "242.73",
+      "attributes" : [ {
+        "name" : "Betreiber",
+        "type" : "text",
+        "id" : "Betreiber",
+        "value" : "LUA"
+      }, {
+        "name" : "Warnung_Datenausfall",
+        "type" : "text",
+        "id" : "Warnung_Datenausfall",
+        "value" : "Nein"
+      }, {
+        "name" : "Typ",
+        "type" : "text",
+        "id" : "Typ",
+        "value" : "Gewässerkundlich"
+      }, {
+        "name" : "Gewaesser",
+        "type" : "text",
+        "id" : "Gewaesser",
+        "value" : "Hetschenbach"
+      }, {
+        "name" : "MNQ",
+        "type" : "number",
+        "id" : "MNQ",
+        "value" : "0.027"
+      }, {
+        "name" : "MQ",
+        "type" : "number",
+        "id" : "MQ",
+        "value" : "0.11"
+      }, {
+        "name" : "MHQ",
+        "type" : "number",
+        "id" : "MHQ",
+        "value" : "1.92"
+      }, {
+        "name" : "HQ2",
+        "type" : "number",
+        "id" : "HQ2",
+        "value" : "2.49"
+      }, {
+        "name" : "HQ5",
+        "type" : "number",
+        "id" : "HQ5",
+        "value" : "3.201"
+      }, {
+        "name" : "HQ10",
+        "type" : "number",
+        "id" : "HQ10",
+        "value" : "3.715"
+      }, {
+        "name" : "HQ20",
+        "type" : "number",
+        "id" : "HQ20",
+        "value" : "4.185"
+      }, {
+        "name" : "HQ50",
+        "type" : "number",
+        "id" : "HQ50",
+        "value" : "4.807"
+      }, {
+        "name" : "HQ100",
+        "type" : "number",
+        "id" : "HQ100",
+        "value" : "5.254"
+      }, {
+        "name" : "MNW",
+        "type" : "number",
+        "id" : "MNW",
+        "value" : "16.0"
+      }, {
+        "name" : "MW",
+        "type" : "number",
+        "id" : "MW",
+        "value" : "27.0"
+      }, {
+        "name" : "MHW",
+        "type" : "number",
+        "id" : "MHW",
+        "value" : "85.0"
+      }, {
+        "name" : "HW2",
+        "type" : "number",
+        "id" : "HW2",
+        "value" : "91.0"
+      }, {
+        "name" : "HW5",
+        "type" : "number",
+        "id" : "HW5",
+        "value" : "100.0"
+      }, {
+        "name" : "HW10",
+        "type" : "number",
+        "id" : "HW10",
+        "value" : "104.0"
+      }, {
+        "name" : "HW20",
+        "type" : "number",
+        "id" : "HW20",
+        "value" : "108.0"
+      }, {
+        "name" : "HW50",
+        "type" : "number",
+        "id" : "HW50",
+        "value" : "114.0"
+      }, {
+        "name" : "HW100",
+        "type" : "number",
+        "id" : "HW100",
+        "value" : "117.0"
+      }, {
+        "name" : "Warnpegel",
+        "type" : "text",
+        "id" : "Warnpegel",
+        "value" : "Nein"
+      }, {
+        "name" : "Wassertemperatur",
+        "type" : "text",
+        "id" : "Wassertemperatur",
+        "value" : "Nein"
+      }, {
+        "name" : "Darstellung_Wasserstand",
+        "type" : "text",
+        "id" : "Darstellung_Wasserstand",
+        "value" : "Wasserstand 1"
+      }, {
+        "name" : "Amtlich",
+        "type" : "text",
+        "id" : "Amtlich",
+        "value" : "Ja"
+      }, {
+        "name" : "ChangeFactor.W",
+        "type" : "number",
+        "id" : "ChangeFactor.W",
+        "value" : "3.0"
+      } ]
+    }
+  }, {
+    "type" : "Feature",
+    "geometry" : {"type":"Point","coordinates":[7.1431,49.588]},
+    "properties" : {
+      "locationId" : "P.LUA.1231120",
+      "locationName" : "Pegel Nohfelden",
+      "shortName" : "Pegel Nohfelden",
+      "lat" : "49.58795973074495",
+      "lon" : "7.143082893295156",
+      "z" : "347.9",
+      "attributes" : [ {
+        "name" : "Betreiber",
+        "type" : "text",
+        "id" : "Betreiber",
+        "value" : "LUA"
+      }, {
+        "name" : "Warnung_Datenausfall",
+        "type" : "text",
+        "id" : "Warnung_Datenausfall",
+        "value" : "Ja"
+      }, {
+        "name" : "Typ",
+        "type" : "text",
+        "id" : "Typ",
+        "value" : "Vorhersage"
+      }, {
+        "name" : "Gewaesser",
+        "type" : "text",
+        "id" : "Gewaesser",
+        "value" : "Nahe"
+      }, {
+        "name" : "MNQ",
+        "type" : "number",
+        "id" : "MNQ",
+        "value" : "0.099"
+      }, {
+        "name" : "MQ",
+        "type" : "number",
+        "id" : "MQ",
+        "value" : "1.74"
+      }, {
+        "name" : "MHQ",
+        "type" : "number",
+        "id" : "MHQ",
+        "value" : "53.1"
+      }, {
+        "name" : "HQ2",
+        "type" : "number",
+        "id" : "HQ2",
+        "value" : "58.0"
+      }, {
+        "name" : "HQ5",
+        "type" : "number",
+        "id" : "HQ5",
+        "value" : "80.0"
+      }, {
+        "name" : "HQ10",
+        "type" : "number",
+        "id" : "HQ10",
+        "value" : "96.0"
+      }, {
+        "name" : "HQ20",
+        "type" : "number",
+        "id" : "HQ20",
+        "value" : "111.0"
+      }, {
+        "name" : "HQ50",
+        "type" : "number",
+        "id" : "HQ50",
+        "value" : "131.0"
+      }, {
+        "name" : "HQ100",
+        "type" : "number",
+        "id" : "HQ100",
+        "value" : "145.0"
+      }, {
+        "name" : "MNW",
+        "type" : "number",
+        "id" : "MNW",
+        "value" : "35.0"
+      }, {
+        "name" : "MW",
+        "type" : "number",
+        "id" : "MW",
+        "value" : "66.0"
+      }, {
+        "name" : "MHW",
+        "type" : "number",
+        "id" : "MHW",
+        "value" : "193.0"
+      }, {
+        "name" : "HW2",
+        "type" : "number",
+        "id" : "HW2",
+        "value" : "197.0"
+      }, {
+        "name" : "HW5",
+        "type" : "number",
+        "id" : "HW5",
+        "value" : "217.0"
+      }, {
+        "name" : "HW10",
+        "type" : "number",
+        "id" : "HW10",
+        "value" : "229.0"
+      }, {
+        "name" : "HW20",
+        "type" : "number",
+        "id" : "HW20",
+        "value" : "243.0"
+      }, {
+        "name" : "HW50",
+        "type" : "number",
+        "id" : "HW50",
+        "value" : "260.0"
+      }, {
+        "name" : "HW100",
+        "type" : "number",
+        "id" : "HW100",
+        "value" : "272.0"
+      }, {
+        "name" : "HW_MH_1",
+        "type" : "number",
+        "id" : "HW_MH_1",
+        "value" : "140.0"
+      }, {
+        "name" : "HW_MH_2",
+        "type" : "number",
+        "id" : "HW_MH_2",
+        "value" : "190.0"
+      }, {
+        "name" : "HW_MH_3",
+        "type" : "number",
+        "id" : "HW_MH_3",
+        "value" : "210.0"
+      }, {
+        "name" : "HW_MH_4",
+        "type" : "number",
+        "id" : "HW_MH_4",
+        "value" : "250.0"
+      }, {
+        "name" : "Warnpegel",
+        "type" : "text",
+        "id" : "Warnpegel",
+        "value" : "Ja"
+      }, {
+        "name" : "Wassertemperatur",
+        "type" : "text",
+        "id" : "Wassertemperatur",
+        "value" : "Nein"
+      }, {
+        "name" : "Darstellung_Wasserstand",
+        "type" : "text",
+        "id" : "Darstellung_Wasserstand",
+        "value" : "Wasserstand 1"
+      }, {
+        "name" : "Amtlich",
+        "type" : "text",
+        "id" : "Amtlich",
+        "value" : "Ja"
+      }, {
+        "name" : "ChangeFactor.W",
+        "type" : "number",
+        "id" : "ChangeFactor.W",
+        "value" : "3.0"
+      } ]
+    }
+  }, {
+    "type" : "Feature",
+    "geometry" : {"type":"Point","coordinates":[7.0651,49.5749]},
+    "properties" : {
+      "locationId" : "P.LUA.1241120",
+      "locationName" : "Pegel Eckelhausen",
+      "shortName" : "Pegel Eckelhausen",
+      "lat" : "49.574897411586214",
+      "lon" : "7.065076260660066",
+      "z" : "401.42",
+      "attributes" : [ {
+        "name" : "Betreiber",
+        "type" : "text",
+        "id" : "Betreiber",
+        "value" : "LUA"
+      }, {
+        "name" : "Warnung_Datenausfall",
+        "type" : "text",
+        "id" : "Warnung_Datenausfall",
+        "value" : "Nein"
+      }, {
+        "name" : "Typ",
+        "type" : "text",
+        "id" : "Typ",
+        "value" : "Überwachung"
+      }, {
+        "name" : "Gewaesser",
+        "type" : "text",
+        "id" : "Gewaesser",
+        "value" : "Bos"
+      }, {
+        "name" : "MNQ",
+        "type" : "number",
+        "id" : "MNQ",
+        "value" : "0.008"
+      }, {
+        "name" : "MQ",
+        "type" : "number",
+        "id" : "MQ",
+        "value" : "0.112"
+      }, {
+        "name" : "MHQ",
+        "type" : "number",
+        "id" : "MHQ",
+        "value" : "2.38"
+      }, {
+        "name" : "HQ2",
+        "type" : "number",
+        "id" : "HQ2",
+        "value" : "2.648"
+      }, {
+        "name" : "HQ5",
+        "type" : "number",
+        "id" : "HQ5",
+        "value" : "3.201"
+      }, {
+        "name" : "HQ10",
+        "type" : "number",
+        "id" : "HQ10",
+        "value" : "3.585"
+      }, {
+        "name" : "HQ20",
+        "type" : "number",
+        "id" : "HQ20",
+        "value" : "3.93"
+      }, {
+        "name" : "HQ50",
+        "type" : "number",
+        "id" : "HQ50",
+        "value" : "4.376"
+      }, {
+        "name" : "HQ100",
+        "type" : "number",
+        "id" : "HQ100",
+        "value" : "4.69"
+      }, {
+        "name" : "MNW",
+        "type" : "number",
+        "id" : "MNW",
+        "value" : "4.0"
+      }, {
+        "name" : "MW",
+        "type" : "number",
+        "id" : "MW",
+        "value" : "19.0"
+      }, {
+        "name" : "MHW",
+        "type" : "number",
+        "id" : "MHW",
+        "value" : "82.0"
+      }, {
+        "name" : "HW2",
+        "type" : "number",
+        "id" : "HW2",
+        "value" : "86.0"
+      }, {
+        "name" : "HW5",
+        "type" : "number",
+        "id" : "HW5",
+        "value" : "97.0"
+      }, {
+        "name" : "HW10",
+        "type" : "number",
+        "id" : "HW10",
+        "value" : "103.0"
+      }, {
+        "name" : "HW20",
+        "type" : "number",
+        "id" : "HW20",
+        "value" : "108.0"
+      }, {
+        "name" : "HW50",
+        "type" : "number",
+        "id" : "HW50",
+        "value" : "114.0"
+      }, {
+        "name" : "HW100",
+        "type" : "number",
+        "id" : "HW100",
+        "value" : "118.0"
+      }, {
+        "name" : "Warnpegel",
+        "type" : "text",
+        "id" : "Warnpegel",
+        "value" : "Nein"
+      }, {
+        "name" : "Wassertemperatur",
+        "type" : "text",
+        "id" : "Wassertemperatur",
+        "value" : "Nein"
+      }, {
+        "name" : "Darstellung_Wasserstand",
+        "type" : "text",
+        "id" : "Darstellung_Wasserstand",
+        "value" : "Wasserstand 1"
+      }, {
+        "name" : "Amtlich",
+        "type" : "text",
+        "id" : "Amtlich",
+        "value" : "Ja"
+      }, {
+        "name" : "ChangeFactor.W",
+        "type" : "number",
+        "id" : "ChangeFactor.W",
+        "value" : "3.0"
+      } ]
+    }
+  }, {
+    "type" : "Feature",
+    "geometry" : {"type":"Point","coordinates":[7.092,49.5645]},
+    "properties" : {
+      "locationId" : "P.LUA.1251120",
+      "locationName" : "Pegel Gonnesweiler",
+      "shortName" : "Pegel Gonnesweiler",
+      "lat" : "49.56447821081895",
+      "lon" : "7.092014361287777",
+      "z" : "372.4",
+      "attributes" : [ {
+        "name" : "Betreiber",
+        "type" : "text",
+        "id" : "Betreiber",
+        "value" : "LUA"
+      }, {
+        "name" : "Warnung_Datenausfall",
+        "type" : "text",
+        "id" : "Warnung_Datenausfall",
+        "value" : "Nein"
+      }, {
+        "name" : "Typ",
+        "type" : "text",
+        "id" : "Typ",
+        "value" : "Überwachung"
+      }, {
+        "name" : "Gewaesser",
+        "type" : "text",
+        "id" : "Gewaesser",
+        "value" : "Bos"
+      }, {
+        "name" : "MNQ",
+        "type" : "number",
+        "id" : "MNQ",
+        "value" : "0.003"
+      }, {
+        "name" : "MQ",
+        "type" : "number",
+        "id" : "MQ",
+        "value" : "0.199"
+      }, {
+        "name" : "MHQ",
+        "type" : "number",
+        "id" : "MHQ",
+        "value" : "2.49"
+      }, {
+        "name" : "HQ2",
+        "type" : "number",
+        "id" : "HQ2",
+        "value" : "2.417"
+      }, {
+        "name" : "HQ5",
+        "type" : "number",
+        "id" : "HQ5",
+        "value" : "3.125"
+      }, {
+        "name" : "HQ10",
+        "type" : "number",
+        "id" : "HQ10",
+        "value" : "3.747"
+      }, {
+        "name" : "HQ20",
+        "type" : "number",
+        "id" : "HQ20",
+        "value" : "4.413"
+      }, {
+        "name" : "HQ50",
+        "type" : "number",
+        "id" : "HQ50",
+        "value" : "5.465"
+      }, {
+        "name" : "HQ100",
+        "type" : "number",
+        "id" : "HQ100",
+        "value" : "6.36"
+      }, {
+        "name" : "MNW",
+        "type" : "number",
+        "id" : "MNW",
+        "value" : "2.0"
+      }, {
+        "name" : "MW",
+        "type" : "number",
+        "id" : "MW",
+        "value" : "19.0"
+      }, {
+        "name" : "MHW",
+        "type" : "number",
+        "id" : "MHW",
+        "value" : "71.0"
+      }, {
+        "name" : "HW2",
+        "type" : "number",
+        "id" : "HW2",
+        "value" : "71.0"
+      }, {
+        "name" : "HW5",
+        "type" : "number",
+        "id" : "HW5",
+        "value" : "79.0"
+      }, {
+        "name" : "HW10",
+        "type" : "number",
+        "id" : "HW10",
+        "value" : "85.0"
+      }, {
+        "name" : "HW20",
+        "type" : "number",
+        "id" : "HW20",
+        "value" : "92.0"
+      }, {
+        "name" : "HW50",
+        "type" : "number",
+        "id" : "HW50",
+        "value" : "101.0"
+      }, {
+        "name" : "HW100",
+        "type" : "number",
+        "id" : "HW100",
+        "value" : "107.0"
+      }, {
+        "name" : "Warnpegel",
+        "type" : "text",
+        "id" : "Warnpegel",
+        "value" : "Nein"
+      }, {
+        "name" : "Wassertemperatur",
+        "type" : "text",
+        "id" : "Wassertemperatur",
+        "value" : "Nein"
+      }, {
+        "name" : "Darstellung_Wasserstand",
+        "type" : "text",
+        "id" : "Darstellung_Wasserstand",
+        "value" : "Wasserstand 1"
+      }, {
+        "name" : "Amtlich",
+        "type" : "text",
+        "id" : "Amtlich",
+        "value" : "Ja"
+      }, {
+        "name" : "ChangeFactor.W",
+        "type" : "number",
+        "id" : "ChangeFactor.W",
+        "value" : "3.0"
+      } ]
+    }
+  }, {
+    "type" : "Feature",
+    "geometry" : {"type":"Point","coordinates":[6.9002,49.5307]},
+    "properties" : {
+      "locationId" : "P.LUA.1261120",
+      "locationName" : "Pegel Dagstuhl",
+      "shortName" : "Pegel Dagstuhl",
+      "lat" : "49.53074930334535",
+      "lon" : "6.900156140182927",
+      "z" : "267.83",
+      "attributes" : [ {
+        "name" : "Betreiber",
+        "type" : "text",
+        "id" : "Betreiber",
+        "value" : "LUA"
+      }, {
+        "name" : "Warnung_Datenausfall",
+        "type" : "text",
+        "id" : "Warnung_Datenausfall",
+        "value" : "Ja"
+      }, {
+        "name" : "Typ",
+        "type" : "text",
+        "id" : "Typ",
+        "value" : "Vorhersage"
+      }, {
+        "name" : "Gewaesser",
+        "type" : "text",
+        "id" : "Gewaesser",
+        "value" : "Löster"
+      }, {
+        "name" : "MNQ",
+        "type" : "number",
+        "id" : "MNQ",
+        "value" : "0.118"
+      }, {
+        "name" : "MQ",
+        "type" : "number",
+        "id" : "MQ",
+        "value" : "1.21"
+      }, {
+        "name" : "MHQ",
+        "type" : "number",
+        "id" : "MHQ",
+        "value" : "14.7"
+      }, {
+        "name" : "HQ2",
+        "type" : "number",
+        "id" : "HQ2",
+        "value" : "16.0"
+      }, {
+        "name" : "HQ5",
+        "type" : "number",
+        "id" : "HQ5",
+        "value" : "20.0"
+      }, {
+        "name" : "HQ10",
+        "type" : "number",
+        "id" : "HQ10",
+        "value" : "23.0"
+      }, {
+        "name" : "HQ20",
+        "type" : "number",
+        "id" : "HQ20",
+        "value" : "25.0"
+      }, {
+        "name" : "HQ50",
+        "type" : "number",
+        "id" : "HQ50",
+        "value" : "29.0"
+      }, {
+        "name" : "HQ100",
+        "type" : "number",
+        "id" : "HQ100",
+        "value" : "31.0"
+      }, {
+        "name" : "MNW",
+        "type" : "number",
+        "id" : "MNW",
+        "value" : "1.0"
+      }, {
+        "name" : "MW",
+        "type" : "number",
+        "id" : "MW",
+        "value" : "33.0"
+      }, {
+        "name" : "MHW",
+        "type" : "number",
+        "id" : "MHW",
+        "value" : "119.0"
+      }, {
+        "name" : "HW2",
+        "type" : "number",
+        "id" : "HW2",
+        "value" : "126.0"
+      }, {
+        "name" : "HW5",
+        "type" : "number",
+        "id" : "HW5",
+        "value" : "148.0"
+      }, {
+        "name" : "HW10",
+        "type" : "number",
+        "id" : "HW10",
+        "value" : "164.0"
+      }, {
+        "name" : "HW20",
+        "type" : "number",
+        "id" : "HW20",
+        "value" : "175.0"
+      }, {
+        "name" : "HW50",
+        "type" : "number",
+        "id" : "HW50",
+        "value" : "196.0"
+      }, {
+        "name" : "HW100",
+        "type" : "number",
+        "id" : "HW100",
+        "value" : "205.0"
+      }, {
+        "name" : "HW_MH_1",
+        "type" : "number",
+        "id" : "HW_MH_1",
+        "value" : "100.0"
+      }, {
+        "name" : "HW_MH_2",
+        "type" : "number",
+        "id" : "HW_MH_2",
+        "value" : "140.0"
+      }, {
+        "name" : "HW_MH_3",
+        "type" : "number",
+        "id" : "HW_MH_3",
+        "value" : "165.0"
+      }, {
+        "name" : "HW_MH_4",
+        "type" : "number",
+        "id" : "HW_MH_4",
+        "value" : "200.0"
+      }, {
+        "name" : "Warnpegel",
+        "type" : "text",
+        "id" : "Warnpegel",
+        "value" : "Ja"
+      }, {
+        "name" : "Wassertemperatur",
+        "type" : "text",
+        "id" : "Wassertemperatur",
+        "value" : "Nein"
+      }, {
+        "name" : "Darstellung_Wasserstand",
+        "type" : "text",
+        "id" : "Darstellung_Wasserstand",
+        "value" : "Wasserstand 1"
+      }, {
+        "name" : "Amtlich",
+        "type" : "text",
+        "id" : "Amtlich",
+        "value" : "Ja"
+      }, {
+        "name" : "ChangeFactor.W",
+        "type" : "number",
+        "id" : "ChangeFactor.W",
+        "value" : "3.0"
+      } ]
+    }
+  }, {
+    "type" : "Feature",
+    "geometry" : {"type":"Point","coordinates":[6.8745,49.5953]},
+    "properties" : {
+      "locationId" : "P.LUA.1271120",
+      "locationName" : "Pegel Schieferstollen",
+      "shortName" : "Pegel Schieferstollen",
+      "lat" : "49.59531157634004",
+      "lon" : "6.8745498098617395",
+      "z" : "344.48",
+      "attributes" : [ {
+        "name" : "Betreiber",
+        "type" : "text",
+        "id" : "Betreiber",
+        "value" : "LUA"
+      }, {
+        "name" : "Warnung_Datenausfall",
+        "type" : "text",
+        "id" : "Warnung_Datenausfall",
+        "value" : "Nein"
+      }, {
+        "name" : "Typ",
+        "type" : "text",
+        "id" : "Typ",
+        "value" : "Gewässerkundlich"
+      }, {
+        "name" : "Gewaesser",
+        "type" : "text",
+        "id" : "Gewaesser",
+        "value" : "Wadrill"
+      }, {
+        "name" : "MNQ",
+        "type" : "number",
+        "id" : "MNQ",
+        "value" : "0.105"
+      }, {
+        "name" : "MQ",
+        "type" : "number",
+        "id" : "MQ",
+        "value" : "0.873"
+      }, {
+        "name" : "MHQ",
+        "type" : "number",
+        "id" : "MHQ",
+        "value" : "11.2"
+      }, {
+        "name" : "HQ2",
+        "type" : "number",
+        "id" : "HQ2",
+        "value" : "11.0"
+      }, {
+        "name" : "HQ5",
+        "type" : "number",
+        "id" : "HQ5",
+        "value" : "16.0"
+      }, {
+        "name" : "HQ10",
+        "type" : "number",
+        "id" : "HQ10",
+        "value" : "20.0"
+      }, {
+        "name" : "HQ20",
+        "type" : "number",
+        "id" : "HQ20",
+        "value" : "24.0"
+      }, {
+        "name" : "HQ50",
+        "type" : "number",
+        "id" : "HQ50",
+        "value" : "29.0"
+      }, {
+        "name" : "HQ100",
+        "type" : "number",
+        "id" : "HQ100",
+        "value" : "32.0"
+      }, {
+        "name" : "MNW",
+        "type" : "number",
+        "id" : "MNW",
+        "value" : "8.0"
+      }, {
+        "name" : "MW",
+        "type" : "number",
+        "id" : "MW",
+        "value" : "22.0"
+      }, {
+        "name" : "MHW",
+        "type" : "number",
+        "id" : "MHW",
+        "value" : "92.0"
+      }, {
+        "name" : "HW2",
+        "type" : "number",
+        "id" : "HW2",
+        "value" : "91.0"
+      }, {
+        "name" : "HW5",
+        "type" : "number",
+        "id" : "HW5",
+        "value" : "108.0"
+      }, {
+        "name" : "HW10",
+        "type" : "number",
+        "id" : "HW10",
+        "value" : "120.0"
+      }, {
+        "name" : "HW20",
+        "type" : "number",
+        "id" : "HW20",
+        "value" : "132.0"
+      }, {
+        "name" : "HW50",
+        "type" : "number",
+        "id" : "HW50",
+        "value" : "146.0"
+      }, {
+        "name" : "HW100",
+        "type" : "number",
+        "id" : "HW100",
+        "value" : "154.0"
+      }, {
+        "name" : "Warnpegel",
+        "type" : "text",
+        "id" : "Warnpegel",
+        "value" : "Nein"
+      }, {
+        "name" : "Wassertemperatur",
+        "type" : "text",
+        "id" : "Wassertemperatur",
+        "value" : "Nein"
+      }, {
+        "name" : "Darstellung_Wasserstand",
+        "type" : "text",
+        "id" : "Darstellung_Wasserstand",
+        "value" : "Wasserstand 1"
+      }, {
+        "name" : "Amtlich",
+        "type" : "text",
+        "id" : "Amtlich",
+        "value" : "Ja"
+      }, {
+        "name" : "ChangeFactor.W",
+        "type" : "number",
+        "id" : "ChangeFactor.W",
+        "value" : "3.0"
+      } ]
+    }
+  }, {
+    "type" : "Feature",
+    "geometry" : {"type":"Point","coordinates":[6.8939,49.5348]},
+    "properties" : {
+      "locationId" : "P.LUA.1281120",
+      "locationName" : "Pegel Wadern",
+      "shortName" : "Pegel Wadern",
+      "lat" : "49.53482831222302",
+      "lon" : "6.893941109300721",
+      "z" : "266.93",
+      "attributes" : [ {
+        "name" : "Betreiber",
+        "type" : "text",
+        "id" : "Betreiber",
+        "value" : "LUA"
+      }, {
+        "name" : "Warnung_Datenausfall",
+        "type" : "text",
+        "id" : "Warnung_Datenausfall",
+        "value" : "Ja"
+      }, {
+        "name" : "Typ",
+        "type" : "text",
+        "id" : "Typ",
+        "value" : "Vorhersage"
+      }, {
+        "name" : "Gewaesser",
+        "type" : "text",
+        "id" : "Gewaesser",
+        "value" : "Wadrill"
+      }, {
+        "name" : "MNQ",
+        "type" : "number",
+        "id" : "MNQ",
+        "value" : "0.142"
+      }, {
+        "name" : "MQ",
+        "type" : "number",
+        "id" : "MQ",
+        "value" : "1.26"
+      }, {
+        "name" : "MHQ",
+        "type" : "number",
+        "id" : "MHQ",
+        "value" : "20.7"
+      }, {
+        "name" : "HQ2",
+        "type" : "number",
+        "id" : "HQ2",
+        "value" : "21.0"
+      }, {
+        "name" : "HQ5",
+        "type" : "number",
+        "id" : "HQ5",
+        "value" : "30.0"
+      }, {
+        "name" : "HQ10",
+        "type" : "number",
+        "id" : "HQ10",
+        "value" : "35.0"
+      }, {
+        "name" : "HQ20",
+        "type" : "number",
+        "id" : "HQ20",
+        "value" : "41.0"
+      }, {
+        "name" : "HQ50",
+        "type" : "number",
+        "id" : "HQ50",
+        "value" : "48.0"
+      }, {
+        "name" : "HQ100",
+        "type" : "number",
+        "id" : "HQ100",
+        "value" : "54.0"
+      }, {
+        "name" : "MNW",
+        "type" : "number",
+        "id" : "MNW",
+        "value" : "7.0"
+      }, {
+        "name" : "MW",
+        "type" : "number",
+        "id" : "MW",
+        "value" : "54.0"
+      }, {
+        "name" : "MHW",
+        "type" : "number",
+        "id" : "MHW",
+        "value" : "142.0"
+      }, {
+        "name" : "HW2",
+        "type" : "number",
+        "id" : "HW2",
+        "value" : "143.0"
+      }, {
+        "name" : "HW5",
+        "type" : "number",
+        "id" : "HW5",
+        "value" : "171.0"
+      }, {
+        "name" : "HW10",
+        "type" : "number",
+        "id" : "HW10",
+        "value" : "186.0"
+      }, {
+        "name" : "HW20",
+        "type" : "number",
+        "id" : "HW20",
+        "value" : "204.0"
+      }, {
+        "name" : "HW50",
+        "type" : "number",
+        "id" : "HW50",
+        "value" : "226.0"
+      }, {
+        "name" : "HW100",
+        "type" : "number",
+        "id" : "HW100",
+        "value" : "244.0"
+      }, {
+        "name" : "HW_MH_1",
+        "type" : "number",
+        "id" : "HW_MH_1",
+        "value" : "130.0"
+      }, {
+        "name" : "HW_MH_2",
+        "type" : "number",
+        "id" : "HW_MH_2",
+        "value" : "170.0"
+      }, {
+        "name" : "HW_MH_3",
+        "type" : "number",
+        "id" : "HW_MH_3",
+        "value" : "210.0"
+      }, {
+        "name" : "HW_MH_4",
+        "type" : "number",
+        "id" : "HW_MH_4",
+        "value" : "270.0"
+      }, {
+        "name" : "Warnpegel",
+        "type" : "text",
+        "id" : "Warnpegel",
+        "value" : "Ja"
+      }, {
+        "name" : "Wassertemperatur",
+        "type" : "text",
+        "id" : "Wassertemperatur",
+        "value" : "Nein"
+      }, {
+        "name" : "Darstellung_Wasserstand",
+        "type" : "text",
+        "id" : "Darstellung_Wasserstand",
+        "value" : "Wasserstand 1"
+      }, {
+        "name" : "Amtlich",
+        "type" : "text",
+        "id" : "Amtlich",
+        "value" : "Ja"
+      }, {
+        "name" : "ChangeFactor.W",
+        "type" : "number",
+        "id" : "ChangeFactor.W",
+        "value" : "3.0"
+      } ]
+    }
+  }, {
+    "type" : "Feature",
+    "geometry" : {"type":"Point","coordinates":[6.7979,49.5416]},
+    "properties" : {
+      "locationId" : "P.LUA.1291120",
+      "locationName" : "Pegel Rappweiler",
+      "shortName" : "Pegel Rappweiler",
+      "lat" : "49.541577010843405",
+      "lon" : "6.79792003352913",
+      "z" : "329.07",
+      "attributes" : [ {
+        "name" : "Betreiber",
+        "type" : "text",
+        "id" : "Betreiber",
+        "value" : "LUA"
+      }, {
+        "name" : "Warnung_Datenausfall",
+        "type" : "text",
+        "id" : "Warnung_Datenausfall",
+        "value" : "Nein"
+      }, {
+        "name" : "Typ",
+        "type" : "text",
+        "id" : "Typ",
+        "value" : "Gewässerkundlich"
+      }, {
+        "name" : "Gewaesser",
+        "type" : "text",
+        "id" : "Gewaesser",
+        "value" : "Hölzbach"
+      }, {
+        "name" : "MNQ",
+        "type" : "number",
+        "id" : "MNQ",
+        "value" : "0.03"
+      }, {
+        "name" : "MQ",
+        "type" : "number",
+        "id" : "MQ",
+        "value" : "0.188"
+      }, {
+        "name" : "MHQ",
+        "type" : "number",
+        "id" : "MHQ",
+        "value" : "2.26"
+      }, {
+        "name" : "HQ2",
+        "type" : "number",
+        "id" : "HQ2",
+        "value" : "2.425"
+      }, {
+        "name" : "HQ5",
+        "type" : "number",
+        "id" : "HQ5",
+        "value" : "3.309"
+      }, {
+        "name" : "HQ10",
+        "type" : "number",
+        "id" : "HQ10",
+        "value" : "4.07"
+      }, {
+        "name" : "HQ20",
+        "type" : "number",
+        "id" : "HQ20",
+        "value" : "4.872"
+      }, {
+        "name" : "HQ50",
+        "type" : "number",
+        "id" : "HQ50",
+        "value" : "6.107"
+      }, {
+        "name" : "MNW",
+        "type" : "number",
+        "id" : "MNW",
+        "value" : "6.0"
+      }, {
+        "name" : "MW",
+        "type" : "number",
+        "id" : "MW",
+        "value" : "16.0"
+      }, {
+        "name" : "MHW",
+        "type" : "number",
+        "id" : "MHW",
+        "value" : "60.0"
+      }, {
+        "name" : "HW2",
+        "type" : "number",
+        "id" : "HW2",
+        "value" : "63.0"
+      }, {
+        "name" : "HW5",
+        "type" : "number",
+        "id" : "HW5",
+        "value" : "74.0"
+      }, {
+        "name" : "HW10",
+        "type" : "number",
+        "id" : "HW10",
+        "value" : "84.0"
+      }, {
+        "name" : "HW20",
+        "type" : "number",
+        "id" : "HW20",
+        "value" : "92.0"
+      }, {
+        "name" : "HW50",
+        "type" : "number",
+        "id" : "HW50",
+        "value" : "106.0"
+      }, {
+        "name" : "Warnpegel",
+        "type" : "text",
+        "id" : "Warnpegel",
+        "value" : "Nein"
+      }, {
+        "name" : "Wassertemperatur",
+        "type" : "text",
+        "id" : "Wassertemperatur",
+        "value" : "Nein"
+      }, {
+        "name" : "Darstellung_Wasserstand",
+        "type" : "text",
+        "id" : "Darstellung_Wasserstand",
+        "value" : "Wasserstand 1"
+      }, {
+        "name" : "Amtlich",
+        "type" : "text",
+        "id" : "Amtlich",
+        "value" : "Ja"
+      }, {
+        "name" : "ChangeFactor.W",
+        "type" : "number",
+        "id" : "ChangeFactor.W",
+        "value" : "3.0"
+      } ]
+    }
+  }, {
+    "type" : "Feature",
+    "geometry" : {"type":"Point","coordinates":[6.7984,49.5006]},
+    "properties" : {
+      "locationId" : "P.LUA.1301120",
+      "locationName" : "Pegel Niederlosheim",
+      "shortName" : "Pegel Niederlosheim",
+      "lat" : "49.50058220205327",
+      "lon" : "6.798352211138296",
+      "z" : "269.47",
+      "attributes" : [ {
+        "name" : "Betreiber",
+        "type" : "text",
+        "id" : "Betreiber",
+        "value" : "LUA"
+      }, {
+        "name" : "Warnung_Datenausfall",
+        "type" : "text",
+        "id" : "Warnung_Datenausfall",
+        "value" : "Nein"
+      }, {
+        "name" : "Typ",
+        "type" : "text",
+        "id" : "Typ",
+        "value" : "Gewässerkundlich"
+      }, {
+        "name" : "Gewaesser",
+        "type" : "text",
+        "id" : "Gewaesser",
+        "value" : "Hölzbach"
+      }, {
+        "name" : "MNQ",
+        "type" : "number",
+        "id" : "MNQ",
+        "value" : "0.071"
+      }, {
+        "name" : "MQ",
+        "type" : "number",
+        "id" : "MQ",
+        "value" : "0.278"
+      }, {
+        "name" : "MHQ",
+        "type" : "number",
+        "id" : "MHQ",
+        "value" : "3.47"
+      }, {
+        "name" : "HQ2",
+        "type" : "number",
+        "id" : "HQ2",
+        "value" : "3.261"
+      }, {
+        "name" : "HQ5",
+        "type" : "number",
+        "id" : "HQ5",
+        "value" : "4.538"
+      }, {
+        "name" : "HQ10",
+        "type" : "number",
+        "id" : "HQ10",
+        "value" : "5.667"
+      }, {
+        "name" : "HQ20",
+        "type" : "number",
+        "id" : "HQ20",
+        "value" : "6.877"
+      }, {
+        "name" : "HQ50",
+        "type" : "number",
+        "id" : "HQ50",
+        "value" : "8.783"
+      }, {
+        "name" : "MNW",
+        "type" : "number",
+        "id" : "MNW",
+        "value" : "5.0"
+      }, {
+        "name" : "MW",
+        "type" : "number",
+        "id" : "MW",
+        "value" : "16.0"
+      }, {
+        "name" : "MHW",
+        "type" : "number",
+        "id" : "MHW",
+        "value" : "68.0"
+      }, {
+        "name" : "HW2",
+        "type" : "number",
+        "id" : "HW2",
+        "value" : "54.0"
+      }, {
+        "name" : "HW5",
+        "type" : "number",
+        "id" : "HW5",
+        "value" : "82.0"
+      }, {
+        "name" : "HW10",
+        "type" : "number",
+        "id" : "HW10",
+        "value" : "96.0"
+      }, {
+        "name" : "HW20",
+        "type" : "number",
+        "id" : "HW20",
+        "value" : "111.0"
+      }, {
+        "name" : "HW50",
+        "type" : "number",
+        "id" : "HW50",
+        "value" : "134.0"
+      }, {
+        "name" : "Warnpegel",
+        "type" : "text",
+        "id" : "Warnpegel",
+        "value" : "Nein"
+      }, {
+        "name" : "Wassertemperatur",
+        "type" : "text",
+        "id" : "Wassertemperatur",
+        "value" : "Nein"
+      }, {
+        "name" : "Darstellung_Wasserstand",
+        "type" : "text",
+        "id" : "Darstellung_Wasserstand",
+        "value" : "Wasserstand 1"
+      }, {
+        "name" : "Amtlich",
+        "type" : "text",
+        "id" : "Amtlich",
+        "value" : "Ja"
+      }, {
+        "name" : "ChangeFactor.W",
+        "type" : "number",
+        "id" : "ChangeFactor.W",
+        "value" : "3.0"
+      } ]
+    }
+  }, {
+    "type" : "Feature",
+    "geometry" : {"type":"Point","coordinates":[6.7184,49.5222]},
+    "properties" : {
+      "locationId" : "P.LUA.1321120",
+      "locationName" : "Pegel Losheim I",
+      "shortName" : "Pegel Losheim I",
+      "lat" : "49.522214093986705",
+      "lon" : "6.718365777257758",
+      "z" : "322.58",
+      "attributes" : [ {
+        "name" : "Betreiber",
+        "type" : "text",
+        "id" : "Betreiber",
+        "value" : "LUA"
+      }, {
+        "name" : "Warnung_Datenausfall",
+        "type" : "text",
+        "id" : "Warnung_Datenausfall",
+        "value" : "Nein"
+      }, {
+        "name" : "Typ",
+        "type" : "text",
+        "id" : "Typ",
+        "value" : "Überwachung"
+      }, {
+        "name" : "Gewaesser",
+        "type" : "text",
+        "id" : "Gewaesser",
+        "value" : "Losheimer Bach"
+      }, {
+        "name" : "MNQ",
+        "type" : "number",
+        "id" : "MNQ",
+        "value" : "0.036"
+      }, {
+        "name" : "MQ",
+        "type" : "number",
+        "id" : "MQ",
+        "value" : "0.207"
+      }, {
+        "name" : "MHQ",
+        "type" : "number",
+        "id" : "MHQ",
+        "value" : "2.91"
+      }, {
+        "name" : "HQ2",
+        "type" : "number",
+        "id" : "HQ2",
+        "value" : "2.87"
+      }, {
+        "name" : "HQ5",
+        "type" : "number",
+        "id" : "HQ5",
+        "value" : "3.833"
+      }, {
+        "name" : "HQ10",
+        "type" : "number",
+        "id" : "HQ10",
+        "value" : "4.631"
+      }, {
+        "name" : "HQ20",
+        "type" : "number",
+        "id" : "HQ20",
+        "value" : "5.442"
+      }, {
+        "name" : "HQ50",
+        "type" : "number",
+        "id" : "HQ50",
+        "value" : "6.642"
+      }, {
+        "name" : "MNW",
+        "type" : "number",
+        "id" : "MNW",
+        "value" : "5.0"
+      }, {
+        "name" : "MW",
+        "type" : "number",
+        "id" : "MW",
+        "value" : "13.0"
+      }, {
+        "name" : "MHW",
+        "type" : "number",
+        "id" : "MHW",
+        "value" : "58.0"
+      }, {
+        "name" : "HW2",
+        "type" : "number",
+        "id" : "HW2",
+        "value" : "58.0"
+      }, {
+        "name" : "HW5",
+        "type" : "number",
+        "id" : "HW5",
+        "value" : "69.0"
+      }, {
+        "name" : "HW10",
+        "type" : "number",
+        "id" : "HW10",
+        "value" : "78.0"
+      }, {
+        "name" : "HW20",
+        "type" : "number",
+        "id" : "HW20",
+        "value" : "86.0"
+      }, {
+        "name" : "HW50",
+        "type" : "number",
+        "id" : "HW50",
+        "value" : "97.0"
+      }, {
+        "name" : "Warnpegel",
+        "type" : "text",
+        "id" : "Warnpegel",
+        "value" : "Nein"
+      }, {
+        "name" : "Wassertemperatur",
+        "type" : "text",
+        "id" : "Wassertemperatur",
+        "value" : "Nein"
+      }, {
+        "name" : "Darstellung_Wasserstand",
+        "type" : "text",
+        "id" : "Darstellung_Wasserstand",
+        "value" : "Wasserstand 1"
+      }, {
+        "name" : "Amtlich",
+        "type" : "text",
+        "id" : "Amtlich",
+        "value" : "Ja"
+      }, {
+        "name" : "ChangeFactor.W",
+        "type" : "number",
+        "id" : "ChangeFactor.W",
+        "value" : "3.0"
+      } ]
+    }
+  }, {
+    "type" : "Feature",
+    "geometry" : {"type":"Point","coordinates":[6.9082,49.41]},
+    "properties" : {
+      "locationId" : "P.LUA.1332220",
+      "locationName" : "Pegel Lebach",
+      "shortName" : "Pegel Lebach",
+      "lat" : "49.410037026111084",
+      "lon" : "6.908234677902912",
+      "z" : "213.2",
+      "attributes" : [ {
+        "name" : "Betreiber",
+        "type" : "text",
+        "id" : "Betreiber",
+        "value" : "LUA"
+      }, {
+        "name" : "Warnung_Datenausfall",
+        "type" : "text",
+        "id" : "Warnung_Datenausfall",
+        "value" : "Ja"
+      }, {
+        "name" : "Typ",
+        "type" : "text",
+        "id" : "Typ",
+        "value" : "Vorhersage"
+      }, {
+        "name" : "Gewaesser",
+        "type" : "text",
+        "id" : "Gewaesser",
+        "value" : "Theel"
+      }, {
+        "name" : "MNQ",
+        "type" : "number",
+        "id" : "MNQ",
+        "value" : "0.399"
+      }, {
+        "name" : "MQ",
+        "type" : "number",
+        "id" : "MQ",
+        "value" : "3.02"
+      }, {
+        "name" : "MHQ",
+        "type" : "number",
+        "id" : "MHQ",
+        "value" : "64.4"
+      }, {
+        "name" : "HQ2",
+        "type" : "number",
+        "id" : "HQ2",
+        "value" : "68.0"
+      }, {
+        "name" : "HQ5",
+        "type" : "number",
+        "id" : "HQ5",
+        "value" : "95.0"
+      }, {
+        "name" : "HQ10",
+        "type" : "number",
+        "id" : "HQ10",
+        "value" : "116.0"
+      }, {
+        "name" : "HQ20",
+        "type" : "number",
+        "id" : "HQ20",
+        "value" : "135.0"
+      }, {
+        "name" : "HQ50",
+        "type" : "number",
+        "id" : "HQ50",
+        "value" : "160.0"
+      }, {
+        "name" : "HQ100",
+        "type" : "number",
+        "id" : "HQ100",
+        "value" : "179.0"
+      }, {
+        "name" : "MNW",
+        "type" : "number",
+        "id" : "MNW",
+        "value" : "18.0"
+      }, {
+        "name" : "MW",
+        "type" : "number",
+        "id" : "MW",
+        "value" : "58.0"
+      }, {
+        "name" : "MHW",
+        "type" : "number",
+        "id" : "MHW",
+        "value" : "290.0"
+      }, {
+        "name" : "HW2",
+        "type" : "number",
+        "id" : "HW2",
+        "value" : "297.0"
+      }, {
+        "name" : "HW5",
+        "type" : "number",
+        "id" : "HW5",
+        "value" : "339.0"
+      }, {
+        "name" : "HW10",
+        "type" : "number",
+        "id" : "HW10",
+        "value" : "365.0"
+      }, {
+        "name" : "HW20",
+        "type" : "number",
+        "id" : "HW20",
+        "value" : "388.0"
+      }, {
+        "name" : "HW50",
+        "type" : "number",
+        "id" : "HW50",
+        "value" : "418.0"
+      }, {
+        "name" : "HW100",
+        "type" : "number",
+        "id" : "HW100",
+        "value" : "438.0"
+      }, {
+        "name" : "HW_MH_1",
+        "type" : "number",
+        "id" : "HW_MH_1",
+        "value" : "220.0"
+      }, {
+        "name" : "HW_MH_2",
+        "type" : "number",
+        "id" : "HW_MH_2",
+        "value" : "260.0"
+      }, {
+        "name" : "HW_MH_3",
+        "type" : "number",
+        "id" : "HW_MH_3",
+        "value" : "290.0"
+      }, {
+        "name" : "HW_MH_4",
+        "type" : "number",
+        "id" : "HW_MH_4",
+        "value" : "340.0"
+      }, {
+        "name" : "Warnpegel",
+        "type" : "text",
+        "id" : "Warnpegel",
+        "value" : "Ja"
+      }, {
+        "name" : "Wassertemperatur",
+        "type" : "text",
+        "id" : "Wassertemperatur",
+        "value" : "Nein"
+      }, {
+        "name" : "Darstellung_Wasserstand",
+        "type" : "text",
+        "id" : "Darstellung_Wasserstand",
+        "value" : "Wasserstand 1"
+      }, {
+        "name" : "Amtlich",
+        "type" : "text",
+        "id" : "Amtlich",
+        "value" : "Ja"
+      }, {
+        "name" : "ChangeFactor.W",
+        "type" : "number",
+        "id" : "ChangeFactor.W",
+        "value" : "3.0"
+      } ]
+    }
+  }, {
+    "type" : "Feature",
+    "geometry" : {"type":"Point","coordinates":[6.9615,49.4073]},
+    "properties" : {
+      "locationId" : "P.LUA.1341120",
+      "locationName" : "Pegel Eppelborn",
+      "shortName" : "Pegel Eppelborn",
+      "lat" : "49.407335831649775",
+      "lon" : "6.961467189257891",
+      "z" : "224.88",
+      "attributes" : [ {
+        "name" : "Betreiber",
+        "type" : "text",
+        "id" : "Betreiber",
+        "value" : "LUA"
+      }, {
+        "name" : "Warnung_Datenausfall",
+        "type" : "text",
+        "id" : "Warnung_Datenausfall",
+        "value" : "Ja"
+      }, {
+        "name" : "Typ",
+        "type" : "text",
+        "id" : "Typ",
+        "value" : "Vorhersage"
+      }, {
+        "name" : "Gewaesser",
+        "type" : "text",
+        "id" : "Gewaesser",
+        "value" : "Ill"
+      }, {
+        "name" : "MNQ",
+        "type" : "number",
+        "id" : "MNQ",
+        "value" : "0.236"
+      }, {
+        "name" : "MQ",
+        "type" : "number",
+        "id" : "MQ",
+        "value" : "1.7"
+      }, {
+        "name" : "MHQ",
+        "type" : "number",
+        "id" : "MHQ",
+        "value" : "32.2"
+      }, {
+        "name" : "HQ2",
+        "type" : "number",
+        "id" : "HQ2",
+        "value" : "33.0"
+      }, {
+        "name" : "HQ5",
+        "type" : "number",
+        "id" : "HQ5",
+        "value" : "45.0"
+      }, {
+        "name" : "HQ10",
+        "type" : "number",
+        "id" : "HQ10",
+        "value" : "53.0"
+      }, {
+        "name" : "HQ20",
+        "type" : "number",
+        "id" : "HQ20",
+        "value" : "61.0"
+      }, {
+        "name" : "HQ50",
+        "type" : "number",
+        "id" : "HQ50",
+        "value" : "71.0"
+      }, {
+        "name" : "HQ100",
+        "type" : "number",
+        "id" : "HQ100",
+        "value" : "79.0"
+      }, {
+        "name" : "MNW",
+        "type" : "number",
+        "id" : "MNW",
+        "value" : "62.0"
+      }, {
+        "name" : "MW",
+        "type" : "number",
+        "id" : "MW",
+        "value" : "94.0"
+      }, {
+        "name" : "MHW",
+        "type" : "number",
+        "id" : "MHW",
+        "value" : "261.0"
+      }, {
+        "name" : "HW2",
+        "type" : "number",
+        "id" : "HW2",
+        "value" : "265.0"
+      }, {
+        "name" : "HW5",
+        "type" : "number",
+        "id" : "HW5",
+        "value" : "306.0"
+      }, {
+        "name" : "HW10",
+        "type" : "number",
+        "id" : "HW10",
+        "value" : "329.0"
+      }, {
+        "name" : "HW20",
+        "type" : "number",
+        "id" : "HW20",
+        "value" : "351.0"
+      }, {
+        "name" : "HW50",
+        "type" : "number",
+        "id" : "HW50",
+        "value" : "376.0"
+      }, {
+        "name" : "HW100",
+        "type" : "number",
+        "id" : "HW100",
+        "value" : "394.0"
+      }, {
+        "name" : "HW_MH_1",
+        "type" : "number",
+        "id" : "HW_MH_1",
+        "value" : "230.0"
+      }, {
+        "name" : "HW_MH_2",
+        "type" : "number",
+        "id" : "HW_MH_2",
+        "value" : "270.0"
+      }, {
+        "name" : "HW_MH_3",
+        "type" : "number",
+        "id" : "HW_MH_3",
+        "value" : "300.0"
+      }, {
+        "name" : "HW_MH_4",
+        "type" : "number",
+        "id" : "HW_MH_4",
+        "value" : "360.0"
+      }, {
+        "name" : "Warnpegel",
+        "type" : "text",
+        "id" : "Warnpegel",
+        "value" : "Ja"
+      }, {
+        "name" : "Wassertemperatur",
+        "type" : "text",
+        "id" : "Wassertemperatur",
+        "value" : "Nein"
+      }, {
+        "name" : "Darstellung_Wasserstand",
+        "type" : "text",
+        "id" : "Darstellung_Wasserstand",
+        "value" : "Wasserstand 1"
+      }, {
+        "name" : "Amtlich",
+        "type" : "text",
+        "id" : "Amtlich",
+        "value" : "Ja"
+      }, {
+        "name" : "ChangeFactor.W",
+        "type" : "number",
+        "id" : "ChangeFactor.W",
+        "value" : "3.0"
+      } ]
+    }
+  }, {
+    "type" : "Feature",
+    "geometry" : {"type":"Point","coordinates":[6.8364,49.4876]},
+    "properties" : {
+      "locationId" : "P.LUA.1351120",
+      "locationName" : "Pegel Nunkirchen",
+      "shortName" : "Pegel Nunkirchen",
+      "lat" : "49.48764511165832",
+      "lon" : "6.836423561412692",
+      "z" : "248.62",
+      "attributes" : [ {
+        "name" : "Betreiber",
+        "type" : "text",
+        "id" : "Betreiber",
+        "value" : "LUA"
+      }, {
+        "name" : "Warnung_Datenausfall",
+        "type" : "text",
+        "id" : "Warnung_Datenausfall",
+        "value" : "Ja"
+      }, {
+        "name" : "Typ",
+        "type" : "text",
+        "id" : "Typ",
+        "value" : "Vorhersage"
+      }, {
+        "name" : "Gewaesser",
+        "type" : "text",
+        "id" : "Gewaesser",
+        "value" : "Losheimer Bach"
+      }, {
+        "name" : "MNQ",
+        "type" : "number",
+        "id" : "MNQ",
+        "value" : "0.575"
+      }, {
+        "name" : "MQ",
+        "type" : "number",
+        "id" : "MQ",
+        "value" : "1.6"
+      }, {
+        "name" : "MHQ",
+        "type" : "number",
+        "id" : "MHQ",
+        "value" : "18.2"
+      }, {
+        "name" : "HQ2",
+        "type" : "number",
+        "id" : "HQ2",
+        "value" : "18.0"
+      }, {
+        "name" : "HQ5",
+        "type" : "number",
+        "id" : "HQ5",
+        "value" : "26.0"
+      }, {
+        "name" : "HQ10",
+        "type" : "number",
+        "id" : "HQ10",
+        "value" : "34.0"
+      }, {
+        "name" : "HQ20",
+        "type" : "number",
+        "id" : "HQ20",
+        "value" : "43.0"
+      }, {
+        "name" : "HQ50",
+        "type" : "number",
+        "id" : "HQ50",
+        "value" : "56.0"
+      }, {
+        "name" : "HQ100",
+        "type" : "number",
+        "id" : "HQ100",
+        "value" : "67.0"
+      }, {
+        "name" : "MNW",
+        "type" : "number",
+        "id" : "MNW",
+        "value" : "17.0"
+      }, {
+        "name" : "MW",
+        "type" : "number",
+        "id" : "MW",
+        "value" : "33.0"
+      }, {
+        "name" : "MHW",
+        "type" : "number",
+        "id" : "MHW",
+        "value" : "140.0"
+      }, {
+        "name" : "HW2",
+        "type" : "number",
+        "id" : "HW2",
+        "value" : "139.0"
+      }, {
+        "name" : "HW5",
+        "type" : "number",
+        "id" : "HW5",
+        "value" : "155.0"
+      }, {
+        "name" : "HW10",
+        "type" : "number",
+        "id" : "HW10",
+        "value" : "162.0"
+      }, {
+        "name" : "HW20",
+        "type" : "number",
+        "id" : "HW20",
+        "value" : "168.0"
+      }, {
+        "name" : "HW50",
+        "type" : "number",
+        "id" : "HW50",
+        "value" : "173.0"
+      }, {
+        "name" : "HW100",
+        "type" : "number",
+        "id" : "HW100",
+        "value" : "176.0"
+      }, {
+        "name" : "HW_MH_1",
+        "type" : "number",
+        "id" : "HW_MH_1",
+        "value" : "100.0"
+      }, {
+        "name" : "HW_MH_2",
+        "type" : "number",
+        "id" : "HW_MH_2",
+        "value" : "140.0"
+      }, {
+        "name" : "HW_MH_3",
+        "type" : "number",
+        "id" : "HW_MH_3",
+        "value" : "160.0"
+      }, {
+        "name" : "HW_MH_4",
+        "type" : "number",
+        "id" : "HW_MH_4",
+        "value" : "175.0"
+      }, {
+        "name" : "Warnpegel",
+        "type" : "text",
+        "id" : "Warnpegel",
+        "value" : "Ja"
+      }, {
+        "name" : "Wassertemperatur",
+        "type" : "text",
+        "id" : "Wassertemperatur",
+        "value" : "Nein"
+      }, {
+        "name" : "Darstellung_Wasserstand",
+        "type" : "text",
+        "id" : "Darstellung_Wasserstand",
+        "value" : "Wasserstand 1"
+      }, {
+        "name" : "Amtlich",
+        "type" : "text",
+        "id" : "Amtlich",
+        "value" : "Ja"
+      }, {
+        "name" : "ChangeFactor.W",
+        "type" : "number",
+        "id" : "ChangeFactor.W",
+        "value" : "3.0"
+      } ]
+    }
+  }, {
+    "type" : "Feature",
+    "geometry" : {"type":"Point","coordinates":[7.2118,49.3814]},
+    "properties" : {
+      "locationId" : "P.LUA.1362120",
+      "locationName" : "Pegel Hangard",
+      "shortName" : "Pegel Hangard",
+      "lat" : "49.38141541454989",
+      "lon" : "7.211753793081035",
+      "z" : "250.37",
+      "attributes" : [ {
+        "name" : "Betreiber",
+        "type" : "text",
+        "id" : "Betreiber",
+        "value" : "LUA"
+      }, {
+        "name" : "Warnung_Datenausfall",
+        "type" : "text",
+        "id" : "Warnung_Datenausfall",
+        "value" : "Ja"
+      }, {
+        "name" : "Typ",
+        "type" : "text",
+        "id" : "Typ",
+        "value" : "Vorhersage"
+      }, {
+        "name" : "Gewaesser",
+        "type" : "text",
+        "id" : "Gewaesser",
+        "value" : "Oster"
+      }, {
+        "name" : "MNQ",
+        "type" : "number",
+        "id" : "MNQ",
+        "value" : "0.208"
+      }, {
+        "name" : "MQ",
+        "type" : "number",
+        "id" : "MQ",
+        "value" : "1.5"
+      }, {
+        "name" : "MHQ",
+        "type" : "number",
+        "id" : "MHQ",
+        "value" : "25.5"
+      }, {
+        "name" : "HQ2",
+        "type" : "number",
+        "id" : "HQ2",
+        "value" : "27.0"
+      }, {
+        "name" : "HQ5",
+        "type" : "number",
+        "id" : "HQ5",
+        "value" : "36.0"
+      }, {
+        "name" : "HQ10",
+        "type" : "number",
+        "id" : "HQ10",
+        "value" : "42.0"
+      }, {
+        "name" : "HQ20",
+        "type" : "number",
+        "id" : "HQ20",
+        "value" : "48.0"
+      }, {
+        "name" : "HQ50",
+        "type" : "number",
+        "id" : "HQ50",
+        "value" : "56.0"
+      }, {
+        "name" : "HQ100",
+        "type" : "number",
+        "id" : "HQ100",
+        "value" : "62.0"
+      }, {
+        "name" : "MNW",
+        "type" : "number",
+        "id" : "MNW",
+        "value" : "24.0"
+      }, {
+        "name" : "MW",
+        "type" : "number",
+        "id" : "MW",
+        "value" : "64.0"
+      }, {
+        "name" : "MHW",
+        "type" : "number",
+        "id" : "MHW",
+        "value" : "261.0"
+      }, {
+        "name" : "HW2",
+        "type" : "number",
+        "id" : "HW2",
+        "value" : "265.0"
+      }, {
+        "name" : "HW5",
+        "type" : "number",
+        "id" : "HW5",
+        "value" : "279.0"
+      }, {
+        "name" : "HW10",
+        "type" : "number",
+        "id" : "HW10",
+        "value" : "286.0"
+      }, {
+        "name" : "HW20",
+        "type" : "number",
+        "id" : "HW20",
+        "value" : "294.0"
+      }, {
+        "name" : "HW50",
+        "type" : "number",
+        "id" : "HW50",
+        "value" : "304.0"
+      }, {
+        "name" : "HW100",
+        "type" : "number",
+        "id" : "HW100",
+        "value" : "312.0"
+      }, {
+        "name" : "HW_MH_1",
+        "type" : "number",
+        "id" : "HW_MH_1",
+        "value" : "180.0"
+      }, {
+        "name" : "HW_MH_2",
+        "type" : "number",
+        "id" : "HW_MH_2",
+        "value" : "250.0"
+      }, {
+        "name" : "HW_MH_3",
+        "type" : "number",
+        "id" : "HW_MH_3",
+        "value" : "280.0"
+      }, {
+        "name" : "HW_MH_4",
+        "type" : "number",
+        "id" : "HW_MH_4",
+        "value" : "320.0"
+      }, {
+        "name" : "Warnpegel",
+        "type" : "text",
+        "id" : "Warnpegel",
+        "value" : "Ja"
+      }, {
+        "name" : "Wassertemperatur",
+        "type" : "text",
+        "id" : "Wassertemperatur",
+        "value" : "Nein"
+      }, {
+        "name" : "Darstellung_Wasserstand",
+        "type" : "text",
+        "id" : "Darstellung_Wasserstand",
+        "value" : "Wasserstand 2"
+      }, {
+        "name" : "Amtlich",
+        "type" : "text",
+        "id" : "Amtlich",
+        "value" : "Ja"
+      }, {
+        "name" : "ChangeFactor.W",
+        "type" : "number",
+        "id" : "ChangeFactor.W",
+        "value" : "3.0"
+      } ]
+    }
+  }, {
+    "type" : "Feature",
+    "geometry" : {"type":"Point","coordinates":[7.319,49.2635]},
+    "properties" : {
+      "locationId" : "P.LUA.1373130",
+      "locationName" : "Pegel Einöd",
+      "shortName" : "Pegel Einöd",
+      "lat" : "49.263516656153065",
+      "lon" : "7.318959513998702",
+      "z" : "216.95",
+      "attributes" : [ {
+        "name" : "Betreiber",
+        "type" : "text",
+        "id" : "Betreiber",
+        "value" : "LUA"
+      }, {
+        "name" : "Warnung_Datenausfall",
+        "type" : "text",
+        "id" : "Warnung_Datenausfall",
+        "value" : "Ja"
+      }, {
+        "name" : "Typ",
+        "type" : "text",
+        "id" : "Typ",
+        "value" : "Vorhersage"
+      }, {
+        "name" : "Gewaesser",
+        "type" : "text",
+        "id" : "Gewaesser",
+        "value" : "Schwarzbach"
+      }, {
+        "name" : "MNQ",
+        "type" : "number",
+        "id" : "MNQ",
+        "value" : "5.24"
+      }, {
+        "name" : "MQ",
+        "type" : "number",
+        "id" : "MQ",
+        "value" : "10.2"
+      }, {
+        "name" : "MHQ",
+        "type" : "number",
+        "id" : "MHQ",
+        "value" : "87.2"
+      }, {
+        "name" : "HQ2",
+        "type" : "number",
+        "id" : "HQ2",
+        "value" : "90.0"
+      }, {
+        "name" : "HQ5",
+        "type" : "number",
+        "id" : "HQ5",
+        "value" : "126.0"
+      }, {
+        "name" : "HQ10",
+        "type" : "number",
+        "id" : "HQ10",
+        "value" : "153.0"
+      }, {
+        "name" : "HQ20",
+        "type" : "number",
+        "id" : "HQ20",
+        "value" : "178.0"
+      }, {
+        "name" : "HQ50",
+        "type" : "number",
+        "id" : "HQ50",
+        "value" : "211.0"
+      }, {
+        "name" : "HQ100",
+        "type" : "number",
+        "id" : "HQ100",
+        "value" : "236.0"
+      }, {
+        "name" : "MNW",
+        "type" : "number",
+        "id" : "MNW",
+        "value" : "114.0"
+      }, {
+        "name" : "MW",
+        "type" : "number",
+        "id" : "MW",
+        "value" : "170.0"
+      }, {
+        "name" : "MHW",
+        "type" : "number",
+        "id" : "MHW",
+        "value" : "478.0"
+      }, {
+        "name" : "HW2",
+        "type" : "number",
+        "id" : "HW2",
+        "value" : "480.0"
+      }, {
+        "name" : "HW5",
+        "type" : "number",
+        "id" : "HW5",
+        "value" : "497.0"
+      }, {
+        "name" : "HW10",
+        "type" : "number",
+        "id" : "HW10",
+        "value" : "506.0"
+      }, {
+        "name" : "HW20",
+        "type" : "number",
+        "id" : "HW20",
+        "value" : "515.0"
+      }, {
+        "name" : "HW50",
+        "type" : "number",
+        "id" : "HW50",
+        "value" : "526.0"
+      }, {
+        "name" : "HW100",
+        "type" : "number",
+        "id" : "HW100",
+        "value" : "535.0"
+      }, {
+        "name" : "HW_MH_1",
+        "type" : "number",
+        "id" : "HW_MH_1",
+        "value" : "350.0"
+      }, {
+        "name" : "HW_MH_2",
+        "type" : "number",
+        "id" : "HW_MH_2",
+        "value" : "420.0"
+      }, {
+        "name" : "HW_MH_3",
+        "type" : "number",
+        "id" : "HW_MH_3",
+        "value" : "480.0"
+      }, {
+        "name" : "HW_MH_4",
+        "type" : "number",
+        "id" : "HW_MH_4",
+        "value" : "520.0"
+      }, {
+        "name" : "Warnpegel",
+        "type" : "text",
+        "id" : "Warnpegel",
+        "value" : "Ja"
+      }, {
+        "name" : "Wassertemperatur",
+        "type" : "text",
+        "id" : "Wassertemperatur",
+        "value" : "Nein"
+      }, {
+        "name" : "Darstellung_Wasserstand",
+        "type" : "text",
+        "id" : "Darstellung_Wasserstand",
+        "value" : "Wasserstand 2"
+      }, {
+        "name" : "Amtlich",
+        "type" : "text",
+        "id" : "Amtlich",
+        "value" : "Ja"
+      }, {
+        "name" : "ChangeFactor.W",
+        "type" : "number",
+        "id" : "ChangeFactor.W",
+        "value" : "3.0"
+      } ]
+    }
+  }, {
+    "type" : "Feature",
+    "geometry" : {"type":"Point","coordinates":[6.5737,49.4602]},
+    "properties" : {
+      "locationId" : "P.LUA.1381120",
+      "locationName" : "Pegel Weiler",
+      "shortName" : "Pegel Weiler",
+      "lat" : "49.46023761815641",
+      "lon" : "6.573737510590317",
+      "z" : "181.83",
+      "attributes" : [ {
+        "name" : "Betreiber",
+        "type" : "text",
+        "id" : "Betreiber",
+        "value" : "LUA"
+      }, {
+        "name" : "Warnung_Datenausfall",
+        "type" : "text",
+        "id" : "Warnung_Datenausfall",
+        "value" : "Nein"
+      }, {
+        "name" : "Typ",
+        "type" : "text",
+        "id" : "Typ",
+        "value" : "Gewässerkundlich"
+      }, {
+        "name" : "Gewaesser",
+        "type" : "text",
+        "id" : "Gewaesser",
+        "value" : "Kohlenbrucherbach"
+      }, {
+        "name" : "MNQ",
+        "type" : "number",
+        "id" : "MNQ",
+        "value" : "0.031"
+      }, {
+        "name" : "MQ",
+        "type" : "number",
+        "id" : "MQ",
+        "value" : "0.105"
+      }, {
+        "name" : "MHQ",
+        "type" : "number",
+        "id" : "MHQ",
+        "value" : "2.38"
+      }, {
+        "name" : "HQ2",
+        "type" : "number",
+        "id" : "HQ2",
+        "value" : "2.648"
+      }, {
+        "name" : "HQ5",
+        "type" : "number",
+        "id" : "HQ5",
+        "value" : "3.519"
+      }, {
+        "name" : "HQ10",
+        "type" : "number",
+        "id" : "HQ10",
+        "value" : "4.24"
+      }, {
+        "name" : "HQ20",
+        "type" : "number",
+        "id" : "HQ20",
+        "value" : "4.979"
+      }, {
+        "name" : "HQ50",
+        "type" : "number",
+        "id" : "HQ50",
+        "value" : "6.058"
+      }, {
+        "name" : "MNW",
+        "type" : "number",
+        "id" : "MNW",
+        "value" : "10.0"
+      }, {
+        "name" : "MW",
+        "type" : "number",
+        "id" : "MW",
+        "value" : "16.0"
+      }, {
+        "name" : "MHW",
+        "type" : "number",
+        "id" : "MHW",
+        "value" : "85.0"
+      }, {
+        "name" : "HW2",
+        "type" : "number",
+        "id" : "HW2",
+        "value" : "92.0"
+      }, {
+        "name" : "HW5",
+        "type" : "number",
+        "id" : "HW5",
+        "value" : "118.0"
+      }, {
+        "name" : "HW10",
+        "type" : "number",
+        "id" : "HW10",
+        "value" : "139.0"
+      }, {
+        "name" : "HW20",
+        "type" : "number",
+        "id" : "HW20",
+        "value" : "161.0"
+      }, {
+        "name" : "HW50",
+        "type" : "number",
+        "id" : "HW50",
+        "value" : "192.0"
+      }, {
+        "name" : "Warnpegel",
+        "type" : "text",
+        "id" : "Warnpegel",
+        "value" : "Nein"
+      }, {
+        "name" : "Wassertemperatur",
+        "type" : "text",
+        "id" : "Wassertemperatur",
+        "value" : "Nein"
+      }, {
+        "name" : "Darstellung_Wasserstand",
+        "type" : "text",
+        "id" : "Darstellung_Wasserstand",
+        "value" : "Wasserstand 1"
+      }, {
+        "name" : "Amtlich",
+        "type" : "text",
+        "id" : "Amtlich",
+        "value" : "Ja"
+      }, {
+        "name" : "ChangeFactor.W",
+        "type" : "number",
+        "id" : "ChangeFactor.W",
+        "value" : "3.0"
+      } ]
+    }
+  }, {
+    "type" : "Feature",
+    "geometry" : {"type":"Point","coordinates":[6.9867,49.6468]},
+    "properties" : {
+      "locationId" : "P.LUA.1391120",
+      "locationName" : "Pegel Nonnweiler I",
+      "shortName" : "Pegel Nonnweiler I",
+      "lat" : "49.646828244484624",
+      "lon" : "6.986668668184368",
+      "z" : "454.84",
+      "attributes" : [ {
+        "name" : "Betreiber",
+        "type" : "text",
+        "id" : "Betreiber",
+        "value" : "LUA"
+      }, {
+        "name" : "Warnung_Datenausfall",
+        "type" : "text",
+        "id" : "Warnung_Datenausfall",
+        "value" : "Nein"
+      }, {
+        "name" : "Typ",
+        "type" : "text",
+        "id" : "Typ",
+        "value" : "Überwachung"
+      }, {
+        "name" : "Gewaesser",
+        "type" : "text",
+        "id" : "Gewaesser",
+        "value" : "Prims"
+      }, {
+        "name" : "MNQ",
+        "type" : "number",
+        "id" : "MNQ",
+        "value" : "0.063"
+      }, {
+        "name" : "MQ",
+        "type" : "number",
+        "id" : "MQ",
+        "value" : "0.37"
+      }, {
+        "name" : "MHQ",
+        "type" : "number",
+        "id" : "MHQ",
+        "value" : "4.28"
+      }, {
+        "name" : "HQ2",
+        "type" : "number",
+        "id" : "HQ2",
+        "value" : "4.212"
+      }, {
+        "name" : "HQ5",
+        "type" : "number",
+        "id" : "HQ5",
+        "value" : "5.665"
+      }, {
+        "name" : "HQ10",
+        "type" : "number",
+        "id" : "HQ10",
+        "value" : "6.885"
+      }, {
+        "name" : "HQ20",
+        "type" : "number",
+        "id" : "HQ20",
+        "value" : "8.136"
+      }, {
+        "name" : "HQ50",
+        "type" : "number",
+        "id" : "HQ50",
+        "value" : "10.0"
+      }, {
+        "name" : "HQ100",
+        "type" : "number",
+        "id" : "HQ100",
+        "value" : "12.0"
+      }, {
+        "name" : "MNW",
+        "type" : "number",
+        "id" : "MNW",
+        "value" : "19.0"
+      }, {
+        "name" : "MW",
+        "type" : "number",
+        "id" : "MW",
+        "value" : "37.0"
+      }, {
+        "name" : "MHW",
+        "type" : "number",
+        "id" : "MHW",
+        "value" : "124.0"
+      }, {
+        "name" : "HW2",
+        "type" : "number",
+        "id" : "HW2",
+        "value" : "123.0"
+      }, {
+        "name" : "HW5",
+        "type" : "number",
+        "id" : "HW5",
+        "value" : "137.0"
+      }, {
+        "name" : "HW10",
+        "type" : "number",
+        "id" : "HW10",
+        "value" : "144.0"
+      }, {
+        "name" : "HW20",
+        "type" : "number",
+        "id" : "HW20",
+        "value" : "152.0"
+      }, {
+        "name" : "HW50",
+        "type" : "number",
+        "id" : "HW50",
+        "value" : "161.0"
+      }, {
+        "name" : "HW100",
+        "type" : "number",
+        "id" : "HW100",
+        "value" : "170.0"
+      }, {
+        "name" : "Warnpegel",
+        "type" : "text",
+        "id" : "Warnpegel",
+        "value" : "Nein"
+      }, {
+        "name" : "Wassertemperatur",
+        "type" : "text",
+        "id" : "Wassertemperatur",
+        "value" : "Nein"
+      }, {
+        "name" : "Darstellung_Wasserstand",
+        "type" : "text",
+        "id" : "Darstellung_Wasserstand",
+        "value" : "Wasserstand 1"
+      }, {
+        "name" : "Amtlich",
+        "type" : "text",
+        "id" : "Amtlich",
+        "value" : "Ja"
+      } ]
+    }
+  }, {
+    "type" : "Feature",
+    "geometry" : {"type":"Point","coordinates":[7.0017,49.6335]},
+    "properties" : {
+      "locationId" : "P.LUA.1401120",
+      "locationName" : "Pegel Nonnweiler II",
+      "shortName" : "Pegel Nonnweiler II",
+      "lat" : "49.63350634976507",
+      "lon" : "7.001746509731103",
+      "z" : "454.86",
+      "attributes" : [ {
+        "name" : "Betreiber",
+        "type" : "text",
+        "id" : "Betreiber",
+        "value" : "LUA"
+      }, {
+        "name" : "Warnung_Datenausfall",
+        "type" : "text",
+        "id" : "Warnung_Datenausfall",
+        "value" : "Nein"
+      }, {
+        "name" : "Typ",
+        "type" : "text",
+        "id" : "Typ",
+        "value" : "Überwachung"
+      }, {
+        "name" : "Gewaesser",
+        "type" : "text",
+        "id" : "Gewaesser",
+        "value" : "Altbach"
+      }, {
+        "name" : "MNQ",
+        "type" : "number",
+        "id" : "MNQ",
+        "value" : "0.044"
+      }, {
+        "name" : "MQ",
+        "type" : "number",
+        "id" : "MQ",
+        "value" : "0.347"
+      }, {
+        "name" : "MHQ",
+        "type" : "number",
+        "id" : "MHQ",
+        "value" : "4.82"
+      }, {
+        "name" : "HQ2",
+        "type" : "number",
+        "id" : "HQ2",
+        "value" : "4.417"
+      }, {
+        "name" : "HQ5",
+        "type" : "number",
+        "id" : "HQ5",
+        "value" : "6.58"
+      }, {
+        "name" : "HQ10",
+        "type" : "number",
+        "id" : "HQ10",
+        "value" : "8.674"
+      }, {
+        "name" : "HQ20",
+        "type" : "number",
+        "id" : "HQ20",
+        "value" : "11.0"
+      }, {
+        "name" : "HQ50",
+        "type" : "number",
+        "id" : "HQ50",
+        "value" : "15.0"
+      }, {
+        "name" : "HQ100",
+        "type" : "number",
+        "id" : "HQ100",
+        "value" : "19.0"
+      }, {
+        "name" : "MNW",
+        "type" : "number",
+        "id" : "MNW",
+        "value" : "15.0"
+      }, {
+        "name" : "MW",
+        "type" : "number",
+        "id" : "MW",
+        "value" : "38.0"
+      }, {
+        "name" : "MHW",
+        "type" : "number",
+        "id" : "MHW",
+        "value" : "126.0"
+      }, {
+        "name" : "HW2",
+        "type" : "number",
+        "id" : "HW2",
+        "value" : "121.0"
+      }, {
+        "name" : "HW5",
+        "type" : "number",
+        "id" : "HW5",
+        "value" : "144.0"
+      }, {
+        "name" : "HW10",
+        "type" : "number",
+        "id" : "HW10",
+        "value" : "160.0"
+      }, {
+        "name" : "HW20",
+        "type" : "number",
+        "id" : "HW20",
+        "value" : "174.0"
+      }, {
+        "name" : "HW50",
+        "type" : "number",
+        "id" : "HW50",
+        "value" : "192.0"
+      }, {
+        "name" : "HW100",
+        "type" : "number",
+        "id" : "HW100",
+        "value" : "206.0"
+      }, {
+        "name" : "Warnpegel",
+        "type" : "text",
+        "id" : "Warnpegel",
+        "value" : "Nein"
+      }, {
+        "name" : "Wassertemperatur",
+        "type" : "text",
+        "id" : "Wassertemperatur",
+        "value" : "Nein"
+      }, {
+        "name" : "Darstellung_Wasserstand",
+        "type" : "text",
+        "id" : "Darstellung_Wasserstand",
+        "value" : "Wasserstand 1"
+      }, {
+        "name" : "Amtlich",
+        "type" : "text",
+        "id" : "Amtlich",
+        "value" : "Ja"
+      } ]
+    }
+  }, {
+    "type" : "Feature",
+    "geometry" : {"type":"Point","coordinates":[6.8038,49.5606]},
+    "properties" : {
+      "locationId" : "P.LUA.1411120",
+      "locationName" : "Pegel Weiskirchen",
+      "shortName" : "Pegel Weiskirchen",
+      "lat" : "49.560642896934986",
+      "lon" : "6.803797282740679",
+      "z" : "392.64",
+      "attributes" : [ {
+        "name" : "Betreiber",
+        "type" : "text",
+        "id" : "Betreiber",
+        "value" : "LUA"
+      }, {
+        "name" : "Warnung_Datenausfall",
+        "type" : "text",
+        "id" : "Warnung_Datenausfall",
+        "value" : "Nein"
+      }, {
+        "name" : "Typ",
+        "type" : "text",
+        "id" : "Typ",
+        "value" : "Gewässerkundlich"
+      }, {
+        "name" : "Gewaesser",
+        "type" : "text",
+        "id" : "Gewaesser",
+        "value" : "Holzbach"
+      }, {
+        "name" : "MNQ",
+        "type" : "number",
+        "id" : "MNQ",
+        "value" : "0.015"
+      }, {
+        "name" : "MQ",
+        "type" : "number",
+        "id" : "MQ",
+        "value" : "0.13"
+      }, {
+        "name" : "MHQ",
+        "type" : "number",
+        "id" : "MHQ",
+        "value" : "1.13"
+      }, {
+        "name" : "MNW",
+        "type" : "number",
+        "id" : "MNW",
+        "value" : "2.0"
+      }, {
+        "name" : "MW",
+        "type" : "number",
+        "id" : "MW",
+        "value" : "11.0"
+      }, {
+        "name" : "MHW",
+        "type" : "number",
+        "id" : "MHW",
+        "value" : "38.0"
+      }, {
+        "name" : "Warnpegel",
+        "type" : "text",
+        "id" : "Warnpegel",
+        "value" : "Nein"
+      }, {
+        "name" : "Wassertemperatur",
+        "type" : "text",
+        "id" : "Wassertemperatur",
+        "value" : "Nein"
+      }, {
+        "name" : "Darstellung_Wasserstand",
+        "type" : "text",
+        "id" : "Darstellung_Wasserstand",
+        "value" : "Wasserstand 1"
+      }, {
+        "name" : "Amtlich",
+        "type" : "text",
+        "id" : "Amtlich",
+        "value" : "Ja"
+      }, {
+        "name" : "ChangeFactor.W",
+        "type" : "number",
+        "id" : "ChangeFactor.W",
+        "value" : "3.0"
+      } ]
+    }
+  }, {
+    "type" : "Feature",
+    "geometry" : {"type":"Point","coordinates":[6.4687,49.5084]},
+    "properties" : {
+      "locationId" : "P.LUA.1421120",
+      "locationName" : "Pegel Oberleuken",
+      "shortName" : "Pegel Oberleuken",
+      "lat" : "49.50840888128662",
+      "lon" : "6.468694648372108",
+      "z" : "344.56",
+      "attributes" : [ {
+        "name" : "Betreiber",
+        "type" : "text",
+        "id" : "Betreiber",
+        "value" : "LUA"
+      }, {
+        "name" : "Warnung_Datenausfall",
+        "type" : "text",
+        "id" : "Warnung_Datenausfall",
+        "value" : "Nein"
+      }, {
+        "name" : "Typ",
+        "type" : "text",
+        "id" : "Typ",
+        "value" : "Gewässerkundlich"
+      }, {
+        "name" : "Gewaesser",
+        "type" : "text",
+        "id" : "Gewaesser",
+        "value" : "Leuk"
+      }, {
+        "name" : "MNQ",
+        "type" : "number",
+        "id" : "MNQ",
+        "value" : "0.036"
+      }, {
+        "name" : "MQ",
+        "type" : "number",
+        "id" : "MQ",
+        "value" : "0.147"
+      }, {
+        "name" : "MHQ",
+        "type" : "number",
+        "id" : "MHQ",
+        "value" : "1.74"
+      }, {
+        "name" : "MNW",
+        "type" : "number",
+        "id" : "MNW",
+        "value" : "16.0"
+      }, {
+        "name" : "MW",
+        "type" : "number",
+        "id" : "MW",
+        "value" : "25.0"
+      }, {
+        "name" : "MHW",
+        "type" : "number",
+        "id" : "MHW",
+        "value" : "96.0"
+      }, {
+        "name" : "HW_MH_1",
+        "type" : "number",
+        "id" : "HW_MH_1",
+        "value" : "80.0"
+      }, {
+        "name" : "Warnpegel",
+        "type" : "text",
+        "id" : "Warnpegel",
+        "value" : "Nein"
+      }, {
+        "name" : "Wassertemperatur",
+        "type" : "text",
+        "id" : "Wassertemperatur",
+        "value" : "Ja"
+      }, {
+        "name" : "Darstellung_Wasserstand",
+        "type" : "text",
+        "id" : "Darstellung_Wasserstand",
+        "value" : "Wasserstand 1"
+      }, {
+        "name" : "Amtlich",
+        "type" : "text",
+        "id" : "Amtlich",
+        "value" : "Ja"
+      }, {
+        "name" : "ChangeFactor.W",
+        "type" : "number",
+        "id" : "ChangeFactor.W",
+        "value" : "3.0"
+      } ]
+    }
+  }, {
+    "type" : "Feature",
+    "geometry" : {"type":"Point","coordinates":[6.7445,49.5126]},
+    "properties" : {
+      "locationId" : "P.LUA.1433120",
+      "locationName" : "Pegel Losheim III",
+      "shortName" : "Pegel Losheim III",
+      "lat" : "49.51257881225689",
+      "lon" : "6.744470425165454",
+      "z" : "296.33",
+      "attributes" : [ {
+        "name" : "Betreiber",
+        "type" : "text",
+        "id" : "Betreiber",
+        "value" : "LUA"
+      }, {
+        "name" : "Warnung_Datenausfall",
+        "type" : "text",
+        "id" : "Warnung_Datenausfall",
+        "value" : "Nein"
+      }, {
+        "name" : "Typ",
+        "type" : "text",
+        "id" : "Typ",
+        "value" : "Überwachung"
+      }, {
+        "name" : "Gewaesser",
+        "type" : "text",
+        "id" : "Gewaesser",
+        "value" : "Losheimer Bach"
+      }, {
+        "name" : "MNQ",
+        "type" : "number",
+        "id" : "MNQ",
+        "value" : "0.027"
+      }, {
+        "name" : "MQ",
+        "type" : "number",
+        "id" : "MQ",
+        "value" : "0.24"
+      }, {
+        "name" : "MHQ",
+        "type" : "number",
+        "id" : "MHQ",
+        "value" : "2.97"
+      }, {
+        "name" : "HQ2",
+        "type" : "number",
+        "id" : "HQ2",
+        "value" : "3.29"
+      }, {
+        "name" : "HQ5",
+        "type" : "number",
+        "id" : "HQ5",
+        "value" : "4.355"
+      }, {
+        "name" : "HQ10",
+        "type" : "number",
+        "id" : "HQ10",
+        "value" : "5.128"
+      }, {
+        "name" : "HQ20",
+        "type" : "number",
+        "id" : "HQ20",
+        "value" : "5.84"
+      }, {
+        "name" : "HQ50",
+        "type" : "number",
+        "id" : "HQ50",
+        "value" : "6.784"
+      }, {
+        "name" : "HQ100",
+        "type" : "number",
+        "id" : "HQ100",
+        "value" : "7.464"
+      }, {
+        "name" : "MNW",
+        "type" : "number",
+        "id" : "MNW",
+        "value" : "4.0"
+      }, {
+        "name" : "MW",
+        "type" : "number",
+        "id" : "MW",
+        "value" : "22.0"
+      }, {
+        "name" : "MHW",
+        "type" : "number",
+        "id" : "MHW",
+        "value" : "69.0"
+      }, {
+        "name" : "HW2",
+        "type" : "number",
+        "id" : "HW2",
+        "value" : "73.0"
+      }, {
+        "name" : "HW5",
+        "type" : "number",
+        "id" : "HW5",
+        "value" : "83.0"
+      }, {
+        "name" : "HW10",
+        "type" : "number",
+        "id" : "HW10",
+        "value" : "89.0"
+      }, {
+        "name" : "HW20",
+        "type" : "number",
+        "id" : "HW20",
+        "value" : "95.0"
+      }, {
+        "name" : "HW50",
+        "type" : "number",
+        "id" : "HW50",
+        "value" : "102.0"
+      }, {
+        "name" : "HW100",
+        "type" : "number",
+        "id" : "HW100",
+        "value" : "108.0"
+      }, {
+        "name" : "Warnpegel",
+        "type" : "text",
+        "id" : "Warnpegel",
+        "value" : "Nein"
+      }, {
+        "name" : "Wassertemperatur",
+        "type" : "text",
+        "id" : "Wassertemperatur",
+        "value" : "Nein"
+      }, {
+        "name" : "Darstellung_Wasserstand",
+        "type" : "text",
+        "id" : "Darstellung_Wasserstand",
+        "value" : "Wasserstand 1"
+      }, {
+        "name" : "Amtlich",
+        "type" : "text",
+        "id" : "Amtlich",
+        "value" : "Ja"
+      }, {
+        "name" : "ChangeFactor.W",
+        "type" : "number",
+        "id" : "ChangeFactor.W",
+        "value" : "3.0"
+      } ]
+    }
+  }, {
+    "type" : "Feature",
+    "geometry" : {"type":"Point","coordinates":[6.8962,49.5245]},
+    "properties" : {
+      "locationId" : "P.LUA.1451120",
+      "locationName" : "Pegel Buttnich",
+      "shortName" : "Pegel Buttnich",
+      "lat" : "49.52447927538844",
+      "lon" : "6.896196163770037",
+      "z" : "263.2",
+      "attributes" : [ {
+        "name" : "Betreiber",
+        "type" : "text",
+        "id" : "Betreiber",
+        "value" : "LUA"
+      }, {
+        "name" : "Warnung_Datenausfall",
+        "type" : "text",
+        "id" : "Warnung_Datenausfall",
+        "value" : "Ja"
+      }, {
+        "name" : "Typ",
+        "type" : "text",
+        "id" : "Typ",
+        "value" : "Vorhersage"
+      }, {
+        "name" : "Gewaesser",
+        "type" : "text",
+        "id" : "Gewaesser",
+        "value" : "Prims"
+      }, {
+        "name" : "MNQ",
+        "type" : "number",
+        "id" : "MNQ",
+        "value" : "0.475"
+      }, {
+        "name" : "MQ",
+        "type" : "number",
+        "id" : "MQ",
+        "value" : "1.98"
+      }, {
+        "name" : "MHQ",
+        "type" : "number",
+        "id" : "MHQ",
+        "value" : "25.4"
+      }, {
+        "name" : "MNW",
+        "type" : "number",
+        "id" : "MNW",
+        "value" : "29.0"
+      }, {
+        "name" : "MW",
+        "type" : "number",
+        "id" : "MW",
+        "value" : "45.0"
+      }, {
+        "name" : "MHW",
+        "type" : "number",
+        "id" : "MHW",
+        "value" : "138.0"
+      }, {
+        "name" : "Warnpegel",
+        "type" : "text",
+        "id" : "Warnpegel",
+        "value" : "Nein"
+      }, {
+        "name" : "Wassertemperatur",
+        "type" : "text",
+        "id" : "Wassertemperatur",
+        "value" : "Ja"
+      }, {
+        "name" : "Darstellung_Wasserstand",
+        "type" : "text",
+        "id" : "Darstellung_Wasserstand",
+        "value" : "Wasserstand 1"
+      }, {
+        "name" : "Amtlich",
+        "type" : "text",
+        "id" : "Amtlich",
+        "value" : "Ja"
+      }, {
+        "name" : "ChangeFactor.W",
+        "type" : "number",
+        "id" : "ChangeFactor.W",
+        "value" : "3.0"
+      } ]
+    }
+  }, {
+    "type" : "Feature",
+    "geometry" : {"type":"Point","coordinates":[6.8528,49.462]},
+    "properties" : {
+      "locationId" : "P.LUA.1451130",
+      "locationName" : "Pegel Michelbach",
+      "shortName" : "Pegel Michelbach",
+      "lat" : "49.46197868334111",
+      "lon" : "6.852763651590565",
+      "z" : "225.36",
+      "attributes" : [ {
+        "name" : "Betreiber",
+        "type" : "text",
+        "id" : "Betreiber",
+        "value" : "LUA"
+      }, {
+        "name" : "Warnung_Datenausfall",
+        "type" : "text",
+        "id" : "Warnung_Datenausfall",
+        "value" : "Ja"
+      }, {
+        "name" : "Typ",
+        "type" : "text",
+        "id" : "Typ",
+        "value" : "Vorhersage"
+      }, {
+        "name" : "Gewaesser",
+        "type" : "text",
+        "id" : "Gewaesser",
+        "value" : "Prims"
+      }, {
+        "name" : "MNQ",
+        "type" : "number",
+        "id" : "MNQ",
+        "value" : "1.62"
+      }, {
+        "name" : "MQ",
+        "type" : "number",
+        "id" : "MQ",
+        "value" : "7.53"
+      }, {
+        "name" : "MHQ",
+        "type" : "number",
+        "id" : "MHQ",
+        "value" : "89.7"
+      }, {
+        "name" : "HQ2",
+        "type" : "number",
+        "id" : "HQ2",
+        "value" : "93.0"
+      }, {
+        "name" : "HQ5",
+        "type" : "number",
+        "id" : "HQ5",
+        "value" : "119.0"
+      }, {
+        "name" : "HQ10",
+        "type" : "number",
+        "id" : "HQ10",
+        "value" : "137.0"
+      }, {
+        "name" : "HQ20",
+        "type" : "number",
+        "id" : "HQ20",
+        "value" : "153.0"
+      }, {
+        "name" : "HQ50",
+        "type" : "number",
+        "id" : "HQ50",
+        "value" : "174.0"
+      }, {
+        "name" : "HQ100",
+        "type" : "number",
+        "id" : "HQ100",
+        "value" : "190.0"
+      }, {
+        "name" : "MNW",
+        "type" : "number",
+        "id" : "MNW",
+        "value" : "21.0"
+      }, {
+        "name" : "MW",
+        "type" : "number",
+        "id" : "MW",
+        "value" : "61.0"
+      }, {
+        "name" : "MHW",
+        "type" : "number",
+        "id" : "MHW",
+        "value" : "246.0"
+      }, {
+        "name" : "HW2",
+        "type" : "number",
+        "id" : "HW2",
+        "value" : "250.0"
+      }, {
+        "name" : "HW5",
+        "type" : "number",
+        "id" : "HW5",
+        "value" : "282.0"
+      }, {
+        "name" : "HW10",
+        "type" : "number",
+        "id" : "HW10",
+        "value" : "301.0"
+      }, {
+        "name" : "HW20",
+        "type" : "number",
+        "id" : "HW20",
+        "value" : "318.0"
+      }, {
+        "name" : "HW50",
+        "type" : "number",
+        "id" : "HW50",
+        "value" : "337.0"
+      }, {
+        "name" : "HW100",
+        "type" : "number",
+        "id" : "HW100",
+        "value" : "350.0"
+      }, {
+        "name" : "HW_MH_1",
+        "type" : "number",
+        "id" : "HW_MH_1",
+        "value" : "200.0"
+      }, {
+        "name" : "HW_MH_2",
+        "type" : "number",
+        "id" : "HW_MH_2",
+        "value" : "240.0"
+      }, {
+        "name" : "HW_MH_3",
+        "type" : "number",
+        "id" : "HW_MH_3",
+        "value" : "280.0"
+      }, {
+        "name" : "HW_MH_4",
+        "type" : "number",
+        "id" : "HW_MH_4",
+        "value" : "340.0"
+      }, {
+        "name" : "Warnpegel",
+        "type" : "text",
+        "id" : "Warnpegel",
+        "value" : "Ja"
+      }, {
+        "name" : "Wassertemperatur",
+        "type" : "text",
+        "id" : "Wassertemperatur",
+        "value" : "Ja"
+      }, {
+        "name" : "Darstellung_Wasserstand",
+        "type" : "text",
+        "id" : "Darstellung_Wasserstand",
+        "value" : "Wasserstand 1"
+      }, {
+        "name" : "Amtlich",
+        "type" : "text",
+        "id" : "Amtlich",
+        "value" : "Ja"
+      }, {
+        "name" : "ChangeFactor.W",
+        "type" : "number",
+        "id" : "ChangeFactor.W",
+        "value" : "3.0"
+      } ]
+    }
+  }, {
+    "type" : "Feature",
+    "geometry" : {"type":"Point","coordinates":[7.3156,49.3006]},
+    "properties" : {
+      "locationId" : "P.LUA.1631120",
+      "locationName" : "Pegel Beeden",
+      "shortName" : "Pegel Beeden",
+      "lat" : "49.30059288296442",
+      "lon" : "7.315580012366833",
+      "z" : "221.83",
+      "attributes" : [ {
+        "name" : "Betreiber",
+        "type" : "text",
+        "id" : "Betreiber",
+        "value" : "LUA"
+      }, {
+        "name" : "Warnung_Datenausfall",
+        "type" : "text",
+        "id" : "Warnung_Datenausfall",
+        "value" : "Nein"
+      }, {
+        "name" : "Typ",
+        "type" : "text",
+        "id" : "Typ",
+        "value" : "Gewässerkundlich"
+      }, {
+        "name" : "Gewaesser",
+        "type" : "text",
+        "id" : "Gewaesser",
+        "value" : "Erbach"
+      }, {
+        "name" : "MNQ",
+        "type" : "number",
+        "id" : "MNQ",
+        "value" : "0.095"
+      }, {
+        "name" : "MQ",
+        "type" : "number",
+        "id" : "MQ",
+        "value" : "0.218"
+      }, {
+        "name" : "MHQ",
+        "type" : "number",
+        "id" : "MHQ",
+        "value" : "7.47"
+      }, {
+        "name" : "MNW",
+        "type" : "number",
+        "id" : "MNW",
+        "value" : "14.0"
+      }, {
+        "name" : "MW",
+        "type" : "number",
+        "id" : "MW",
+        "value" : "28.0"
+      }, {
+        "name" : "MHW",
+        "type" : "number",
+        "id" : "MHW",
+        "value" : "181.0"
+      }, {
+        "name" : "Warnpegel",
+        "type" : "text",
+        "id" : "Warnpegel",
+        "value" : "Nein"
+      }, {
+        "name" : "Wassertemperatur",
+        "type" : "text",
+        "id" : "Wassertemperatur",
+        "value" : "Ja"
+      }, {
+        "name" : "Darstellung_Wasserstand",
+        "type" : "text",
+        "id" : "Darstellung_Wasserstand",
+        "value" : "Wasserstand 1"
+      }, {
+        "name" : "Amtlich",
+        "type" : "text",
+        "id" : "Amtlich",
+        "value" : "Ja"
+      }, {
+        "name" : "ChangeFactor.W",
+        "type" : "number",
+        "id" : "ChangeFactor.W",
+        "value" : "3.0"
+      } ]
+    }
+  }, {
+    "type" : "Feature",
+    "geometry" : {"type":"Point","coordinates":[6.6048,49.3258]},
+    "properties" : {
+      "locationId" : "P.LUA.1641120",
+      "locationName" : "Pegel Ihn",
+      "shortName" : "Pegel Ihn",
+      "lat" : "49.32581619746867",
+      "lon" : "6.604783812066197",
+      "z" : "199.32",
+      "attributes" : [ {
+        "name" : "Betreiber",
+        "type" : "text",
+        "id" : "Betreiber",
+        "value" : "LUA"
+      }, {
+        "name" : "Warnung_Datenausfall",
+        "type" : "text",
+        "id" : "Warnung_Datenausfall",
+        "value" : "Ja"
+      }, {
+        "name" : "Typ",
+        "type" : "text",
+        "id" : "Typ",
+        "value" : "Vorhersage"
+      }, {
+        "name" : "Gewaesser",
+        "type" : "text",
+        "id" : "Gewaesser",
+        "value" : "Ihner Bach"
+      }, {
+        "name" : "MNQ",
+        "type" : "number",
+        "id" : "MNQ",
+        "value" : "0.165"
+      }, {
+        "name" : "MQ",
+        "type" : "number",
+        "id" : "MQ",
+        "value" : "0.626"
+      }, {
+        "name" : "MHQ",
+        "type" : "number",
+        "id" : "MHQ",
+        "value" : "17.1"
+      }, {
+        "name" : "MNW",
+        "type" : "number",
+        "id" : "MNW",
+        "value" : "49.0"
+      }, {
+        "name" : "MW",
+        "type" : "number",
+        "id" : "MW",
+        "value" : "63.0"
+      }, {
+        "name" : "MHW",
+        "type" : "number",
+        "id" : "MHW",
+        "value" : "170.0"
+      }, {
+        "name" : "Warnpegel",
+        "type" : "text",
+        "id" : "Warnpegel",
+        "value" : "Nein"
+      }, {
+        "name" : "Wassertemperatur",
+        "type" : "text",
+        "id" : "Wassertemperatur",
+        "value" : "Ja"
+      }, {
+        "name" : "Darstellung_Wasserstand",
+        "type" : "text",
+        "id" : "Darstellung_Wasserstand",
+        "value" : "Wasserstand 1"
+      }, {
+        "name" : "Amtlich",
+        "type" : "text",
+        "id" : "Amtlich",
+        "value" : "Ja"
+      }, {
+        "name" : "ChangeFactor.W",
+        "type" : "number",
+        "id" : "ChangeFactor.W",
+        "value" : "3.0"
+      } ]
+    }
+  }, {
+    "type" : "Feature",
+    "geometry" : {"type":"Point","coordinates":[6.8354,49.3917]},
+    "properties" : {
+      "locationId" : "P.LUA.1651120",
+      "locationName" : "Pegel Körprich",
+      "shortName" : "Pegel Körprich",
+      "lat" : "49.39170184843176",
+      "lon" : "6.835363907525266",
+      "z" : "203.96",
+      "attributes" : [ {
+        "name" : "Betreiber",
+        "type" : "text",
+        "id" : "Betreiber",
+        "value" : "LUA"
+      }, {
+        "name" : "Warnung_Datenausfall",
+        "type" : "text",
+        "id" : "Warnung_Datenausfall",
+        "value" : "Nein"
+      }, {
+        "name" : "Typ",
+        "type" : "text",
+        "id" : "Typ",
+        "value" : "Kommunal"
+      }, {
+        "name" : "Gewaesser",
+        "type" : "text",
+        "id" : "Gewaesser",
+        "value" : "Prims"
+      }, {
+        "name" : "HW_MH_1",
+        "type" : "number",
+        "id" : "HW_MH_1",
+        "value" : "290.0"
+      }, {
+        "name" : "HW_MH_2",
+        "type" : "number",
+        "id" : "HW_MH_2",
+        "value" : "320.0"
+      }, {
+        "name" : "HW_MH_3",
+        "type" : "number",
+        "id" : "HW_MH_3",
+        "value" : "400.0"
+      }, {
+        "name" : "HW_MH_4",
+        "type" : "number",
+        "id" : "HW_MH_4",
+        "value" : "450.0"
+      }, {
+        "name" : "Warnpegel",
+        "type" : "text",
+        "id" : "Warnpegel",
+        "value" : "Nein"
+      }, {
+        "name" : "Wassertemperatur",
+        "type" : "text",
+        "id" : "Wassertemperatur",
+        "value" : "Nein"
+      }, {
+        "name" : "Darstellung_Wasserstand",
+        "type" : "text",
+        "id" : "Darstellung_Wasserstand",
+        "value" : "Wasserstand 1"
+      }, {
+        "name" : "Amtlich",
+        "type" : "text",
+        "id" : "Amtlich",
+        "value" : "Ja"
+      } ]
+    }
+  }, {
+    "type" : "Feature",
+    "geometry" : {"type":"Point","coordinates":[6.8699,49.5075]},
+    "properties" : {
+      "locationId" : "P.LUA.1661120",
+      "locationName" : "Pegel Bardenbach",
+      "shortName" : "Pegel Bardenbach",
+      "lat" : "49.507526978001245",
+      "lon" : "6.869916569871151",
+      "z" : "251.42",
+      "attributes" : [ {
+        "name" : "Betreiber",
+        "type" : "text",
+        "id" : "Betreiber",
+        "value" : "LUA"
+      }, {
+        "name" : "Warnung_Datenausfall",
+        "type" : "text",
+        "id" : "Warnung_Datenausfall",
+        "value" : "Nein"
+      }, {
+        "name" : "Typ",
+        "type" : "text",
+        "id" : "Typ",
+        "value" : "Gewässerkundlich"
+      }, {
+        "name" : "Gewaesser",
+        "type" : "text",
+        "id" : "Gewaesser",
+        "value" : "Wahnbach"
+      }, {
+        "name" : "HW_MH_1",
+        "type" : "number",
+        "id" : "HW_MH_1",
+        "value" : "130.0"
+      }, {
+        "name" : "Warnpegel",
+        "type" : "text",
+        "id" : "Warnpegel",
+        "value" : "Nein"
+      }, {
+        "name" : "Wassertemperatur",
+        "type" : "text",
+        "id" : "Wassertemperatur",
+        "value" : "Nein"
+      }, {
+        "name" : "Darstellung_Wasserstand",
+        "type" : "text",
+        "id" : "Darstellung_Wasserstand",
+        "value" : "Wasserstand 1"
+      }, {
+        "name" : "Amtlich",
+        "type" : "text",
+        "id" : "Amtlich",
+        "value" : "Ja"
+      } ]
+    }
+  }, {
+    "type" : "Feature",
+    "geometry" : {"type":"Point","coordinates":[7.0714,49.594]},
+    "properties" : {
+      "locationId" : "P.LUA.1671120",
+      "locationName" : "Pegel Sötern",
+      "shortName" : "Pegel Sötern",
+      "lat" : "49.59401059704348",
+      "lon" : "7.071405264671847",
+      "z" : "0.0",
+      "attributes" : [ {
+        "name" : "Betreiber",
+        "type" : "text",
+        "id" : "Betreiber",
+        "value" : "LUA"
+      }, {
+        "name" : "Warnung_Datenausfall",
+        "type" : "text",
+        "id" : "Warnung_Datenausfall",
+        "value" : "Nein"
+      }, {
+        "name" : "Typ",
+        "type" : "text",
+        "id" : "Typ",
+        "value" : "Gewässerkundlich"
+      }, {
+        "name" : "Gewaesser",
+        "type" : "text",
+        "id" : "Gewaesser",
+        "value" : "Söterbach"
+      }, {
+        "name" : "Warnpegel",
+        "type" : "text",
+        "id" : "Warnpegel",
+        "value" : "Nein"
+      }, {
+        "name" : "Wassertemperatur",
+        "type" : "text",
+        "id" : "Wassertemperatur",
+        "value" : "Nein"
+      }, {
+        "name" : "Darstellung_Wasserstand",
+        "type" : "text",
+        "id" : "Darstellung_Wasserstand",
+        "value" : "Wasserstand 1"
+      }, {
+        "name" : "Amtlich",
+        "type" : "text",
+        "id" : "Amtlich",
+        "value" : "Ja"
+      }, {
+        "name" : "ChangeFactor.W",
+        "type" : "number",
+        "id" : "ChangeFactor.W",
+        "value" : "3.0"
+      } ]
+    }
+  }, {
+    "type" : "Feature",
+    "geometry" : {"type":"Point","coordinates":[7.1519,49.3506]},
+    "properties" : {
+      "locationId" : "P.LUA.1681120",
+      "locationName" : "Pegel Sinnerthal",
+      "shortName" : "Pegel Sinnerthal",
+      "lat" : "49.35055352142854",
+      "lon" : "7.151872559731972",
+      "z" : "0.0",
+      "attributes" : [ {
+        "name" : "Betreiber",
+        "type" : "text",
+        "id" : "Betreiber",
+        "value" : "LUA"
+      }, {
+        "name" : "Warnung_Datenausfall",
+        "type" : "text",
+        "id" : "Warnung_Datenausfall",
+        "value" : "Nein"
+      }, {
+        "name" : "Typ",
+        "type" : "text",
+        "id" : "Typ",
+        "value" : "Überwachung"
+      }, {
+        "name" : "Gewaesser",
+        "type" : "text",
+        "id" : "Gewaesser",
+        "value" : "Sinnerbach"
+      }, {
+        "name" : "Warnpegel",
+        "type" : "text",
+        "id" : "Warnpegel",
+        "value" : "Nein"
+      }, {
+        "name" : "Wassertemperatur",
+        "type" : "text",
+        "id" : "Wassertemperatur",
+        "value" : "Nein"
+      }, {
+        "name" : "Darstellung_Wasserstand",
+        "type" : "text",
+        "id" : "Darstellung_Wasserstand",
+        "value" : "Wasserstand 1"
+      }, {
+        "name" : "Amtlich",
+        "type" : "text",
+        "id" : "Amtlich",
+        "value" : "Ja"
+      }, {
+        "name" : "ChangeFactor.W",
+        "type" : "number",
+        "id" : "ChangeFactor.W",
+        "value" : "3.0"
+      }, {
+        "name" : "RateofChange_Validierung",
+        "type" : "number",
+        "id" : "RateofChange_Validierung",
+        "value" : "0.033333333"
+      } ]
+    }
+  }, {
+    "type" : "Feature",
+    "geometry" : {"type":"Point","coordinates":[7.2369,49.1755]},
+    "properties" : {
+      "locationId" : "P.LUA.1691120",
+      "locationName" : "Pegel Bliesdalheim",
+      "shortName" : "Pegel Bliesdalheim",
+      "lat" : "49.175492471087246",
+      "lon" : "7.236940972544081",
+      "z" : "0.0",
+      "attributes" : [ {
+        "name" : "Betreiber",
+        "type" : "text",
+        "id" : "Betreiber",
+        "value" : "LUA"
+      }, {
+        "name" : "Warnung_Datenausfall",
+        "type" : "text",
+        "id" : "Warnung_Datenausfall",
+        "value" : "Nein"
+      }, {
+        "name" : "Typ",
+        "type" : "text",
+        "id" : "Typ",
+        "value" : "Überwachung"
+      }, {
+        "name" : "Gewaesser",
+        "type" : "text",
+        "id" : "Gewaesser",
+        "value" : "Blies"
+      }, {
+        "name" : "Warnpegel",
+        "type" : "text",
+        "id" : "Warnpegel",
+        "value" : "Nein"
+      }, {
+        "name" : "Wassertemperatur",
+        "type" : "text",
+        "id" : "Wassertemperatur",
+        "value" : "Nein"
+      }, {
+        "name" : "Darstellung_Wasserstand",
+        "type" : "text",
+        "id" : "Darstellung_Wasserstand",
+        "value" : "Wasserstand 1"
+      }, {
+        "name" : "Amtlich",
+        "type" : "text",
+        "id" : "Amtlich",
+        "value" : "Ja"
+      }, {
+        "name" : "ChangeFactor.W",
+        "type" : "number",
+        "id" : "ChangeFactor.W",
+        "value" : "3.0"
+      } ]
+    }
+  }, {
+    "type" : "Feature",
+    "geometry" : {"type":"Point","coordinates":[6.9198,49.3224]},
+    "properties" : {
+      "locationId" : "P.LUA.1701120",
+      "locationName" : "Pegel Walpershofen",
+      "shortName" : "Pegel Walpershofen",
+      "lat" : "49.32243604377468",
+      "lon" : "6.919780087802812",
+      "z" : "0.0",
+      "attributes" : [ {
+        "name" : "Betreiber",
+        "type" : "text",
+        "id" : "Betreiber",
+        "value" : "LUA"
+      }, {
+        "name" : "Warnung_Datenausfall",
+        "type" : "text",
+        "id" : "Warnung_Datenausfall",
+        "value" : "Nein"
+      }, {
+        "name" : "Typ",
+        "type" : "text",
+        "id" : "Typ",
+        "value" : "Kommunal"
+      }, {
+        "name" : "Gewaesser",
+        "type" : "text",
+        "id" : "Gewaesser",
+        "value" : "Köllerbach"
+      }, {
+        "name" : "Warnpegel",
+        "type" : "text",
+        "id" : "Warnpegel",
+        "value" : "Nein"
+      }, {
+        "name" : "Wassertemperatur",
+        "type" : "text",
+        "id" : "Wassertemperatur",
+        "value" : "Nein"
+      }, {
+        "name" : "Darstellung_Wasserstand",
+        "type" : "text",
+        "id" : "Darstellung_Wasserstand",
+        "value" : "Wasserstand 1"
+      }, {
+        "name" : "Amtlich",
+        "type" : "text",
+        "id" : "Amtlich",
+        "value" : "Ja"
+      }, {
+        "name" : "ChangeFactor.W",
+        "type" : "number",
+        "id" : "ChangeFactor.W",
+        "value" : "3.0"
+      } ]
+    }
+  }, {
+    "type" : "Feature",
+    "geometry" : {"type":"Point","coordinates":[6.7971,49.2112]},
+    "properties" : {
+      "locationId" : "P.LUA.1711120",
+      "locationName" : "Pegel Lauterbach",
+      "shortName" : "Pegel Lauterbach",
+      "lat" : "49.21120045720371",
+      "lon" : "6.797121280565695",
+      "z" : "217.45",
+      "attributes" : [ {
+        "name" : "Betreiber",
+        "type" : "text",
+        "id" : "Betreiber",
+        "value" : "LUA"
+      }, {
+        "name" : "Warnung_Datenausfall",
+        "type" : "text",
+        "id" : "Warnung_Datenausfall",
+        "value" : "Nein"
+      }, {
+        "name" : "Typ",
+        "type" : "text",
+        "id" : "Typ",
+        "value" : "Kommunal"
+      }, {
+        "name" : "Gewaesser",
+        "type" : "text",
+        "id" : "Gewaesser",
+        "value" : "Lauterbach"
+      }, {
+        "name" : "Warnpegel",
+        "type" : "text",
+        "id" : "Warnpegel",
+        "value" : "Nein"
+      }, {
+        "name" : "Wassertemperatur",
+        "type" : "text",
+        "id" : "Wassertemperatur",
+        "value" : "Nein"
+      }, {
+        "name" : "Darstellung_Wasserstand",
+        "type" : "text",
+        "id" : "Darstellung_Wasserstand",
+        "value" : "Wasserstand 1"
+      }, {
+        "name" : "Amtlich",
+        "type" : "text",
+        "id" : "Amtlich",
+        "value" : "Ja"
+      }, {
+        "name" : "ChangeFactor.W",
+        "type" : "number",
+        "id" : "ChangeFactor.W",
+        "value" : "3.0"
+      } ]
+    }
+  }, {
+    "type" : "Feature",
+    "geometry" : {"type":"Point","coordinates":[6.7015,49.3923]},
+    "properties" : {
+      "locationId" : "P.LUA.1721120",
+      "locationName" : "Pegel Beckingen",
+      "shortName" : "Pegel Beckingen",
+      "lat" : "49.3922834940074",
+      "lon" : "6.701500617315651",
+      "z" : "0.0",
+      "attributes" : [ {
+        "name" : "Betreiber",
+        "type" : "text",
+        "id" : "Betreiber",
+        "value" : "LUA"
+      }, {
+        "name" : "Warnung_Datenausfall",
+        "type" : "text",
+        "id" : "Warnung_Datenausfall",
+        "value" : "Nein"
+      }, {
+        "name" : "Typ",
+        "type" : "text",
+        "id" : "Typ",
+        "value" : "Kommunal"
+      }, {
+        "name" : "Gewaesser",
+        "type" : "text",
+        "id" : "Gewaesser",
+        "value" : "Mühlenbach"
+      }, {
+        "name" : "Warnpegel",
+        "type" : "text",
+        "id" : "Warnpegel",
+        "value" : "Nein"
+      }, {
+        "name" : "Wassertemperatur",
+        "type" : "text",
+        "id" : "Wassertemperatur",
+        "value" : "Nein"
+      }, {
+        "name" : "Darstellung_Wasserstand",
+        "type" : "text",
+        "id" : "Darstellung_Wasserstand",
+        "value" : "Wasserstand 1"
+      }, {
+        "name" : "Amtlich",
+        "type" : "text",
+        "id" : "Amtlich",
+        "value" : "Ja"
+      }, {
+        "name" : "ChangeFactor.W",
+        "type" : "number",
+        "id" : "ChangeFactor.W",
+        "value" : "3.0"
+      } ]
+    }
+  }, {
+    "type" : "Feature",
+    "geometry" : {"type":"Point","coordinates":[7.0656,49.1143]},
+    "properties" : {
+      "locationId" : "P.WSV.26400100",
+      "locationName" : "Pegel Hanweiler",
+      "shortName" : "Pegel Hanweiler",
+      "lat" : "49.11432779772902",
+      "lon" : "7.065599595792357",
+      "z" : "189.78",
+      "attributes" : [ {
+        "name" : "Betreiber",
+        "type" : "text",
+        "id" : "Betreiber",
+        "value" : "WSV"
+      }, {
+        "name" : "Warnung_Datenausfall",
+        "type" : "text",
+        "id" : "Warnung_Datenausfall",
+        "value" : "Nein"
+      }, {
+        "name" : "Typ",
+        "type" : "text",
+        "id" : "Typ",
+        "value" : "Vorhersage"
+      }, {
+        "name" : "Gewaesser",
+        "type" : "text",
+        "id" : "Gewaesser",
+        "value" : "Saar"
+      }, {
+        "name" : "Normalstau",
+        "type" : "number",
+        "id" : "Normalstau",
+        "value" : "230.0"
+      }, {
+        "name" : "HW_MH_1",
+        "type" : "number",
+        "id" : "HW_MH_1",
+        "value" : "300.0"
+      }, {
+        "name" : "HW_MH_2",
+        "type" : "number",
+        "id" : "HW_MH_2",
+        "value" : "400.0"
+      }, {
+        "name" : "HW_MH_3",
+        "type" : "number",
+        "id" : "HW_MH_3",
+        "value" : "500.0"
+      }, {
+        "name" : "HW_MH_4",
+        "type" : "number",
+        "id" : "HW_MH_4",
+        "value" : "650.0"
+      }, {
+        "name" : "Warnpegel",
+        "type" : "text",
+        "id" : "Warnpegel",
+        "value" : "Ja"
+      }, {
+        "name" : "Wassertemperatur",
+        "type" : "text",
+        "id" : "Wassertemperatur",
+        "value" : "Nein"
+      }, {
+        "name" : "Darstellung_Wasserstand",
+        "type" : "text",
+        "id" : "Darstellung_Wasserstand",
+        "value" : "Wasserstand 1"
+      }, {
+        "name" : "Amtlich",
+        "type" : "text",
+        "id" : "Amtlich",
+        "value" : "Ja"
+      }, {
+        "name" : "ChangeFactor.W",
+        "type" : "number",
+        "id" : "ChangeFactor.W",
+        "value" : "3.0"
+      } ]
+    }
+  }, {
+    "type" : "Feature",
+    "geometry" : {"type":"Point","coordinates":[7.0227,49.2149]},
+    "properties" : {
+      "locationId" : "P.WSV.26400220",
+      "locationName" : "Pegel St. Arnual",
+      "shortName" : "Pegel St. Arnual",
+      "lat" : "49.21485136292519",
+      "lon" : "7.022651424315947",
+      "z" : "183.25",
+      "attributes" : [ {
+        "name" : "Betreiber",
+        "type" : "text",
+        "id" : "Betreiber",
+        "value" : "WSV"
+      }, {
+        "name" : "Warnung_Datenausfall",
+        "type" : "text",
+        "id" : "Warnung_Datenausfall",
+        "value" : "Nein"
+      }, {
+        "name" : "Typ",
+        "type" : "text",
+        "id" : "Typ",
+        "value" : "Vorhersage"
+      }, {
+        "name" : "Gewaesser",
+        "type" : "text",
+        "id" : "Gewaesser",
+        "value" : "Saar"
+      }, {
+        "name" : "Normalstau",
+        "type" : "number",
+        "id" : "Normalstau",
+        "value" : "200.0"
+      }, {
+        "name" : "HW_MH_1",
+        "type" : "number",
+        "id" : "HW_MH_1",
+        "value" : "280.0"
+      }, {
+        "name" : "HW_MH_2",
+        "type" : "number",
+        "id" : "HW_MH_2",
+        "value" : "350.0"
+      }, {
+        "name" : "HW_MH_3",
+        "type" : "number",
+        "id" : "HW_MH_3",
+        "value" : "400.0"
+      }, {
+        "name" : "HW_MH_4",
+        "type" : "number",
+        "id" : "HW_MH_4",
+        "value" : "750.0"
+      }, {
+        "name" : "Warnpegel",
+        "type" : "text",
+        "id" : "Warnpegel",
+        "value" : "Ja"
+      }, {
+        "name" : "Wassertemperatur",
+        "type" : "text",
+        "id" : "Wassertemperatur",
+        "value" : "Nein"
+      }, {
+        "name" : "Darstellung_Wasserstand",
+        "type" : "text",
+        "id" : "Darstellung_Wasserstand",
+        "value" : "Wasserstand 1"
+      }, {
+        "name" : "Amtlich",
+        "type" : "text",
+        "id" : "Amtlich",
+        "value" : "Ja"
+      }, {
+        "name" : "ChangeFactor.W",
+        "type" : "number",
+        "id" : "ChangeFactor.W",
+        "value" : "3.0"
+      } ]
+    }
+  }, {
+    "type" : "Feature",
+    "geometry" : {"type":"Point","coordinates":[6.7646,49.2987]},
+    "properties" : {
+      "locationId" : "P.WSV.26400400",
+      "locationName" : "Pegel Lisdorf",
+      "shortName" : "Pegel Lisdorf",
+      "lat" : "49.29867585917419",
+      "lon" : "6.764624678066896",
+      "z" : "173.5",
+      "attributes" : [ {
+        "name" : "Betreiber",
+        "type" : "text",
+        "id" : "Betreiber",
+        "value" : "WSV"
+      }, {
+        "name" : "Warnung_Datenausfall",
+        "type" : "text",
+        "id" : "Warnung_Datenausfall",
+        "value" : "Nein"
+      }, {
+        "name" : "Typ",
+        "type" : "text",
+        "id" : "Typ",
+        "value" : "Überwachung"
+      }, {
+        "name" : "Gewaesser",
+        "type" : "text",
+        "id" : "Gewaesser",
+        "value" : "Saar"
+      }, {
+        "name" : "Warnpegel",
+        "type" : "text",
+        "id" : "Warnpegel",
+        "value" : "Nein"
+      }, {
+        "name" : "Wassertemperatur",
+        "type" : "text",
+        "id" : "Wassertemperatur",
+        "value" : "Nein"
+      }, {
+        "name" : "Darstellung_Wasserstand",
+        "type" : "text",
+        "id" : "Darstellung_Wasserstand",
+        "value" : "Wasserstand 1"
+      }, {
+        "name" : "Amtlich",
+        "type" : "text",
+        "id" : "Amtlich",
+        "value" : "Ja"
+      } ]
+    }
+  }, {
+    "type" : "Feature",
+    "geometry" : {"type":"Point","coordinates":[6.6991,49.3762]},
+    "properties" : {
+      "locationId" : "P.WSV.26400500",
+      "locationName" : "Pegel Rehlingen",
+      "shortName" : "Pegel Rehlingen",
+      "lat" : "49.37624949868039",
+      "lon" : "6.699093720746105",
+      "z" : "165.5",
+      "attributes" : [ {
+        "name" : "Betreiber",
+        "type" : "text",
+        "id" : "Betreiber",
+        "value" : "WSV"
+      }, {
+        "name" : "Warnung_Datenausfall",
+        "type" : "text",
+        "id" : "Warnung_Datenausfall",
+        "value" : "Nein"
+      }, {
+        "name" : "Typ",
+        "type" : "text",
+        "id" : "Typ",
+        "value" : "Überwachung"
+      }, {
+        "name" : "Gewaesser",
+        "type" : "text",
+        "id" : "Gewaesser",
+        "value" : "Saar"
+      }, {
+        "name" : "Warnpegel",
+        "type" : "text",
+        "id" : "Warnpegel",
+        "value" : "Nein"
+      }, {
+        "name" : "Wassertemperatur",
+        "type" : "text",
+        "id" : "Wassertemperatur",
+        "value" : "Nein"
+      }, {
+        "name" : "Darstellung_Wasserstand",
+        "type" : "text",
+        "id" : "Darstellung_Wasserstand",
+        "value" : "Wasserstand 1"
+      }, {
+        "name" : "Amtlich",
+        "type" : "text",
+        "id" : "Amtlich",
+        "value" : "Ja"
+      } ]
+    }
+  }, {
+    "type" : "Feature",
+    "geometry" : {"type":"Point","coordinates":[6.6484,49.4089]},
+    "properties" : {
+      "locationId" : "P.WSV.26400550",
+      "locationName" : "Pegel Fremersdorf",
+      "shortName" : "Pegel Fremersdorf",
+      "lat" : "49.40891955544148",
+      "lon" : "6.648402438818976",
+      "z" : "165.5",
+      "attributes" : [ {
+        "name" : "Betreiber",
+        "type" : "text",
+        "id" : "Betreiber",
+        "value" : "WSV"
+      }, {
+        "name" : "Warnung_Datenausfall",
+        "type" : "text",
+        "id" : "Warnung_Datenausfall",
+        "value" : "Nein"
+      }, {
+        "name" : "Typ",
+        "type" : "text",
+        "id" : "Typ",
+        "value" : "Vorhersage"
+      }, {
+        "name" : "Gewaesser",
+        "type" : "text",
+        "id" : "Gewaesser",
+        "value" : "Saar"
+      }, {
+        "name" : "Normalstau",
+        "type" : "number",
+        "id" : "Normalstau",
+        "value" : "200.0"
+      }, {
+        "name" : "HW_MH_1",
+        "type" : "number",
+        "id" : "HW_MH_1",
+        "value" : "350.0"
+      }, {
+        "name" : "HW_MH_2",
+        "type" : "number",
+        "id" : "HW_MH_2",
+        "value" : "450.0"
+      }, {
+        "name" : "HW_MH_3",
+        "type" : "number",
+        "id" : "HW_MH_3",
+        "value" : "550.0"
+      }, {
+        "name" : "HW_MH_4",
+        "type" : "number",
+        "id" : "HW_MH_4",
+        "value" : "740.0"
+      }, {
+        "name" : "Warnpegel",
+        "type" : "text",
+        "id" : "Warnpegel",
+        "value" : "Ja"
+      }, {
+        "name" : "Wassertemperatur",
+        "type" : "text",
+        "id" : "Wassertemperatur",
+        "value" : "Nein"
+      }, {
+        "name" : "Darstellung_Wasserstand",
+        "type" : "text",
+        "id" : "Darstellung_Wasserstand",
+        "value" : "Wasserstand 1"
+      }, {
+        "name" : "Amtlich",
+        "type" : "text",
+        "id" : "Amtlich",
+        "value" : "Ja"
+      }, {
+        "name" : "ChangeFactor.W",
+        "type" : "number",
+        "id" : "ChangeFactor.W",
+        "value" : "3.0"
+      } ]
+    }
+  }, {
+    "type" : "Feature",
+    "geometry" : {"type":"Point","coordinates":[6.5874,49.492]},
+    "properties" : {
+      "locationId" : "P.WSV.26400600",
+      "locationName" : "Pegel Mettlach",
+      "shortName" : "Pegel Mettlach",
+      "lat" : "49.49198297298899",
+      "lon" : "6.587400717145802",
+      "z" : "154.5",
+      "attributes" : [ {
+        "name" : "Betreiber",
+        "type" : "text",
+        "id" : "Betreiber",
+        "value" : "WSV"
+      }, {
+        "name" : "Warnung_Datenausfall",
+        "type" : "text",
+        "id" : "Warnung_Datenausfall",
+        "value" : "Nein"
+      }, {
+        "name" : "Typ",
+        "type" : "text",
+        "id" : "Typ",
+        "value" : "Überwachung"
+      }, {
+        "name" : "Gewaesser",
+        "type" : "text",
+        "id" : "Gewaesser",
+        "value" : "Saar"
+      }, {
+        "name" : "Warnpegel",
+        "type" : "text",
+        "id" : "Warnpegel",
+        "value" : "Nein"
+      }, {
+        "name" : "Wassertemperatur",
+        "type" : "text",
+        "id" : "Wassertemperatur",
+        "value" : "Nein"
+      }, {
+        "name" : "Darstellung_Wasserstand",
+        "type" : "text",
+        "id" : "Darstellung_Wasserstand",
+        "value" : "Wasserstand 1"
+      }, {
+        "name" : "Amtlich",
+        "type" : "text",
+        "id" : "Amtlich",
+        "value" : "Ja"
+      } ]
+    }
+  } ]
+}

@@ -49,4 +49,8 @@ jobs:
           pylint .
       - name: Test with pytest
         run: |
-          pytest
+          if [[ "${{ github.event_name }}" == "schedule" || "${{ github.event_name }}" == "workflow_dispatch" ]]; then
+            pytest --live
+          else
+            pytest
+          fi
