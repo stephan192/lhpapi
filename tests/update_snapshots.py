@@ -5,7 +5,8 @@ from pathlib import Path
 import requests
 
 if __package__:
-    from .snapshot_urls import SNAPSHOT_URLS  # pylint: disable=relative-beyond-top-level
+    # pylint: disable-next=relative-beyond-top-level
+    from .snapshot_urls import SNAPSHOT_URLS
 else:
     from snapshot_urls import SNAPSHOT_URLS
 

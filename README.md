@@ -54,7 +54,7 @@ last_update:    2024-03-01 21:15:00+00:00
 
 **Methods:**
 
-- **`__init__(ident: str | None)`**
+- **`__init__(ident: str)`**
 
   Creates a new LHP API instance and initializes the selected stream gauge.
 

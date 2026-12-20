@@ -38,10 +38,12 @@ def test_fix_bb_encoding_removes_control_characters():
     [
         (r"A\uZZZZB", r"A\uZZZZB"),
         (r"A\u12B", r"A\u12B"),
-        (r"A\uD83D\uDE03B", "A\U0001F603B"),
+        (r"A\uD83D\uDE03B", "A\U0001f603B"),
         (r"A\uD83DB", r"A\uD83DB"),
     ],
 )
-def test_fix_bb_encoding_preserves_invalid_and_decodes_surrogate_pairs(source, expected):
+def test_fix_bb_encoding_preserves_invalid_and_decodes_surrogate_pairs(
+    source, expected
+):
     """Invalid Unicode escapes stay intact and valid surrogate pairs are decoded."""
     assert fix_bb_encoding(source) == expected
