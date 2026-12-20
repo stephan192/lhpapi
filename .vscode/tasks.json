@@ -2,6 +2,23 @@
     "version": "2.0.0",
     "tasks": [
         {
+            "label": "Docs: Update Pegel list",
+            "type": "process",
+            "command": "python",
+            "args": [
+                "update_pegel_list.py"
+            ],
+            "options": {
+                "cwd": "${workspaceFolder}/docs"
+            },
+            "problemMatcher": [],
+            "presentation": {
+                "reveal": "always",
+                "panel": "dedicated",
+                "clear": true
+            }
+        },
+        {
             "label": "Lint: Pylint",
             "type": "process",
             "command": "python",
