@@ -1,8 +1,11 @@
 name: Python testing
 
 on:
+  workflow_call:
   workflow_dispatch:
   push:
+    branches:
+      - "**"
   pull_request:
   schedule:
     - cron: '0 4 * * 6'
