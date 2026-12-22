@@ -1,12 +1,12 @@
 """Deterministic parser tests using captured real portal responses."""
 
-from datetime import UTC, datetime
+from datetime import UTC, date, datetime
 from pathlib import Path
 
 import pytest
 from requests import Response
 
-from lhpapi import HochwasserPortalAPI, api_utils
+from lhpapi import HochwasserPortalAPI, api_utils, be_api
 
 from .snapshot_urls import SNAPSHOT_URLS  # pylint: disable=relative-beyond-top-level
 
@@ -16,14 +16,20 @@ URL_FILES = {url: filename for filename, url in SNAPSHOT_URLS.items()}
 
 def snapshot_bytes(url: str) -> bytes:
     """Return the complete captured response bytes for a URL."""
-    content = (SNAPSHOT_DIR / URL_FILES[url]).read_bytes()
-    if url == SNAPSHOT_URLS["bw_stations.js"]:
-        content = content.replace(b"\r\n", b"\n").replace(b"\n", b"\r\n")
-    return content
+    return (SNAPSHOT_DIR / URL_FILES[url]).read_bytes()
 
 
 def install_snapshot_get(monkeypatch) -> None:
     """Mock requests.get in api_utils for complete snapshot replay."""
+
+    class SnapshotDate(date):
+        """Fixed date used for date-dependent portal snapshots."""
+
+        @classmethod
+        def today(cls):
+            return cls(2026, 12, 20)
+
+    monkeypatch.setattr(be_api, "date", SnapshotDate)
 
     def snapshot_get(  # pylint: disable=unused-argument
         url: str,
