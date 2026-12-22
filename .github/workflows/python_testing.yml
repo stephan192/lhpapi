@@ -26,12 +26,31 @@ jobs:
         uses: actions/checkout@v7
       - name: Check code formating
         uses: psf/black@stable
-  python_testing:
+  lint:
     needs: [isort, black]
     runs-on: ubuntu-latest
+    steps:
+      - name: Checkout Repo
+        uses: actions/checkout@v7
+      - name: Set up Python 3.15
+        uses: actions/setup-python@v7
+        with:
+          python-version: "3.15"
+      - name: Install dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install pylint
+          pip install .
+      - name: Lint with pylint
+        run: |
+          pylint .
+  python_testing:
+    needs: lint
+    runs-on: ubuntu-latest
     strategy:
+      fail-fast: false
       matrix:
-        python-version: ["3.11", "3.12", "3.13"]
+        python-version: ["3.11", "3.12", "3.13", "3.14", "3.15"]
     steps:
       - name: Checkout Repo
         uses: actions/checkout@v7
@@ -42,15 +61,27 @@ jobs:
       - name: Install dependencies
         run: |
           python -m pip install --upgrade pip
-          pip install pylint pytest pytest-sugar
+          pip install pytest pytest-sugar
           pip install .
-      - name: Lint with pylint
-        run: |
-          pylint .
       - name: Test with pytest
         run: |
-          if [[ "${{ github.event_name }}" == "schedule" || "${{ github.event_name }}" == "workflow_dispatch" ]]; then
-            pytest --live
-          else
-            pytest
-          fi
+          pytest
+  live_testing:
+    if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
+    needs: [lint, python_testing]
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout Repo
+        uses: actions/checkout@v7
+      - name: Set up Python 3.15
+        uses: actions/setup-python@v7
+        with:
+          python-version: "3.15"
+      - name: Install dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install pytest pytest-sugar
+          pip install .
+      - name: Test live portals with pytest
+        run: |
+          pytest --live
