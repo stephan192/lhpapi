@@ -92,6 +92,9 @@ def init_BB(ident: str) -> StaticData:  # pylint: disable=invalid-name
                         + ident[3:]
                     )
                     return StaticData(ident=ident, name=name, url=url, init_done=True)
+        LOGGER.debug(
+            "No matching Brandenburg station data found during initialization",
+        )
         return StaticData()
     except FetchError:
         LOGGER.debug(
@@ -153,6 +156,14 @@ def update_BB(static_data: StaticData) -> DynamicData:  # pylint: disable=invali
                         data_valid=True,
                     )
             prev_line = line
+        LOGGER.debug(
+            "No matching Brandenburg station data found during update",
+        )
+        return DynamicData()
+    except FetchError:
+        LOGGER.debug(
+            "Error occurred while fetching Brandenburg data during update",
+        )
         return DynamicData()
     except Exception:  # pylint: disable=broad-exception-caught
         LOGGER.debug(

@@ -31,6 +31,7 @@ def init_TH(ident: str) -> StaticData:  # pylint: disable=invalid-name
                 url = "https://hnz.thueringen.de" + links[0]["href"]
                 name = tds[2].getText().strip() + " / " + tds[3].getText().strip()
                 return StaticData(ident=ident, name=name, url=url, init_done=True)
+        LOGGER.debug("No matching Thüringen station data found during initialization")
         return StaticData()
     except FetchError:
         LOGGER.debug(
@@ -87,6 +88,12 @@ def update_TH(static_data: StaticData) -> DynamicData:  # pylint: disable=invali
                     last_update=last_update,
                     data_valid=True,
                 )
+        LOGGER.debug("No matching Thüringen station data found during update")
+        return DynamicData()
+    except FetchError:
+        LOGGER.debug(
+            "Error occurred while fetching Thüringen data during update",
+        )
         return DynamicData()
     except Exception:  # pylint: disable=broad-exception-caught
         LOGGER.debug(

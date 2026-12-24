@@ -31,6 +31,7 @@ def init_HH(ident: str) -> StaticData:  # pylint: disable=invalid-name
                 name = pegel_name + " / " + river
                 url = "https://www.wabiha.de/grafik-" + ident[3:] + ".html"
                 return StaticData(ident=ident, name=name, url=url, init_done=True)
+        LOGGER.debug("No matching Hamburg station data found during initialization")
         return StaticData()
     except FetchError:
         LOGGER.debug(
@@ -77,6 +78,12 @@ def update_HH(static_data: StaticData) -> DynamicData:  # pylint: disable=invali
                 return DynamicData(
                     level=level, stage=stage, last_update=last_update, data_valid=True
                 )
+        LOGGER.debug("No matching Hamburg station data found during update")
+        return DynamicData()
+    except FetchError:
+        LOGGER.debug(
+            "Error occurred while fetching Hamburg data during update",
+        )
         return DynamicData()
     except Exception:  # pylint: disable=broad-exception-caught
         LOGGER.debug(

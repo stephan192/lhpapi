@@ -90,6 +90,9 @@ def init_ST(ident: str) -> StaticData:  # pylint: disable=invalid-name
                 stage_levels=stage_levels,
                 init_done=True,
             )
+        LOGGER.debug(
+            "No matching Sachsen-Anhalt station data found during initialization"
+        )
         return StaticData()
     except FetchError:
         LOGGER.debug(
@@ -142,6 +145,7 @@ def update_ST(static_data: StaticData) -> DynamicData:  # pylint: disable=invali
                 last_update=last_update,
                 data_valid=True,
             )
+        LOGGER.debug("No matching Sachsen-Anhalt station data found during update")
         return DynamicData()
     except Exception:  # pylint: disable=broad-exception-caught
         LOGGER.debug(

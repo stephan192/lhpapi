@@ -32,6 +32,7 @@ def init_BY(ident: str) -> StaticData:  # pylint: disable=invalid-name
             return StaticData(
                 ident=ident, name=name, url=url, hint=hint, init_done=True
             )
+        LOGGER.debug("No matching Bayern station data found during initialization")
         return StaticData()
     except FetchError:
         LOGGER.debug(
@@ -81,6 +82,12 @@ def update_BY(static_data: StaticData) -> DynamicData:  # pylint: disable=invali
                 last_update=last_update,
                 data_valid=True,
             )
+        LOGGER.debug("No matching Bayern station data found during update")
+        return DynamicData()
+    except FetchError:
+        LOGGER.debug(
+            "Error occurred while fetching Bayern data during update",
+        )
         return DynamicData()
     except Exception:  # pylint: disable=broad-exception-caught
         LOGGER.debug(

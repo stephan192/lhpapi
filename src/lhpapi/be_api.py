@@ -40,6 +40,7 @@ def init_BE(ident: str) -> StaticData:  # pylint: disable=invalid-name
                     )
                     name = tds[1].getText().strip() + " / " + tds[4].getText().strip()
                     return StaticData(ident=ident, name=name, url=url, init_done=True)
+        LOGGER.debug("No matching Berlin station data found during initialization")
         return StaticData()
     except FetchError:
         LOGGER.debug(
@@ -107,6 +108,12 @@ def update_BE(static_data: StaticData) -> DynamicData:  # pylint: disable=invali
             return DynamicData(
                 level=level, flow=flow, last_update=last_update, data_valid=True
             )
+        LOGGER.debug("No matching Berlin station data found during update")
+        return DynamicData()
+    except FetchError:
+        LOGGER.debug(
+            "Error occurred while fetching Berlin data during update",
+        )
         return DynamicData()
     except Exception:  # pylint: disable=broad-exception-caught
         LOGGER.debug(

@@ -62,6 +62,7 @@ def init_SL(ident: str) -> StaticData:  # pylint: disable=invalid-name
                     stage_levels=stage_levels,
                     init_done=True,
                 )
+        LOGGER.debug("No matching Saarland station data found during initialization")
         return StaticData()
     except FetchError:
         LOGGER.debug(
@@ -97,6 +98,12 @@ def update_SL(static_data: StaticData) -> DynamicData:  # pylint: disable=invali
                             last_update=last_update,
                             data_valid=True,
                         )
+        LOGGER.debug("No matching Saarland station data found during update")
+        return DynamicData()
+    except FetchError:
+        LOGGER.debug(
+            "Error occurred while fetching Saarland data during update",
+        )
         return DynamicData()
     except Exception:  # pylint: disable=broad-exception-caught
         LOGGER.debug(

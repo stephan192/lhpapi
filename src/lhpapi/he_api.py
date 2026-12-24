@@ -90,6 +90,7 @@ def init_HE(ident: str) -> StaticData:  # pylint: disable=invalid-name
                 stage_levels=stage_levels,
                 init_done=True,
             )
+        LOGGER.debug("No matching Hessen station data found during initialization")
         return StaticData()
     except FetchError:
         LOGGER.debug(
@@ -151,6 +152,7 @@ def update_HE(static_data: StaticData) -> DynamicData:  # pylint: disable=invali
                 last_update=last_update,
                 data_valid=True,
             )
+        LOGGER.debug("No matching Hessen station data found during update")
         return DynamicData()
     except Exception:  # pylint: disable=broad-exception-caught
         LOGGER.debug(
