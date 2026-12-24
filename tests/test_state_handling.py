@@ -8,8 +8,24 @@ import lhpapi
 from lhpapi.api_utils import DynamicData, FetchError, StaticData
 
 
-@pytest.mark.parametrize("ident", ["X", "XX_invalid", "BY_invalid", None])
-def test_invalid_identifiers_create_inactive_api(monkeypatch, ident):
+@pytest.mark.parametrize(
+    ("ident", "expected_log_message"),
+    [
+        ("X", "Invalid station identifier 'X' during initialization"),
+        (
+            "XX_invalid",
+            "Unsupported station identifier prefix XX during initialization",
+        ),
+        (
+            "BY_invalid",
+            "No matching Bayern station data found during initialization",
+        ),
+        (None, "Invalid station identifier None during initialization"),
+    ],
+)
+def test_invalid_identifiers_create_inactive_api(
+    monkeypatch, caplog, ident, expected_log_message
+):
     """Invalid identifiers should produce an API with inactive initialization."""
     monkeypatch.setattr(
         lhpapi,
@@ -17,18 +33,38 @@ def test_invalid_identifiers_create_inactive_api(monkeypatch, ident):
         lambda static_data: pytest.fail("update must not run for invalid identifiers"),
     )
 
-    api = lhpapi.HochwasserPortalAPI(ident)
+    with caplog.at_level("DEBUG", logger="lhpapi"):
+        api = lhpapi.HochwasserPortalAPI(ident)
 
-    assert api.init_done is False
-    assert api.data_valid is False
-    assert api.ident is None
-    assert api.name is None
-    assert api.url is None
-    assert api.hint is None
-    assert api.level is None
-    assert api.stage is None
-    assert api.flow is None
-    assert api.last_update is None
+    assert api.static_data == StaticData()
+    assert api.dynamic_data == DynamicData()
+    assert any(record.getMessage() == expected_log_message for record in caplog.records)
+
+
+@pytest.mark.parametrize(
+    ("ident", "expected_log_message"),
+    [
+        ("X", "Invalid station identifier 'X' during update"),
+        (
+            "XX_invalid",
+            "Unsupported station identifier prefix XX during update",
+        ),
+        (
+            "BY_invalid",
+            "No matching Bayern station data found during update",
+        ),
+        (None, "Invalid station identifier None during update"),
+    ],
+)
+def test_invalid_identifiers_create_inactive_update(
+    caplog, ident, expected_log_message
+):
+    """Invalid identifiers should produce inactive update data and debug logging."""
+    with caplog.at_level("DEBUG", logger="lhpapi"):
+        dynamic_data = lhpapi.update_lhp_data(StaticData(ident=ident))
+
+    assert dynamic_data == DynamicData()
+    assert any(record.getMessage() == expected_log_message for record in caplog.records)
 
 
 def test_network_error_during_init_is_retried_by_update(monkeypatch):
