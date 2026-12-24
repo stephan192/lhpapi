@@ -109,7 +109,10 @@ def init_BB(ident: str) -> StaticData:  # pylint: disable=invalid-name
         return StaticData()
 
 
-def update_BB(static_data: StaticData) -> DynamicData:  # pylint: disable=invalid-name
+# pylint: disable=invalid-name, too-many-branches
+def update_BB(
+    static_data: StaticData,
+) -> DynamicData:
     """Update data for Brandenburg."""
     try:
         # Get data

@@ -64,7 +64,8 @@ def init_NI(ident: str) -> StaticData:  # pylint: disable=invalid-name
         return StaticData()
 
 
-def update_NI(static_data: StaticData) -> DynamicData:  # pylint: disable=invalid-name
+# pylint: disable=invalid-name, too-many-branches
+def update_NI(static_data: StaticData) -> DynamicData:
     """Update data for Niedersachsen."""
     try:
         # Get data

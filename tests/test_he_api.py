@@ -1,7 +1,8 @@
 """Tests for Hessen API."""
 
-import lhpapi.he_api
 import pytest
+
+import lhpapi.he_api
 from lhpapi.api_utils import DynamicData, FetchError, StaticData
 from lhpapi.he_api import update_HE
 
@@ -29,9 +30,7 @@ def test_hessen_update_fetch_error_logging(
     monkeypatch.setattr(lhpapi.he_api, "fetch_json", fetch_result)
 
     with caplog.at_level("DEBUG", logger="lhpapi"):
-        dynamic_data = update_HE(
-            StaticData(internal_url="https://example.org/station")
-        )
+        dynamic_data = update_HE(StaticData(internal_url="https://example.org/station"))
 
     messages = [
         record

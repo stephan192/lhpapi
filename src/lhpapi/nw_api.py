@@ -137,9 +137,7 @@ def update_NW(static_data: StaticData) -> DynamicData:  # pylint: disable=invali
             return DynamicData(
                 level=level, stage=stage, last_update=last_update, data_valid=True
             )
-        LOGGER.debug(
-            "No matching Nordrhein-Westfalen station data found during update"
-        )
+        LOGGER.debug("No matching Nordrhein-Westfalen station data found during update")
         return DynamicData()
     except FetchError:
         LOGGER.debug(

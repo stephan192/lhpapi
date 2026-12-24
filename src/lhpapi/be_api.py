@@ -55,7 +55,8 @@ def init_BE(ident: str) -> StaticData:  # pylint: disable=invalid-name
         return StaticData()
 
 
-def update_BE(static_data: StaticData) -> DynamicData:  # pylint: disable=invalid-name
+# pylint: disable=invalid-name, too-many-branches
+def update_BE(static_data: StaticData) -> DynamicData:
     """Update data for Berlin."""
     try:
         # Get data and parse level data

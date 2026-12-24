@@ -115,9 +115,7 @@ def update_SH(static_data: StaticData) -> DynamicData:  # pylint: disable=invali
                 last_update=last_update,
                 data_valid=True,
             )
-        LOGGER.debug(
-            "No matching Schleswig-Holstein station data found during update"
-        )
+        LOGGER.debug("No matching Schleswig-Holstein station data found during update")
         return DynamicData()
     except FetchError:
         LOGGER.debug(

@@ -105,7 +105,8 @@ def init_HE(ident: str) -> StaticData:  # pylint: disable=invalid-name
         return StaticData()
 
 
-def update_HE(static_data: StaticData) -> DynamicData:  # pylint: disable=invalid-name
+# pylint: disable=invalid-name, too-many-branches
+def update_HE(static_data: StaticData) -> DynamicData:
     """Update data for Hessen."""
     try:
         level = None
