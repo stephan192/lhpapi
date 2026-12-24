@@ -5,6 +5,7 @@ from __future__ import annotations
 from datetime import date, timedelta
 
 from .api_utils import (
+    LOGGER,
     DynamicData,
     FetchError,
     StaticData,
@@ -41,8 +42,15 @@ def init_BE(ident: str) -> StaticData:  # pylint: disable=invalid-name
                     return StaticData(ident=ident, name=name, url=url, init_done=True)
         return StaticData()
     except FetchError:
+        LOGGER.debug(
+            "Error occurred while fetching Berlin data during initialization",
+        )
         return StaticData(ident=ident)
     except Exception:  # pylint: disable=broad-exception-caught
+        LOGGER.debug(
+            "Unexpected error occurred while initializing Berlin data",
+            exc_info=True,
+        )
         return StaticData()
 
 
@@ -101,4 +109,8 @@ def update_BE(static_data: StaticData) -> DynamicData:  # pylint: disable=invali
             )
         return DynamicData()
     except Exception:  # pylint: disable=broad-exception-caught
+        LOGGER.debug(
+            "Unexpected error occurred while updating Berlin data",
+            exc_info=True,
+        )
         return DynamicData()

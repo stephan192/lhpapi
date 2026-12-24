@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+import logging
 from dataclasses import dataclass
 from datetime import UTC, datetime
 from json import JSONDecodeError
@@ -11,6 +12,8 @@ from zoneinfo import ZoneInfo
 from bs4 import BeautifulSoup
 from requests import get
 from requests.exceptions import RequestException
+
+LOGGER = logging.getLogger(__package__)
 
 
 class FetchError(Exception):

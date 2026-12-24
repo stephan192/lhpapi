@@ -6,6 +6,7 @@ import re
 from html import unescape
 
 from .api_utils import (
+    LOGGER,
     DynamicData,
     FetchError,
     StaticData,
@@ -93,8 +94,15 @@ def init_BB(ident: str) -> StaticData:  # pylint: disable=invalid-name
                     return StaticData(ident=ident, name=name, url=url, init_done=True)
         return StaticData()
     except FetchError:
+        LOGGER.debug(
+            "Error occurred while fetching Brandenburg data during initialization",
+        )
         return StaticData(ident=ident)
     except Exception:  # pylint: disable=broad-exception-caught
+        LOGGER.debug(
+            "Unexpected error occurred while initializing Brandenburg data",
+            exc_info=True,
+        )
         return StaticData()
 
 
@@ -147,4 +155,8 @@ def update_BB(static_data: StaticData) -> DynamicData:  # pylint: disable=invali
             prev_line = line
         return DynamicData()
     except Exception:  # pylint: disable=broad-exception-caught
+        LOGGER.debug(
+            "Unexpected error occurred while updating Brandenburg data",
+            exc_info=True,
+        )
         return DynamicData()

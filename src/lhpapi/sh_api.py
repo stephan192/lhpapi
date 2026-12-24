@@ -5,6 +5,7 @@ from __future__ import annotations
 from datetime import datetime
 
 from .api_utils import (
+    LOGGER,
     DynamicData,
     FetchError,
     StaticData,
@@ -57,8 +58,15 @@ def init_SH(ident: str) -> StaticData:  # pylint: disable=invalid-name
             return StaticData(ident=ident, name=name, url=url, init_done=True)
         return StaticData()
     except FetchError:
+        LOGGER.debug(
+            "Error occurred while fetching Schleswig-Holstein data during initialization",
+        )
         return StaticData(ident=ident)
     except Exception:  # pylint: disable=broad-exception-caught
+        LOGGER.debug(
+            "Unexpected error occurred while initializing Schleswig-Holstein data",
+            exc_info=True,
+        )
         return StaticData()
 
 
@@ -106,4 +114,8 @@ def update_SH(static_data: StaticData) -> DynamicData:  # pylint: disable=invali
             )
         return DynamicData()
     except Exception:  # pylint: disable=broad-exception-caught
+        LOGGER.debug(
+            "Unexpected error occurred while updating Schleswig-Holstein data",
+            exc_info=True,
+        )
         return DynamicData()

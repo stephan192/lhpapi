@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 from .api_utils import (
+    LOGGER,
     DynamicData,
     FetchError,
     StaticData,
@@ -63,8 +64,15 @@ def init_SL(ident: str) -> StaticData:  # pylint: disable=invalid-name
                 )
         return StaticData()
     except FetchError:
+        LOGGER.debug(
+            "Error occurred while fetching Saarland data during initialization",
+        )
         return StaticData(ident=ident)
     except Exception:  # pylint: disable=broad-exception-caught
+        LOGGER.debug(
+            "Unexpected error occurred while initializing Saarland data",
+            exc_info=True,
+        )
         return StaticData()
 
 
@@ -91,4 +99,8 @@ def update_SL(static_data: StaticData) -> DynamicData:  # pylint: disable=invali
                         )
         return DynamicData()
     except Exception:  # pylint: disable=broad-exception-caught
+        LOGGER.debug(
+            "Unexpected error occurred while updating Saarland data",
+            exc_info=True,
+        )
         return DynamicData()

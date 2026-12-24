@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 from .api_utils import (
+    LOGGER,
     DynamicData,
     FetchError,
     StaticData,
@@ -48,8 +49,15 @@ def init_NI(ident: str) -> StaticData:  # pylint: disable=invalid-name
                 )
         return StaticData()
     except FetchError:
+        LOGGER.debug(
+            "Error occurred while fetching Niedersachsen data during initialization",
+        )
         return StaticData(ident=ident)
     except Exception:  # pylint: disable=broad-exception-caught
+        LOGGER.debug(
+            "Unexpected error occurred while initializing Niedersachsen data",
+            exc_info=True,
+        )
         return StaticData()
 
 
@@ -112,4 +120,8 @@ def update_NI(static_data: StaticData) -> DynamicData:  # pylint: disable=invali
             )
         return DynamicData()
     except Exception:  # pylint: disable=broad-exception-caught
+        LOGGER.debug(
+            "Unexpected error occurred while updating Niedersachsen data",
+            exc_info=True,
+        )
         return DynamicData()
