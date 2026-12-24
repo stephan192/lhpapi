@@ -110,6 +110,7 @@ def init_ST(ident: str) -> StaticData:  # pylint: disable=invalid-name
 def update_ST(static_data: StaticData) -> DynamicData:  # pylint: disable=invalid-name
     """Update data for Sachsen-Anhalt."""
     try:
+        fetch_error_w = False
         last_update_str_w = None
         try:
             # Get data
@@ -118,7 +119,11 @@ def update_ST(static_data: StaticData) -> DynamicData:  # pylint: disable=invali
             last_update_str_w = data[0]["data"][-1][0]
             level = convert_to_float(data[0]["data"][-1][1])
             stage = calc_stage(level, static_data.stage_levels)
-        except (IndexError, KeyError, FetchError):
+        except FetchError:
+            fetch_error_w = True
+            level = None
+            stage = None
+        except (IndexError, KeyError):
             level = None
             stage = None
 
@@ -129,7 +134,14 @@ def update_ST(static_data: StaticData) -> DynamicData:  # pylint: disable=invali
             # Parse data
             last_update_str_q = data[0]["data"][-1][0]
             flow = convert_to_float(data[0]["data"][-1][1])
-        except (IndexError, KeyError, FetchError):
+        except FetchError:
+            if fetch_error_w:
+                LOGGER.debug(
+                    "Error occurred while fetching Sachsen-Anhalt data during update"
+                )
+                return DynamicData()
+            flow = None
+        except (IndexError, KeyError):
             flow = None
 
         last_update = None

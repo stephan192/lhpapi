@@ -110,6 +110,7 @@ def update_HE(static_data: StaticData) -> DynamicData:  # pylint: disable=invali
     try:
         level = None
         stage = None
+        fetch_error_w = False
         last_update_str_w = None
         try:
             # Get data
@@ -121,7 +122,11 @@ def update_HE(static_data: StaticData) -> DynamicData:  # pylint: disable=invali
                     level = convert_to_float(dataset["data"][-1][1])
                     stage = calc_stage(level, static_data.stage_levels)
                     break
-        except (IndexError, KeyError, FetchError):
+        except FetchError:
+            fetch_error_w = True
+            level = None
+            stage = None
+        except (IndexError, KeyError):
             level = None
             stage = None
 
@@ -136,7 +141,12 @@ def update_HE(static_data: StaticData) -> DynamicData:  # pylint: disable=invali
                     last_update_str_q = dataset["data"][-1][0]
                     flow = convert_to_float(dataset["data"][-1][1])
                     break
-        except (IndexError, KeyError, FetchError):
+        except FetchError:
+            if fetch_error_w:
+                LOGGER.debug("Error occurred while fetching Hessen data during update")
+                return DynamicData()
+            flow = None
+        except (IndexError, KeyError):
             flow = None
 
         last_update = None
