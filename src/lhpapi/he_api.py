@@ -92,9 +92,10 @@ def init_HE(ident: str) -> StaticData:  # pylint: disable=invalid-name
             )
         LOGGER.debug("No matching Hessen station data found during initialization")
         return StaticData()
-    except FetchError:
+    except FetchError as err:
         LOGGER.debug(
-            "Error occurred while fetching Hessen data during initialization",
+            "Error occurred while fetching Hessen data during initialization: %s",
+            err,
         )
         return StaticData(ident=ident)
     except Exception:  # pylint: disable=broad-exception-caught
@@ -112,6 +113,7 @@ def update_HE(static_data: StaticData) -> DynamicData:
         level = None
         stage = None
         fetch_error_w = False
+        fetch_error_w_detail = None
         last_update_str_w = None
         try:
             # Get data
@@ -123,8 +125,9 @@ def update_HE(static_data: StaticData) -> DynamicData:
                     level = convert_to_float(dataset["data"][-1][1])
                     stage = calc_stage(level, static_data.stage_levels)
                     break
-        except FetchError:
+        except FetchError as err_w:
             fetch_error_w = True
+            fetch_error_w_detail = err_w
             level = None
             stage = None
         except (IndexError, KeyError):
@@ -142,9 +145,14 @@ def update_HE(static_data: StaticData) -> DynamicData:
                     last_update_str_q = dataset["data"][-1][0]
                     flow = convert_to_float(dataset["data"][-1][1])
                     break
-        except FetchError:
+        except FetchError as err_q:
             if fetch_error_w:
-                LOGGER.debug("Error occurred while fetching Hessen data during update")
+                LOGGER.debug(
+                    "Error occurred while fetching Hessen data during update: "
+                    "W: %s; Q: %s",
+                    fetch_error_w_detail,
+                    err_q,
+                )
                 return DynamicData()
             flow = None
         except (IndexError, KeyError):

@@ -107,9 +107,10 @@ def init_NW(ident: str) -> StaticData:  # pylint: disable=invalid-name
             "No matching Nordrhein-Westfalen station data found during initialization"
         )
         return StaticData()
-    except FetchError:
+    except FetchError as err:
         LOGGER.debug(
-            "Error occurred while fetching Nordrhein-Westfalen data during initialization",
+            "Error occurred while fetching Nordrhein-Westfalen data during initialization: %s",
+            err,
         )
         return StaticData(ident=ident)
     except Exception:  # pylint: disable=broad-exception-caught
@@ -139,9 +140,10 @@ def update_NW(static_data: StaticData) -> DynamicData:  # pylint: disable=invali
             )
         LOGGER.debug("No matching Nordrhein-Westfalen station data found during update")
         return DynamicData()
-    except FetchError:
+    except FetchError as err:
         LOGGER.debug(
-            "Error occurred while fetching Nordrhein-Westfalen data during update",
+            "Error occurred while fetching Nordrhein-Westfalen data during update: %s",
+            err,
         )
         return DynamicData()
     except Exception:  # pylint: disable=broad-exception-caught

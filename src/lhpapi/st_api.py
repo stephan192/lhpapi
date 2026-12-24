@@ -94,9 +94,10 @@ def init_ST(ident: str) -> StaticData:  # pylint: disable=invalid-name
             "No matching Sachsen-Anhalt station data found during initialization"
         )
         return StaticData()
-    except FetchError:
+    except FetchError as err:
         LOGGER.debug(
-            "Error occurred while fetching Sachsen-Anhalt data during initialization",
+            "Error occurred while fetching Sachsen-Anhalt data during initialization: %s",
+            err,
         )
         return StaticData(ident=ident)
     except Exception:  # pylint: disable=broad-exception-caught
@@ -111,6 +112,7 @@ def update_ST(static_data: StaticData) -> DynamicData:  # pylint: disable=invali
     """Update data for Sachsen-Anhalt."""
     try:
         fetch_error_w = False
+        fetch_error_w_detail = None
         last_update_str_w = None
         try:
             # Get data
@@ -119,8 +121,9 @@ def update_ST(static_data: StaticData) -> DynamicData:  # pylint: disable=invali
             last_update_str_w = data[0]["data"][-1][0]
             level = convert_to_float(data[0]["data"][-1][1])
             stage = calc_stage(level, static_data.stage_levels)
-        except FetchError:
+        except FetchError as err_w:
             fetch_error_w = True
+            fetch_error_w_detail = err_w
             level = None
             stage = None
         except (IndexError, KeyError):
@@ -134,10 +137,13 @@ def update_ST(static_data: StaticData) -> DynamicData:  # pylint: disable=invali
             # Parse data
             last_update_str_q = data[0]["data"][-1][0]
             flow = convert_to_float(data[0]["data"][-1][1])
-        except FetchError:
+        except FetchError as err_q:
             if fetch_error_w:
                 LOGGER.debug(
-                    "Error occurred while fetching Sachsen-Anhalt data during update"
+                    "Error occurred while fetching Sachsen-Anhalt data during update: "
+                    "W: %s; Q: %s",
+                    fetch_error_w_detail,
+                    err_q,
                 )
                 return DynamicData()
             flow = None

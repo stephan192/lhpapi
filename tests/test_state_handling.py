@@ -176,12 +176,21 @@ def test_get_all_stations_validates_response(monkeypatch, fetch_result, expected
     assert lhpapi.get_all_stations() == expected
 
 
-def test_get_all_stations_returns_none_on_fetch_error(monkeypatch):
-    """A station-list fetch failure should return None rather than raise."""
+def test_get_all_stations_returns_none_on_fetch_error(monkeypatch, caplog):
+    """A station-list fetch failure should be logged and return None."""
 
     def fail_fetch(url):
-        raise FetchError("station list unavailable")
+        raise FetchError(Exception("station list unavailable"), url=url)
 
     monkeypatch.setattr(lhpapi, "fetch_json", fail_fetch)
 
-    assert lhpapi.get_all_stations() is None
+    with caplog.at_level("DEBUG", logger="lhpapi"):
+        result = lhpapi.get_all_stations()
+
+    assert result is None
+    assert any(
+        record.getMessage().startswith(
+            "Error occurred while fetching the station list:"
+        )
+        for record in caplog.records
+    )

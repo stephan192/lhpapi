@@ -24,7 +24,7 @@ def test_hessen_update_fetch_error_logging(
     def fetch_result(url):
         requested_urls.append(url)
         if any(failed_url in url for failed_url in failed_urls):
-            raise FetchError("provider unavailable")
+            raise FetchError(Exception("provider unavailable"))
         return []
 
     monkeypatch.setattr(lhpapi.he_api, "fetch_json", fetch_result)
@@ -35,8 +35,9 @@ def test_hessen_update_fetch_error_logging(
     messages = [
         record
         for record in caplog.records
-        if record.getMessage()
-        == "Error occurred while fetching Hessen data during update"
+        if record.getMessage().startswith(
+            "Error occurred while fetching Hessen data during update:"
+        )
     ]
     assert len(requested_urls) == 2
     assert len(messages) == expected_log_count

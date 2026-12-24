@@ -97,9 +97,10 @@ def init_HB(ident: str) -> StaticData:  # pylint: disable=invalid-name
             )
         LOGGER.debug("No matching Bremen station data found during initialization")
         return StaticData()
-    except FetchError:
+    except FetchError as err:
         LOGGER.debug(
-            "Error occurred while fetching Bremen data during initialization",
+            "Error occurred while fetching Bremen data during initialization: %s",
+            err,
         )
         return StaticData(ident=ident)
     except Exception:  # pylint: disable=broad-exception-caught
@@ -125,9 +126,10 @@ def update_HB(static_data: StaticData) -> DynamicData:  # pylint: disable=invali
             )
         LOGGER.debug("No matching Bremen station data found during update")
         return DynamicData()
-    except FetchError:
+    except FetchError as err:
         LOGGER.debug(
-            "Error occurred while fetching Bremen data during update",
+            "Error occurred while fetching Bremen data during update: %s",
+            err,
         )
         return DynamicData()
     except Exception:  # pylint: disable=broad-exception-caught
