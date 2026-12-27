@@ -153,6 +153,28 @@ def test_failed_update_marks_dynamic_data_invalid(monkeypatch):
     assert api.last_update is None
 
 
+def test_initial_update_can_be_disabled(monkeypatch):
+    """The initial dynamic update can be disabled explicitly."""
+    ident = "BY_16005701"
+    static_data = StaticData(
+        ident=ident,
+        name="München / Isar",
+        init_done=True,
+    )
+
+    monkeypatch.setattr(lhpapi, "init_lhp_data", lambda provided_ident: static_data)
+    monkeypatch.setattr(
+        lhpapi,
+        "update_lhp_data",
+        lambda static_data: pytest.fail("initial update must not run"),
+    )
+
+    api = lhpapi.HochwasserPortalAPI(ident, perform_initial_update=False)
+
+    assert api.init_done is True
+    assert api.dynamic_data == DynamicData()
+
+
 @pytest.mark.parametrize(
     ("fetch_result", "expected"),
     [

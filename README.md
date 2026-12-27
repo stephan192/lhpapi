@@ -54,13 +54,13 @@ last_update:    2024-03-01 21:15:00+00:00
 
 **Methods:**
 
-- **`__init__(ident: str)`**
+- **`__init__(ident: str, perform_initial_update: bool = True)`**
 
   Creates a new LHP API instance and initializes the selected stream gauge.
 
   The `ident` must be one of the stream gauges (`Pegel`) listed in [pegel.md](https://github.com/stephan192/lhpapi/blob/master/docs/pegel.md). Some stream gauges are listed twice or more often in [pegel.md](https://github.com/stephan192/lhpapi/blob/master/docs/pegel.md), because they are listed on more than one state portal. Select the one of your choice.
 
-  Initialization errors do not raise an exception. Use `init_done` to check whether initialization succeeded. If initialization succeeds, `update()` is called automatically.
+  Initialization errors do not raise an exception. Use `init_done` to check whether initialization succeeded. If initialization succeeds, `update()` is called automatically unless `perform_initial_update=False` is set.
 
   An identifier that is too short, malformed, or belongs to an unsupported federal state is considered invalid. In this case, no further initialization attempts are made and `init_done` remains `False`. Identifiers can be checked and retried explicitly only for network or temporary fetch errors; `update()` will not retry permanently invalid identifiers.
 
