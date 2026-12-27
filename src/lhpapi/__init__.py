@@ -25,10 +25,10 @@ def get_all_stations() -> dict[str, str] | None:
 class HochwasserPortalAPI:
     """API to retrieve the data."""
 
-    def __init__(self, ident: str) -> None:
+    def __init__(self, ident: str, perform_initial_update: bool = True) -> None:
         """Initialize the API."""
         self.static_data = init_lhp_data(ident)
-        if self.init_done:
+        if self.init_done and perform_initial_update:
             self.dynamic_data = update_lhp_data(self.static_data)
         else:
             self.dynamic_data = DynamicData()
