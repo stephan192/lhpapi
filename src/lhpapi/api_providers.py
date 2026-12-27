@@ -5,7 +5,7 @@ from __future__ import annotations
 from types import FunctionType
 from typing import Final
 
-from .api_utils import DynamicData, StaticData
+from .api_utils import LOGGER, DynamicData, StaticData
 from .bb_api import init_BB, update_BB
 from .be_api import init_BE, update_BE
 from .bw_api import init_BW, update_BW
@@ -45,19 +45,35 @@ FUNCTION_DICT: Final[dict[str, dict[str, FunctionType]]] = {
 
 def init_lhp_data(ident: str | None) -> StaticData:
     """Initialize data using the matching provider."""
-    if isinstance(ident, str) and len(ident) > 3:
-        prefix = ident[:2]
-        provider = FUNCTION_DICT.get(prefix)
-        if provider is not None:
-            return provider["init"](ident)
+    if not isinstance(ident, str) or len(ident) <= 3:
+        LOGGER.debug("Invalid station identifier %r during initialization", ident)
+        return StaticData()
+
+    prefix = ident[:2]
+    provider = FUNCTION_DICT.get(prefix)
+    if provider is not None:
+        return provider["init"](ident)
+
+    LOGGER.debug(
+        "Unsupported station identifier prefix %s during initialization",
+        prefix,
+    )
     return StaticData()
 
 
 def update_lhp_data(static_data: StaticData) -> DynamicData:
     """Update data using the matching provider."""
-    if isinstance(static_data.ident, str) and len(static_data.ident) > 3:
-        prefix = static_data.ident[:2]
-        provider = FUNCTION_DICT.get(prefix)
-        if provider is not None:
-            return provider["update"](static_data)
+    if not isinstance(static_data.ident, str) or len(static_data.ident) <= 3:
+        LOGGER.debug("Invalid station identifier %r during update", static_data.ident)
+        return DynamicData()
+
+    prefix = static_data.ident[:2]
+    provider = FUNCTION_DICT.get(prefix)
+    if provider is not None:
+        return provider["update"](static_data)
+
+    LOGGER.debug(
+        "Unsupported station identifier prefix %s during update",
+        prefix,
+    )
     return DynamicData()

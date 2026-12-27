@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 from .api_utils import (
+    LOGGER,
     DynamicData,
     FetchError,
     StaticData,
@@ -89,16 +90,29 @@ def init_ST(ident: str) -> StaticData:  # pylint: disable=invalid-name
                 stage_levels=stage_levels,
                 init_done=True,
             )
+        LOGGER.debug(
+            "No matching Sachsen-Anhalt station data found during initialization"
+        )
         return StaticData()
-    except FetchError:
+    except FetchError as err:
+        LOGGER.debug(
+            "Error occurred while fetching Sachsen-Anhalt data during initialization: %s",
+            err,
+        )
         return StaticData(ident=ident)
     except Exception:  # pylint: disable=broad-exception-caught
+        LOGGER.debug(
+            "Unexpected error occurred while initializing Sachsen-Anhalt data",
+            exc_info=True,
+        )
         return StaticData()
 
 
 def update_ST(static_data: StaticData) -> DynamicData:  # pylint: disable=invalid-name
     """Update data for Sachsen-Anhalt."""
     try:
+        fetch_error_w = False
+        fetch_error_w_detail = None
         last_update_str_w = None
         try:
             # Get data
@@ -107,7 +121,12 @@ def update_ST(static_data: StaticData) -> DynamicData:  # pylint: disable=invali
             last_update_str_w = data[0]["data"][-1][0]
             level = convert_to_float(data[0]["data"][-1][1])
             stage = calc_stage(level, static_data.stage_levels)
-        except (IndexError, KeyError, FetchError):
+        except FetchError as err_w:
+            fetch_error_w = True
+            fetch_error_w_detail = err_w
+            level = None
+            stage = None
+        except (IndexError, KeyError):
             level = None
             stage = None
 
@@ -118,7 +137,17 @@ def update_ST(static_data: StaticData) -> DynamicData:  # pylint: disable=invali
             # Parse data
             last_update_str_q = data[0]["data"][-1][0]
             flow = convert_to_float(data[0]["data"][-1][1])
-        except (IndexError, KeyError, FetchError):
+        except FetchError as err_q:
+            if fetch_error_w:
+                LOGGER.debug(
+                    "Error occurred while fetching Sachsen-Anhalt data during update: "
+                    "W: %s; Q: %s",
+                    fetch_error_w_detail,
+                    err_q,
+                )
+                return DynamicData()
+            flow = None
+        except (IndexError, KeyError):
             flow = None
 
         last_update = None
@@ -134,6 +163,11 @@ def update_ST(static_data: StaticData) -> DynamicData:  # pylint: disable=invali
                 last_update=last_update,
                 data_valid=True,
             )
+        LOGGER.debug("No matching Sachsen-Anhalt station data found during update")
         return DynamicData()
     except Exception:  # pylint: disable=broad-exception-caught
+        LOGGER.debug(
+            "Unexpected error occurred while updating Sachsen-Anhalt data",
+            exc_info=True,
+        )
         return DynamicData()

@@ -5,6 +5,7 @@ from __future__ import annotations
 from datetime import date, timedelta
 
 from .api_utils import (
+    LOGGER,
     DynamicData,
     FetchError,
     StaticData,
@@ -39,14 +40,24 @@ def init_BE(ident: str) -> StaticData:  # pylint: disable=invalid-name
                     )
                     name = tds[1].getText().strip() + " / " + tds[4].getText().strip()
                     return StaticData(ident=ident, name=name, url=url, init_done=True)
+        LOGGER.debug("No matching Berlin station data found during initialization")
         return StaticData()
-    except FetchError:
+    except FetchError as err:
+        LOGGER.debug(
+            "Error occurred while fetching Berlin data during initialization: %s",
+            err,
+        )
         return StaticData(ident=ident)
     except Exception:  # pylint: disable=broad-exception-caught
+        LOGGER.debug(
+            "Unexpected error occurred while initializing Berlin data",
+            exc_info=True,
+        )
         return StaticData()
 
 
-def update_BE(static_data: StaticData) -> DynamicData:  # pylint: disable=invalid-name
+# pylint: disable=invalid-name, too-many-branches
+def update_BE(static_data: StaticData) -> DynamicData:
     """Update data for Berlin."""
     try:
         # Get data and parse level data
@@ -99,6 +110,17 @@ def update_BE(static_data: StaticData) -> DynamicData:  # pylint: disable=invali
             return DynamicData(
                 level=level, flow=flow, last_update=last_update, data_valid=True
             )
+        LOGGER.debug("No matching Berlin station data found during update")
+        return DynamicData()
+    except FetchError as err:
+        LOGGER.debug(
+            "Error occurred while fetching Berlin data during update: %s",
+            err,
+        )
         return DynamicData()
     except Exception:  # pylint: disable=broad-exception-caught
+        LOGGER.debug(
+            "Unexpected error occurred while updating Berlin data",
+            exc_info=True,
+        )
         return DynamicData()

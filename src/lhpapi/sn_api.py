@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 from .api_utils import (
+    LOGGER,
     DynamicData,
     FetchError,
     StaticData,
@@ -31,10 +32,19 @@ def init_SN(ident: str) -> StaticData:  # pylint: disable=invalid-name
                     + link["href"]
                 )
                 return StaticData(ident=ident, name=name, url=url, init_done=True)
+        LOGGER.debug("No matching Sachsen station data found during initialization")
         return StaticData()
-    except FetchError:
+    except FetchError as err:
+        LOGGER.debug(
+            "Error occurred while fetching Sachsen data during initialization: %s",
+            err,
+        )
         return StaticData(ident=ident)
     except Exception:  # pylint: disable=broad-exception-caught
+        LOGGER.debug(
+            "Unexpected error occurred while initializing Sachsen data",
+            exc_info=True,
+        )
         return StaticData()
 
 
@@ -90,6 +100,17 @@ def update_SN(static_data: StaticData) -> DynamicData:  # pylint: disable=invali
                     last_update=last_update,
                     data_valid=True,
                 )
+        LOGGER.debug("No matching Sachsen station data found during update")
+        return DynamicData()
+    except FetchError as err:
+        LOGGER.debug(
+            "Error occurred while fetching Sachsen data during update: %s",
+            err,
+        )
         return DynamicData()
     except Exception:  # pylint: disable=broad-exception-caught
+        LOGGER.debug(
+            "Unexpected error occurred while updating Sachsen data",
+            exc_info=True,
+        )
         return DynamicData()

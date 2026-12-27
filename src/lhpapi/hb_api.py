@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 from .api_utils import (
+    LOGGER,
     DynamicData,
     FetchError,
     StaticData,
@@ -94,10 +95,19 @@ def init_HB(ident: str) -> StaticData:  # pylint: disable=invalid-name
                 stage_levels=stage_levels,
                 init_done=True,
             )
+        LOGGER.debug("No matching Bremen station data found during initialization")
         return StaticData()
-    except FetchError:
+    except FetchError as err:
+        LOGGER.debug(
+            "Error occurred while fetching Bremen data during initialization: %s",
+            err,
+        )
         return StaticData(ident=ident)
     except Exception:  # pylint: disable=broad-exception-caught
+        LOGGER.debug(
+            "Unexpected error occurred while initializing Bremen data",
+            exc_info=True,
+        )
         return StaticData()
 
 
@@ -114,6 +124,17 @@ def update_HB(static_data: StaticData) -> DynamicData:  # pylint: disable=invali
             return DynamicData(
                 level=level, stage=stage, last_update=last_update, data_valid=True
             )
+        LOGGER.debug("No matching Bremen station data found during update")
+        return DynamicData()
+    except FetchError as err:
+        LOGGER.debug(
+            "Error occurred while fetching Bremen data during update: %s",
+            err,
+        )
         return DynamicData()
     except Exception:  # pylint: disable=broad-exception-caught
+        LOGGER.debug(
+            "Unexpected error occurred while updating Bremen data",
+            exc_info=True,
+        )
         return DynamicData()

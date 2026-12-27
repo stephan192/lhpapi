@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+import logging
 from dataclasses import dataclass
 from datetime import UTC, datetime
 from json import JSONDecodeError
@@ -12,9 +13,41 @@ from bs4 import BeautifulSoup
 from requests import get
 from requests.exceptions import RequestException
 
+LOGGER = logging.getLogger(__package__)
+
 
 class FetchError(Exception):
-    """ "Exception occurred while fetching data via requests."""
+    """Exception that includes structured details about a fetch failure."""
+
+    def __init__(
+        self,
+        error: Exception,
+        *,
+        url: str | None = None,
+    ) -> None:
+        self.error = error
+        self.url = url
+
+        response = getattr(error, "response", None)
+        self.status_code = getattr(response, "status_code", None)
+        self.reason = getattr(response, "reason", None)
+        self.error_type = type(error).__name__
+
+        if url is not None:
+            details = []
+            if self.status_code is not None:
+                http_detail = f"HTTP {self.status_code}"
+                if self.reason:
+                    http_detail += f" {self.reason}"
+                details.append(http_detail)
+            if self.error_type not in (None, "", "Exception"):
+                details.append(self.error_type)
+
+            detail_text = f" [{'; '.join(details)}]" if details else ""
+            message = f"Failed to fetch {url}{detail_text}: {error}"
+        else:
+            message = str(error)
+        super().__init__(message)
 
 
 @dataclass
@@ -49,7 +82,7 @@ def fetch_json(url: str, timeout: float = 10.0) -> Any:
         json_data = response.json()
         return json_data
     except (RequestException, JSONDecodeError) as err:
-        raise FetchError(err) from err
+        raise FetchError(err, url=url) from err
 
 
 def fetch_text(url: str, timeout: float = 10.0, forced_encoding: str = None) -> str:
@@ -64,7 +97,7 @@ def fetch_text(url: str, timeout: float = 10.0, forced_encoding: str = None) -> 
         response.raise_for_status()
         return response.text
     except RequestException as err:
-        raise FetchError(err) from err
+        raise FetchError(err, url=url) from err
 
 
 def fetch_soup(

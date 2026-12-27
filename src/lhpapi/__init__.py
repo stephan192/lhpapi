@@ -5,7 +5,7 @@ from __future__ import annotations
 from datetime import datetime
 
 from .api_providers import init_lhp_data, update_lhp_data
-from .api_utils import DynamicData, FetchError, StaticData, fetch_json
+from .api_utils import LOGGER, DynamicData, FetchError, StaticData, fetch_json
 
 __all__ = ["HochwasserPortalAPI", "get_all_stations"]
 
@@ -16,7 +16,8 @@ def get_all_stations() -> dict[str, str] | None:
         stations = fetch_json(
             "https://raw.githubusercontent.com/stephan192/lhpapi/refs/heads/master/docs/pegel.json"
         )
-    except FetchError:
+    except FetchError as err:
+        LOGGER.debug("Error occurred while fetching the station list: %s", err)
         return None
     return stations if isinstance(stations, dict) else None
 

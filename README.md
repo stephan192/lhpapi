@@ -112,6 +112,21 @@ last_update:    2024-03-01 21:15:00+00:00
 
   A datetime object representing the last update
 
+### Logging
+
+The library logs diagnostic information to the `lhpapi` logger at `DEBUG` level.
+Fetch failures and unexpected provider or parsing errors do not raise exceptions;
+use `init_done` and `data_valid` to check whether initialization and updates
+succeeded.
+
+Enable debugging with Python logging:
+
+```python
+import logging
+
+logging.basicConfig(level=logging.DEBUG)
+```
+
 ### All stations
 
 Use `get_all_stations()` to retrieve the available station identifiers and names:

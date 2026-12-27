@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 from .api_utils import (
+    LOGGER,
     DynamicData,
     FetchError,
     StaticData,
@@ -30,10 +31,19 @@ def init_TH(ident: str) -> StaticData:  # pylint: disable=invalid-name
                 url = "https://hnz.thueringen.de" + links[0]["href"]
                 name = tds[2].getText().strip() + " / " + tds[3].getText().strip()
                 return StaticData(ident=ident, name=name, url=url, init_done=True)
+        LOGGER.debug("No matching Thüringen station data found during initialization")
         return StaticData()
-    except FetchError:
+    except FetchError as err:
+        LOGGER.debug(
+            "Error occurred while fetching Thüringen data during initialization: %s",
+            err,
+        )
         return StaticData(ident=ident)
     except Exception:  # pylint: disable=broad-exception-caught
+        LOGGER.debug(
+            "Unexpected error occurred while initializing Thüringen data",
+            exc_info=True,
+        )
         return StaticData()
 
 
@@ -79,6 +89,17 @@ def update_TH(static_data: StaticData) -> DynamicData:  # pylint: disable=invali
                     last_update=last_update,
                     data_valid=True,
                 )
+        LOGGER.debug("No matching Thüringen station data found during update")
+        return DynamicData()
+    except FetchError as err:
+        LOGGER.debug(
+            "Error occurred while fetching Thüringen data during update: %s",
+            err,
+        )
         return DynamicData()
     except Exception:  # pylint: disable=broad-exception-caught
+        LOGGER.debug(
+            "Unexpected error occurred while updating Thüringen data",
+            exc_info=True,
+        )
         return DynamicData()

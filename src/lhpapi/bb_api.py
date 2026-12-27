@@ -6,6 +6,7 @@ import re
 from html import unescape
 
 from .api_utils import (
+    LOGGER,
     DynamicData,
     FetchError,
     StaticData,
@@ -91,14 +92,28 @@ def init_BB(ident: str) -> StaticData:  # pylint: disable=invalid-name
                         + ident[3:]
                     )
                     return StaticData(ident=ident, name=name, url=url, init_done=True)
+        LOGGER.debug(
+            "No matching Brandenburg station data found during initialization",
+        )
         return StaticData()
-    except FetchError:
+    except FetchError as err:
+        LOGGER.debug(
+            "Error occurred while fetching Brandenburg data during initialization: %s",
+            err,
+        )
         return StaticData(ident=ident)
     except Exception:  # pylint: disable=broad-exception-caught
+        LOGGER.debug(
+            "Unexpected error occurred while initializing Brandenburg data",
+            exc_info=True,
+        )
         return StaticData()
 
 
-def update_BB(static_data: StaticData) -> DynamicData:  # pylint: disable=invalid-name
+# pylint: disable=invalid-name, too-many-branches
+def update_BB(
+    static_data: StaticData,
+) -> DynamicData:
     """Update data for Brandenburg."""
     try:
         # Get data
@@ -145,6 +160,19 @@ def update_BB(static_data: StaticData) -> DynamicData:  # pylint: disable=invali
                         data_valid=True,
                     )
             prev_line = line
+        LOGGER.debug(
+            "No matching Brandenburg station data found during update",
+        )
+        return DynamicData()
+    except FetchError as err:
+        LOGGER.debug(
+            "Error occurred while fetching Brandenburg data during update: %s",
+            err,
+        )
         return DynamicData()
     except Exception:  # pylint: disable=broad-exception-caught
+        LOGGER.debug(
+            "Unexpected error occurred while updating Brandenburg data",
+            exc_info=True,
+        )
         return DynamicData()
