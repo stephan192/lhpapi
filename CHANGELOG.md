@@ -1,3 +1,12 @@
+## 2.1.0 (2026-12-27)
+### Added
+- Add `perform_initial_update` constructor parameter to control the initial dynamic update
+- Add diagnostic logging to the `lhpapi` logger at `DEBUG` level
+- Add structured details for fetch failures, including URL, HTTP status, reason and error type
+
+### Changed
+- Improve exception handling across all state portal providers
+
 ## 2.0.0 (2026-12-20)
 ### Added
 - Add `init_done` and `data_valid` state flags
